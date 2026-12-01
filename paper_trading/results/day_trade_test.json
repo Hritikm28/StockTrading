@@ -100,24 +100,56 @@
    "avg_pct": -1.215,
    "hits": 0,
    "excess_pct": -0.805
+  },
+  {
+   "date": "2026-11-30",
+   "made_at": "2026-11-30T02:12:58Z",
+   "cost_pct": 0.182,
+   "universe_n": 148,
+   "all_avg_pct": 0.725,
+   "all_hit_rate": 0.419,
+   "status": "scored",
+   "picks": [
+    {
+     "symbol": "HAL",
+     "net_pct": 3.436,
+     "open": 5090.0,
+     "close": 5274.2
+    },
+    {
+     "symbol": "ONGC",
+     "net_pct": -0.584,
+     "open": 224.3,
+     "close": 223.4
+    },
+    {
+     "symbol": "ICICIBANK",
+     "net_pct": 4.042,
+     "open": 1616.8,
+     "close": 1685.1
+    }
+   ],
+   "avg_pct": 2.298,
+   "hits": 2,
+   "excess_pct": 1.573
   }
  ],
  "summary": {
-  "days_scored": 3,
+  "days_scored": 4,
   "days_missed": 0,
   "since": "2026-11-24",
   "hit_pct": 1.0,
   "cost_pct": 0.182,
-  "avg_pct": -0.26,
-  "all_avg_pct": -0.401,
-  "excess_pct": 0.14,
-  "t_stat": 0.15,
-  "hit_rate": 0.222,
-  "all_hit_rate": 0.209,
-  "beat_days": 1,
-  "value": 99202,
-  "all_value": 98802,
+  "avg_pct": 0.379,
+  "all_avg_pct": -0.119,
+  "excess_pct": 0.498,
+  "t_stat": 0.66,
+  "hit_rate": 0.333,
+  "all_hit_rate": 0.262,
+  "beat_days": 2,
+  "value": 101482,
+  "all_value": 99518,
   "verdict": "TOO_EARLY",
-  "verdict_text": "Only 3 day(s) graded; luck dominates until there are a few months of results."
+  "verdict_text": "Only 4 day(s) graded; luck dominates until there are a few months of results."
  }
 }

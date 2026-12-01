@@ -1,52 +1,52 @@
 {
-  "generated": "2026-11-27",
+  "generated": "2026-12-01",
   "since": "2026-07-01",
   "hold_days": 20,
   "top_n": 15,
   "cost_pct": 0.4,
   "window": {
     "first_signal": "2026-07-01",
-    "last_signal": "2026-11-26",
-    "signal_days": 104,
-    "gate_open_days": 15,
-    "last_price_date": "2026-11-27",
+    "last_signal": "2026-11-27",
+    "signal_days": 105,
+    "gate_open_days": 16,
+    "last_price_date": "2026-11-30",
     "stocks_with_prices": 241
   },
   "shadow_portfolio": {
-    "top_picks_net_pct": -1.13,
-    "nifty_same_timing_pct": 5.61,
-    "excess_vs_nifty_pct": -6.74,
-    "nifty_buy_and_hold_pct": 6.67,
-    "live_gated_pct": -0.02,
+    "top_picks_net_pct": 1.89,
+    "nifty_same_timing_pct": 7.81,
+    "excess_vs_nifty_pct": -5.92,
+    "nifty_buy_and_hold_pct": 8.93,
+    "live_gated_pct": 2.91,
     "max_drawdown_pct": -10.26,
     "nifty_max_drawdown_pct": -9.95,
     "avg_exposure_pct": 87.0
   },
   "cohorts": {
-    "n_matured": 83,
-    "avg_net_excess_pct": -1.33,
-    "beat_nifty_rate_pct": 43.4,
-    "t_stat": -0.6,
+    "n_matured": 84,
+    "avg_net_excess_pct": -1.45,
+    "beat_nifty_rate_pct": 42.9,
+    "t_stat": -0.65,
     "n_independent": 4
   },
   "top_vs_bottom": {
-    "avg_spread_pct": 1.6,
-    "pct_positive": 66.7,
-    "t_stat": 0.85
+    "avg_spread_pct": 1.54,
+    "pct_positive": 65.9,
+    "t_stat": 0.82
   },
   "rank_ic": {
     "composite": {
       "5d": {
-        "ic": 0.0263,
-        "t_stat": 0.79,
-        "n_dates": 96,
-        "pct_positive": 54.2
+        "ic": 0.0269,
+        "t_stat": 0.81,
+        "n_dates": 97,
+        "pct_positive": 54.6
       },
       "20d": {
-        "ic": 0.0398,
+        "ic": 0.0394,
         "t_stat": 0.61,
-        "n_dates": 81,
-        "pct_positive": 54.3
+        "n_dates": 82,
+        "pct_positive": 54.9
       }
     },
     "bulk_deal": {
@@ -81,16 +81,16 @@
     },
     "delivery_pct": {
       "5d": {
-        "ic": 0.044,
-        "t_stat": 1.48,
-        "n_dates": 96,
-        "pct_positive": 64.6
+        "ic": 0.0425,
+        "t_stat": 1.43,
+        "n_dates": 97,
+        "pct_positive": 63.9
       },
       "20d": {
-        "ic": 0.0344,
-        "t_stat": 0.66,
-        "n_dates": 81,
-        "pct_positive": 60.5
+        "ic": 0.035,
+        "t_stat": 0.67,
+        "n_dates": 82,
+        "pct_positive": 61.0
       },
       "coverage_pct": 62.0
     },
@@ -126,16 +126,16 @@
     },
     "hi52": {
       "5d": {
-        "ic": 0.0111,
-        "t_stat": 0.3,
-        "n_dates": 96,
-        "pct_positive": 58.3
+        "ic": 0.0101,
+        "t_stat": 0.28,
+        "n_dates": 97,
+        "pct_positive": 57.7
       },
       "20d": {
-        "ic": -0.0026,
-        "t_stat": -0.04,
-        "n_dates": 81,
-        "pct_positive": 50.6
+        "ic": -0.0025,
+        "t_stat": -0.03,
+        "n_dates": 82,
+        "pct_positive": 51.2
       },
       "coverage_pct": 47.3
     },
@@ -152,29 +152,29 @@
         "n_dates": 0,
         "pct_positive": null
       },
-      "coverage_pct": 0.0
+      "coverage_pct": 0.1
     },
     "mean_rev": {
       "5d": {
-        "ic": 0.0313,
-        "t_stat": 1.14,
-        "n_dates": 96,
-        "pct_positive": 58.3
+        "ic": 0.0336,
+        "t_stat": 1.21,
+        "n_dates": 97,
+        "pct_positive": 58.8
       },
       "20d": {
-        "ic": 0.0406,
-        "t_stat": 0.54,
-        "n_dates": 81,
-        "pct_positive": 58.0
+        "ic": 0.0397,
+        "t_stat": 0.53,
+        "n_dates": 82,
+        "pct_positive": 57.3
       },
-      "coverage_pct": 32.8
+      "coverage_pct": 32.7
     },
     "mom_riskadj": {
       "5d": {
-        "ic": -0.0192,
-        "t_stat": -0.26,
-        "n_dates": 12,
-        "pct_positive": 50.0
+        "ic": -0.0068,
+        "t_stat": -0.09,
+        "n_dates": 13,
+        "pct_positive": 53.8
       },
       "20d": {
         "ic": null,
@@ -182,29 +182,29 @@
         "n_dates": 0,
         "pct_positive": null
       },
-      "coverage_pct": 10.2
+      "coverage_pct": 10.6
     },
     "momentum": {
       "5d": {
-        "ic": 0.0139,
-        "t_stat": 0.36,
-        "n_dates": 96,
-        "pct_positive": 52.1
+        "ic": 0.015,
+        "t_stat": 0.4,
+        "n_dates": 97,
+        "pct_positive": 52.6
       },
       "20d": {
-        "ic": 0.0467,
+        "ic": 0.046,
         "t_stat": 0.53,
-        "n_dates": 81,
-        "pct_positive": 51.9
+        "n_dates": 82,
+        "pct_positive": 51.2
       },
       "coverage_pct": 61.2
     },
     "pead": {
       "5d": {
-        "ic": 0.0017,
-        "t_stat": 0.03,
-        "n_dates": 12,
-        "pct_positive": 58.3
+        "ic": -0.0003,
+        "t_stat": -0.01,
+        "n_dates": 13,
+        "pct_positive": 53.8
       },
       "20d": {
         "ic": null,
@@ -212,7 +212,7 @@
         "n_dates": 0,
         "pct_positive": null
       },
-      "coverage_pct": 7.4
+      "coverage_pct": 7.8
     },
     "pledge": {
       "5d": {
@@ -227,14 +227,14 @@
         "n_dates": 0,
         "pct_positive": null
       },
-      "coverage_pct": 0.0
+      "coverage_pct": 0.1
     },
     "quality": {
       "5d": {
-        "ic": 0.0295,
-        "t_stat": 0.27,
-        "n_dates": 12,
-        "pct_positive": 50.0
+        "ic": 0.0467,
+        "t_stat": 0.44,
+        "n_dates": 13,
+        "pct_positive": 53.8
       },
       "20d": {
         "ic": null,
@@ -242,14 +242,14 @@
         "n_dates": 0,
         "pct_positive": null
       },
-      "coverage_pct": 7.9
+      "coverage_pct": 8.4
     },
     "resid_mom": {
       "5d": {
-        "ic": -0.0905,
-        "t_stat": null,
-        "n_dates": 9,
-        "pct_positive": 33.3
+        "ic": -0.0723,
+        "t_stat": -0.81,
+        "n_dates": 10,
+        "pct_positive": 40.0
       },
       "20d": {
         "ic": null,
@@ -257,24 +257,24 @@
         "n_dates": 0,
         "pct_positive": null
       },
-      "coverage_pct": 8.1
+      "coverage_pct": 8.6
     },
     "sector_mom": {
       "5d": {
-        "ic": -0.0626,
-        "t_stat": -1.41,
-        "n_dates": 96,
-        "pct_positive": 38.5
+        "ic": -0.0655,
+        "t_stat": -1.47,
+        "n_dates": 97,
+        "pct_positive": 38.1
       },
       "20d": {
-        "ic": -0.1212,
-        "t_stat": -1.47,
-        "n_dates": 81,
-        "pct_positive": 22.2
+        "ic": -0.1222,
+        "t_stat": -1.5,
+        "n_dates": 82,
+        "pct_positive": 22.0
       },
-      "coverage_pct": 29.1
+      "coverage_pct": 29.2
     }
   },
   "verdict": "NO_EDGE",
-  "verdict_text": "Top-15 picks trailed NIFTY by 1.33% per 20-day hold after costs. The ranking is not adding value over simply holding the index."
+  "verdict_text": "Top-15 picks trailed NIFTY by 1.45% per 20-day hold after costs. The ranking is not adding value over simply holding the index."
 }

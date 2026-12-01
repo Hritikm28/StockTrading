@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-01",
+  "made_at": "2026-12-01T07:42:36+05:30",
+  "pack_as_of": "2026-11-27",
+  "market_view": "After Monday's 2.1% Nifty surge to 26,150 on record foreign inflows and a stronger rupee, I expect a steadier, consolidating day with stock-specific moves. November auto sales figures come out today and should drive the auto names. The pack was not rebuilt last night, so it reflects Friday's close; Monday's moves come from news reports.",
+  "picks": [
+    {"symbol": "M&M", "reason": "Nuvama expects M&M's November auto volumes up about 25% year on year, the strongest among the large carmakers, with numbers due today. The stock lagged Friday (-1.1%) and is still 9% below its high despite a strong 20-day trend, leaving room for a sales-day pop.", "confidence": 2, "expected_move_pct": 1.3},
+    {"symbol": "EICHERMOT", "reason": "Brokerages name Eicher a top auto OEM pick going into the monthly sales release, and the stock is only 4% off its high after a 2.2% dip on Friday. Royal Enfield's festive-season volumes should support a rebound on numbers day.", "confidence": 2, "expected_move_pct": 1.1},
+    {"symbol": "KOTAKBANK", "reason": "Private banks led Monday's rally (Bank Nifty +2.8%, ICICI Bank about +5.8%) on record FII inflows. Kotak is 3% off its high and fell 2% on light volume Friday, so it is a large private-bank laggard that could catch up as flows rotate.", "confidence": 2, "expected_move_pct": 1.0}
+  ],
+  "sources": [
+    "https://ticker.finology.in/discover/market-update/stock-market-today-30-november-2026",
+    "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-nov-30-icici-bank-rallies-6-eternal-ntpc-jump-5-tata-consumer-products-falls-4-check-list/article-204189/",
+    "https://www.kotakneo.com/news/market-news/sensex-nifty-close-in-green-as-bulls-return-to-dalal-street/",
+    "https://www.businesstoday.in/markets/stocks/story/mm-eicher-motors-hyundai-brokerage-shares-top-oem-picks-outlook-and-more-569970-2026-11-27",
+    "https://autoindiadaily.in/auto-news/november-2026-auto-sales-estimates/",
+    "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html"
+  ]
+}

@@ -1,51 +1,51 @@
 {
- "generated": "2026-11-23",
+ "generated": "2026-12-01",
  "period": [
-  "2016-11-17",
-  "2026-11-23"
+  "2016-11-24",
+  "2026-12-01"
  ],
- "n_candidates": 3279,
+ "n_candidates": 3286,
  "n_variants": 9,
  "variants": {
   "live": {
-   "cagr_pct": 13.7,
-   "nifty_cagr_pct": 12.09,
-   "excess_cagr_pct": 1.6,
-   "after_tax_cagr_pct": 11.13,
-   "nifty_after_tax_cagr_pct": 11.1,
-   "vol_pct": 18.9,
-   "sharpe": 0.79,
-   "max_dd_pct": -32.2,
+   "cagr_pct": 14.35,
+   "nifty_cagr_pct": 12.6,
+   "excess_cagr_pct": 1.75,
+   "after_tax_cagr_pct": 11.65,
+   "nifty_after_tax_cagr_pct": 11.58,
+   "vol_pct": 18.8,
+   "sharpe": 0.82,
+   "max_dd_pct": -32.0,
    "nifty_max_dd_pct": -38.4,
-   "turnover_pct_yr": 214.0,
-   "beat_nifty_months_pct": 52.1,
-   "t_excess": 0.34,
-   "sortino": 0.93,
-   "calmar": 0.43,
+   "turnover_pct_yr": 211.0,
+   "beat_nifty_months_pct": 50.8,
+   "t_excess": 0.36,
+   "sortino": 0.97,
+   "calmar": 0.45,
    "longest_underwater_months": 29,
-   "worst_12m_pct": -27.6,
-   "beat_nifty_3y_windows_pct": 63.5,
-   "excess_first_half_pct": -2.98,
-   "excess_second_half_pct": 6.02,
+   "worst_12m_pct": -27.4,
+   "beat_nifty_3y_windows_pct": 64.0,
+   "excess_first_half_pct": -3.05,
+   "excess_second_half_pct": 6.45,
    "yearly": {
     "2016": [
      -3.7,
-     1.3
+     2.8
     ],
     "2017": [
-     31.2,
+     33.5,
      28.6
     ],
     "2018": [
-     -6.9,
+     -7.1,
      3.2
     ],
     "2019": [
-     -5.8,
+     -5.6,
      12.0
     ],
     "2020": [
-     18.0,
+     18.1,
      14.9
     ],
     "2021": [
@@ -57,11 +57,11 @@
      4.3
     ],
     "2023": [
-     36.0,
+     37.2,
      20.0
     ],
     "2024": [
-     36.6,
+     38.3,
      8.8
     ],
     "2025": [
@@ -69,8 +69,8 @@
      10.5
     ],
     "2026": [
-     6.5,
-     -3.0
+     8.7,
+     0.1
     ]
    },
    "label": "Residual momentum, skipping watch-list stocks (live from 2026-11-10)",
@@ -90,72 +90,72 @@
     "skip_watch": true,
     "review_days": 0
    },
-   "prob_skill_dsr": 41.8
+   "prob_skill_dsr": 41.3
   },
   "top20": {
-   "cagr_pct": 14.36,
-   "nifty_cagr_pct": 12.09,
-   "excess_cagr_pct": 2.27,
-   "after_tax_cagr_pct": 11.65,
-   "nifty_after_tax_cagr_pct": 11.1,
-   "vol_pct": 19.7,
-   "sharpe": 0.8,
+   "cagr_pct": 14.62,
+   "nifty_cagr_pct": 12.6,
+   "excess_cagr_pct": 2.02,
+   "after_tax_cagr_pct": 11.85,
+   "nifty_after_tax_cagr_pct": 11.58,
+   "vol_pct": 19.6,
+   "sharpe": 0.81,
    "max_dd_pct": -39.7,
    "nifty_max_dd_pct": -38.4,
-   "turnover_pct_yr": 182.0,
-   "beat_nifty_months_pct": 56.2,
-   "t_excess": 0.5,
-   "sortino": 0.9,
-   "calmar": 0.36,
+   "turnover_pct_yr": 180.0,
+   "beat_nifty_months_pct": 54.1,
+   "t_excess": 0.45,
+   "sortino": 0.92,
+   "calmar": 0.37,
    "longest_underwater_months": 29,
-   "worst_12m_pct": -25.5,
-   "beat_nifty_3y_windows_pct": 64.7,
-   "excess_first_half_pct": 0.19,
-   "excess_second_half_pct": 4.23,
+   "worst_12m_pct": -24.3,
+   "beat_nifty_3y_windows_pct": 64.0,
+   "excess_first_half_pct": -0.52,
+   "excess_second_half_pct": 4.46,
    "yearly": {
     "2016": [
-     -4.3,
-     1.3
+     -4.2,
+     2.8
     ],
     "2017": [
-     36.9,
+     34.1,
      28.6
     ],
     "2018": [
-     -8.4,
+     -8.1,
      3.2
     ],
     "2019": [
-     -3.7,
+     -2.6,
      12.0
     ],
     "2020": [
-     25.7,
+     23.9,
      14.9
     ],
     "2021": [
-     50.2,
+     52.6,
      24.1
     ],
     "2022": [
-     11.3,
+     11.1,
      4.3
     ],
     "2023": [
-     9.2,
+     9.6,
      20.0
     ],
     "2024": [
-     39.8,
+     39.9,
      8.8
     ],
     "2025": [
-     -3.7,
+     -3.6,
      10.5
     ],
     "2026": [
-     7.4,
-     -3.0
+     9.9,
+     0.1
     ]
    },
    "label": "Live rule with 20 stocks instead of 15",
@@ -175,59 +175,59 @@
     "skip_watch": true,
     "review_days": 0
    },
-   "prob_skill_dsr": 48.3
+   "prob_skill_dsr": 44.9
   },
   "top25": {
-   "cagr_pct": 9.57,
-   "nifty_cagr_pct": 12.09,
-   "excess_cagr_pct": -2.52,
-   "after_tax_cagr_pct": 7.64,
-   "nifty_after_tax_cagr_pct": 11.1,
-   "vol_pct": 19.1,
+   "cagr_pct": 9.56,
+   "nifty_cagr_pct": 12.6,
+   "excess_cagr_pct": -3.04,
+   "after_tax_cagr_pct": 7.63,
+   "nifty_after_tax_cagr_pct": 11.58,
+   "vol_pct": 19.0,
    "sharpe": 0.59,
-   "max_dd_pct": -35.1,
+   "max_dd_pct": -35.0,
    "nifty_max_dd_pct": -38.4,
-   "turnover_pct_yr": 169.0,
-   "beat_nifty_months_pct": 43.8,
-   "t_excess": -0.41,
-   "sortino": 0.66,
+   "turnover_pct_yr": 167.0,
+   "beat_nifty_months_pct": 43.4,
+   "t_excess": -0.52,
+   "sortino": 0.67,
    "calmar": 0.27,
    "longest_underwater_months": 33,
-   "worst_12m_pct": -25.9,
-   "beat_nifty_3y_windows_pct": 54.1,
-   "excess_first_half_pct": -4.18,
-   "excess_second_half_pct": -0.97,
+   "worst_12m_pct": -26.1,
+   "beat_nifty_3y_windows_pct": 53.5,
+   "excess_first_half_pct": -5.24,
+   "excess_second_half_pct": -0.94,
    "yearly": {
     "2016": [
-     -4.0,
-     1.3
+     -4.1,
+     2.8
     ],
     "2017": [
-     30.0,
+     29.4,
      28.6
     ],
     "2018": [
-     -17.9,
+     -18.0,
      3.2
     ],
     "2019": [
-     -0.9,
+     -1.2,
      12.0
     ],
     "2020": [
-     21.8,
+     21.9,
      14.9
     ],
     "2021": [
-     40.9,
+     40.4,
      24.1
     ],
     "2022": [
-     10.2,
+     10.9,
      4.3
     ],
     "2023": [
-     8.9,
+     8.7,
      20.0
     ],
     "2024": [
@@ -235,12 +235,12 @@
      8.8
     ],
     "2025": [
-     -8.4,
+     -9.2,
      10.5
     ],
     "2026": [
-     2.1,
-     -3.0
+     3.6,
+     0.1
     ]
    },
    "label": "Live rule with 25 stocks instead of 15",
@@ -260,72 +260,72 @@
     "skip_watch": true,
     "review_days": 0
    },
-   "prob_skill_dsr": 17.0
+   "prob_skill_dsr": 13.7
   },
   "biweekly": {
-   "cagr_pct": 12.42,
-   "nifty_cagr_pct": 12.09,
-   "excess_cagr_pct": 0.32,
-   "after_tax_cagr_pct": 10.09,
-   "nifty_after_tax_cagr_pct": 11.1,
-   "vol_pct": 18.4,
+   "cagr_pct": 12.88,
+   "nifty_cagr_pct": 12.6,
+   "excess_cagr_pct": 0.28,
+   "after_tax_cagr_pct": 10.47,
+   "nifty_after_tax_cagr_pct": 11.58,
+   "vol_pct": 19.1,
    "sharpe": 0.74,
-   "max_dd_pct": -29.7,
+   "max_dd_pct": -31.8,
    "nifty_max_dd_pct": -38.4,
-   "turnover_pct_yr": 233.0,
-   "beat_nifty_months_pct": 54.5,
-   "t_excess": 0.07,
-   "sortino": 0.88,
-   "calmar": 0.42,
-   "longest_underwater_months": 32,
-   "worst_12m_pct": -26.0,
-   "beat_nifty_3y_windows_pct": 50.6,
-   "excess_first_half_pct": -2.74,
-   "excess_second_half_pct": 3.24,
+   "turnover_pct_yr": 246.0,
+   "beat_nifty_months_pct": 52.5,
+   "t_excess": 0.09,
+   "sortino": 0.87,
+   "calmar": 0.41,
+   "longest_underwater_months": 41,
+   "worst_12m_pct": -22.4,
+   "beat_nifty_3y_windows_pct": 61.6,
+   "excess_first_half_pct": -2.54,
+   "excess_second_half_pct": 3.0,
    "yearly": {
     "2016": [
-     -3.6,
-     1.3
+     -4.3,
+     2.8
     ],
     "2017": [
-     50.7,
+     36.3,
      28.6
     ],
     "2018": [
-     -16.4,
+     -16.3,
      3.2
     ],
     "2019": [
-     -0.1,
+     2.7,
      12.0
     ],
     "2020": [
-     13.3,
+     14.7,
      14.9
     ],
     "2021": [
-     35.9,
+     48.3,
      24.1
     ],
     "2022": [
-     -5.9,
+     -10.9,
      4.3
     ],
     "2023": [
-     25.5,
+     45.2,
      20.0
     ],
     "2024": [
-     34.7,
+     37.9,
      8.8
     ],
     "2025": [
-     0.1,
+     -10.0,
      10.5
     ],
     "2026": [
-     8.6,
-     -3.0
+     9.9,
+     0.1
     ]
    },
    "label": "Live rule, reviewed every 2 weeks instead of monthly",
@@ -345,72 +345,72 @@
     "skip_watch": true,
     "review_days": 10
    },
-   "prob_skill_dsr": 32.0
+   "prob_skill_dsr": 31.5
   },
   "steady": {
-   "cagr_pct": 9.59,
-   "nifty_cagr_pct": 12.09,
-   "excess_cagr_pct": -2.5,
-   "after_tax_cagr_pct": 7.73,
-   "nifty_after_tax_cagr_pct": 11.1,
-   "vol_pct": 16.6,
+   "cagr_pct": 9.72,
+   "nifty_cagr_pct": 12.6,
+   "excess_cagr_pct": -2.88,
+   "after_tax_cagr_pct": 7.86,
+   "nifty_after_tax_cagr_pct": 11.58,
+   "vol_pct": 16.8,
    "sharpe": 0.65,
    "max_dd_pct": -31.5,
    "nifty_max_dd_pct": -38.4,
    "turnover_pct_yr": 194.0,
-   "beat_nifty_months_pct": 50.4,
-   "t_excess": -0.63,
+   "beat_nifty_months_pct": 47.5,
+   "t_excess": -0.71,
    "sortino": 0.75,
-   "calmar": 0.3,
+   "calmar": 0.31,
    "longest_underwater_months": 27,
    "worst_12m_pct": -22.4,
-   "beat_nifty_3y_windows_pct": 22.4,
-   "excess_first_half_pct": -1.67,
-   "excess_second_half_pct": -3.25,
+   "beat_nifty_3y_windows_pct": 23.3,
+   "excess_first_half_pct": -2.28,
+   "excess_second_half_pct": -3.45,
    "yearly": {
     "2016": [
-     -3.5,
-     1.3
+     -3.7,
+     2.8
     ],
     "2017": [
-     32.0,
+     30.1,
      28.6
     ],
     "2018": [
-     -1.9,
+     -2.0,
      3.2
     ],
     "2019": [
-     4.7,
+     4.3,
      12.0
     ],
     "2020": [
-     22.0,
+     22.5,
      14.9
     ],
     "2021": [
-     25.3,
+     26.1,
      24.1
     ],
     "2022": [
-     -18.3,
+     -18.7,
      4.3
     ],
     "2023": [
-     21.8,
+     22.3,
      20.0
     ],
     "2024": [
-     28.7,
+     29.2,
      8.8
     ],
     "2025": [
-     -5.3,
+     -5.4,
      10.5
     ],
     "2026": [
-     3.3,
-     -3.0
+     5.1,
+     0.1
     ]
    },
    "label": "Live rule, blended with low volatility (steadier stocks)",
@@ -430,51 +430,51 @@
     "skip_watch": true,
     "review_days": 0
    },
-   "prob_skill_dsr": 12.6
+   "prob_skill_dsr": 10.3
   },
   "resid": {
-   "cagr_pct": 12.12,
-   "nifty_cagr_pct": 12.09,
-   "excess_cagr_pct": 0.03,
-   "after_tax_cagr_pct": 9.82,
-   "nifty_after_tax_cagr_pct": 11.1,
+   "cagr_pct": 12.55,
+   "nifty_cagr_pct": 12.6,
+   "excess_cagr_pct": -0.05,
+   "after_tax_cagr_pct": 10.2,
+   "nifty_after_tax_cagr_pct": 11.58,
    "vol_pct": 18.8,
-   "sharpe": 0.72,
-   "max_dd_pct": -32.3,
+   "sharpe": 0.74,
+   "max_dd_pct": -32.1,
    "nifty_max_dd_pct": -38.4,
-   "turnover_pct_yr": 215.0,
-   "beat_nifty_months_pct": 50.4,
-   "t_excess": 0.04,
-   "sortino": 0.85,
-   "calmar": 0.38,
+   "turnover_pct_yr": 214.0,
+   "beat_nifty_months_pct": 49.2,
+   "t_excess": 0.02,
+   "sortino": 0.87,
+   "calmar": 0.39,
    "longest_underwater_months": 31,
-   "worst_12m_pct": -27.7,
-   "beat_nifty_3y_windows_pct": 49.4,
-   "excess_first_half_pct": -3.71,
-   "excess_second_half_pct": 3.6,
+   "worst_12m_pct": -27.5,
+   "beat_nifty_3y_windows_pct": 52.3,
+   "excess_first_half_pct": -3.7,
+   "excess_second_half_pct": 3.5,
    "yearly": {
     "2016": [
      -3.7,
-     1.3
+     2.8
     ],
     "2017": [
-     31.2,
+     33.5,
      28.6
     ],
     "2018": [
-     -4.8,
+     -4.9,
      3.2
     ],
     "2019": [
-     -5.9,
+     -5.7,
      12.0
     ],
     "2020": [
-     16.7,
+     16.8,
      14.9
     ],
     "2021": [
-     41.2,
+     41.5,
      24.1
     ],
     "2022": [
@@ -482,7 +482,7 @@
      4.3
     ],
     "2023": [
-     35.5,
+     35.6,
      20.0
     ],
     "2024": [
@@ -494,8 +494,8 @@
      10.5
     ],
     "2026": [
-     2.8,
-     -3.0
+     4.6,
+     0.1
     ]
    },
    "label": "Residual momentum, watch-list stocks allowed",
@@ -515,59 +515,59 @@
     "skip_watch": false,
     "review_days": 0
    },
-   "prob_skill_dsr": 30.9
+   "prob_skill_dsr": 29.0
   },
   "mom_nowatch": {
-   "cagr_pct": 12.16,
-   "nifty_cagr_pct": 12.09,
-   "excess_cagr_pct": 0.07,
-   "after_tax_cagr_pct": 9.88,
-   "nifty_after_tax_cagr_pct": 11.1,
-   "vol_pct": 22.8,
+   "cagr_pct": 12.15,
+   "nifty_cagr_pct": 12.6,
+   "excess_cagr_pct": -0.45,
+   "after_tax_cagr_pct": 9.86,
+   "nifty_after_tax_cagr_pct": 11.58,
+   "vol_pct": 22.7,
    "sharpe": 0.63,
-   "max_dd_pct": -37.9,
+   "max_dd_pct": -39.8,
    "nifty_max_dd_pct": -38.4,
    "turnover_pct_yr": 196.0,
-   "beat_nifty_months_pct": 53.7,
-   "t_excess": 0.17,
+   "beat_nifty_months_pct": 52.5,
+   "t_excess": 0.08,
    "sortino": 0.73,
-   "calmar": 0.32,
-   "longest_underwater_months": 39,
-   "worst_12m_pct": -28.0,
-   "beat_nifty_3y_windows_pct": 50.6,
-   "excess_first_half_pct": -4.71,
-   "excess_second_half_pct": 4.69,
+   "calmar": 0.3,
+   "longest_underwater_months": 40,
+   "worst_12m_pct": -27.8,
+   "beat_nifty_3y_windows_pct": 51.2,
+   "excess_first_half_pct": -6.17,
+   "excess_second_half_pct": 5.2,
    "yearly": {
     "2016": [
-     -4.4,
-     1.3
+     -4.2,
+     2.8
     ],
     "2017": [
-     51.7,
+     50.9,
      28.6
     ],
     "2018": [
-     -19.7,
+     -21.7,
      3.2
     ],
     "2019": [
-     -3.9,
+     -3.6,
      12.0
     ],
     "2020": [
-     14.1,
+     14.2,
      14.9
     ],
     "2021": [
-     31.0,
+     30.5,
      24.1
     ],
     "2022": [
-     3.4,
+     2.7,
      4.3
     ],
     "2023": [
-     23.0,
+     23.5,
      20.0
     ],
     "2024": [
@@ -575,12 +575,12 @@
      8.8
     ],
     "2025": [
-     -9.2,
+     -9.4,
      10.5
     ],
     "2026": [
-     17.9,
-     -3.0
+     21.7,
+     0.1
     ]
    },
    "label": "Plain momentum 12-1, skipping watch-list stocks",
@@ -600,63 +600,63 @@
     "skip_watch": true,
     "review_days": 0
    },
-   "prob_skill_dsr": 35.5
+   "prob_skill_dsr": 31.0
   },
   "mom": {
-   "cagr_pct": 10.97,
-   "nifty_cagr_pct": 12.09,
-   "excess_cagr_pct": -1.12,
-   "after_tax_cagr_pct": 8.89,
-   "nifty_after_tax_cagr_pct": 11.1,
+   "cagr_pct": 10.94,
+   "nifty_cagr_pct": 12.6,
+   "excess_cagr_pct": -1.66,
+   "after_tax_cagr_pct": 8.91,
+   "nifty_after_tax_cagr_pct": 11.58,
    "vol_pct": 22.0,
    "sharpe": 0.59,
-   "max_dd_pct": -36.6,
+   "max_dd_pct": -38.3,
    "nifty_max_dd_pct": -38.4,
-   "turnover_pct_yr": 195.0,
-   "beat_nifty_months_pct": 51.2,
-   "t_excess": -0.05,
+   "turnover_pct_yr": 194.0,
+   "beat_nifty_months_pct": 50.0,
+   "t_excess": -0.15,
    "sortino": 0.69,
-   "calmar": 0.3,
-   "longest_underwater_months": 31,
-   "worst_12m_pct": -27.9,
-   "beat_nifty_3y_windows_pct": 44.7,
-   "excess_first_half_pct": -4.86,
-   "excess_second_half_pct": 2.45,
+   "calmar": 0.29,
+   "longest_underwater_months": 40,
+   "worst_12m_pct": -27.6,
+   "beat_nifty_3y_windows_pct": 43.0,
+   "excess_first_half_pct": -6.27,
+   "excess_second_half_pct": 2.86,
    "yearly": {
     "2016": [
-     -4.4,
-     1.3
+     -4.2,
+     2.8
     ],
     "2017": [
-     51.7,
+     50.9,
      28.6
     ],
     "2018": [
-     -18.0,
+     -19.8,
      3.2
     ],
     "2019": [
-     -3.8,
+     -3.6,
      12.0
     ],
     "2020": [
-     14.8,
+     14.9,
      14.9
     ],
     "2021": [
-     27.6,
+     27.1,
      24.1
     ],
     "2022": [
-     -0.6,
+     -1.3,
      4.3
     ],
     "2023": [
-     25.7,
+     26.5,
      20.0
     ],
     "2024": [
-     38.5,
+     38.4,
      8.8
     ],
     "2025": [
@@ -664,8 +664,8 @@
      10.5
     ],
     "2026": [
-     11.6,
-     -3.0
+     14.3,
+     0.1
     ]
    },
    "label": "Plain momentum 12-1 (live until 2026-11-09)",
@@ -685,72 +685,72 @@
     "skip_watch": false,
     "review_days": 0
    },
-   "prob_skill_dsr": 27.8
+   "prob_skill_dsr": 23.5
   },
   "mom_nogate": {
-   "cagr_pct": 12.07,
-   "nifty_cagr_pct": 12.09,
-   "excess_cagr_pct": -0.02,
-   "after_tax_cagr_pct": 9.83,
-   "nifty_after_tax_cagr_pct": 11.1,
-   "vol_pct": 25.0,
-   "sharpe": 0.59,
-   "max_dd_pct": -43.0,
+   "cagr_pct": 11.76,
+   "nifty_cagr_pct": 12.6,
+   "excess_cagr_pct": -0.84,
+   "after_tax_cagr_pct": 9.56,
+   "nifty_after_tax_cagr_pct": 11.58,
+   "vol_pct": 24.8,
+   "sharpe": 0.58,
+   "max_dd_pct": -42.6,
    "nifty_max_dd_pct": -38.4,
-   "turnover_pct_yr": 171.0,
-   "beat_nifty_months_pct": 52.9,
-   "t_excess": 0.25,
-   "sortino": 0.71,
+   "turnover_pct_yr": 169.0,
+   "beat_nifty_months_pct": 54.1,
+   "t_excess": 0.12,
+   "sortino": 0.69,
    "calmar": 0.28,
    "longest_underwater_months": 37,
-   "worst_12m_pct": -29.9,
-   "beat_nifty_3y_windows_pct": 37.6,
-   "excess_first_half_pct": -2.13,
-   "excess_second_half_pct": 1.97,
+   "worst_12m_pct": -30.2,
+   "beat_nifty_3y_windows_pct": 39.5,
+   "excess_first_half_pct": -3.89,
+   "excess_second_half_pct": 2.11,
    "yearly": {
     "2016": [
-     0.2,
-     1.3
+     -0.6,
+     2.8
     ],
     "2017": [
-     52.7,
+     51.3,
      28.6
     ],
     "2018": [
-     -18.3,
+     -17.9,
      3.2
     ],
     "2019": [
-     5.8,
+     5.9,
      12.0
     ],
     "2020": [
-     12.8,
+     11.2,
      14.9
     ],
     "2021": [
-     31.0,
+     31.9,
      24.1
     ],
     "2022": [
-     -14.1,
+     -9.2,
      4.3
     ],
     "2023": [
-     30.0,
+     27.3,
      20.0
     ],
     "2024": [
-     36.7,
+     39.5,
      8.8
     ],
     "2025": [
-     -7.4,
+     -15.6,
      10.5
     ],
     "2026": [
-     13.2,
-     -3.0
+     16.6,
+     0.1
     ]
    },
    "label": "Plain momentum 12-1 without the trend gate",
@@ -770,25 +770,25 @@
     "skip_watch": false,
     "review_days": 0
    },
-   "prob_skill_dsr": 38.6
+   "prob_skill_dsr": 32.6
   }
  },
  "survivorship": {
-  "cagr_pct": 22.19,
-  "max_dd_pct": -39.2,
+  "cagr_pct": 22.65,
+  "max_dd_pct": -38.8,
   "n_candidates": 501
  },
  "gate_on_nifty": {
   "all_out": {
-   "gated_cagr_pct": 6.99,
-   "buyhold_cagr_pct": 11.07,
+   "gated_cagr_pct": 7.28,
+   "buyhold_cagr_pct": 11.37,
    "gated_max_dd_pct": -20.5,
    "buyhold_max_dd_pct": -38.4,
    "switches_per_year": 2.6
   },
   "half": {
-   "gated_cagr_pct": 9.18,
-   "buyhold_cagr_pct": 11.07,
+   "gated_cagr_pct": 9.48,
+   "buyhold_cagr_pct": 11.37,
    "gated_max_dd_pct": -27.3,
    "buyhold_max_dd_pct": -38.4,
    "switches_per_year": 2.6

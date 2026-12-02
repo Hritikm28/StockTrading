@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-02",
+  "made_at": "2026-12-02T07:42:48+05:30",
+  "pack_as_of": "2026-11-30",
+  "market_view": "GIFT Nifty points to a slightly lower open after Tuesday's 1% fall to 25,893, which was led by auto profit-booking after November sales. With the RBI policy later this week I expect a cautious, stock-specific day. Last night's pack wasn't rebuilt, so Tuesday's moves come from news reports.",
+  "picks": [
+    {"symbol": "TATACONSUM", "reason": "Tata Consumer fell 3.7% on Monday on 3.8 times normal volume, the worst Nifty stock that day, but it is now in focus for tax relief. Fresh positive news on a heavily sold stock that is still in a 20-day uptrend sets up a relief bounce.", "confidence": 2, "expected_move_pct": 1.2},
+    {"symbol": "BEL", "reason": "BEL was the top Sensex gainer on Tuesday (+1.9%) while the index fell, after 3.2 times normal volume on Monday. Defence holds up on the West Asia tensions, and BEL is 12% below its high, so the strength looks set to continue.", "confidence": 2, "expected_move_pct": 1.1},
+    {"symbol": "TMPV", "reason": "Tata Motors Passenger Vehicles was the top Nifty gainer on Tuesday (+4.2%), going against the auto sell-off after its November sales. It is still 35% below its 52-week high, so a sales-driven rerating has room to run.", "confidence": 2, "expected_move_pct": 1.2}
+  ],
+  "sources": [
+    "https://in.investing.com/news/stock-market-news/india-shares-lower-at-close-of-trade-nifty-50-down-098-5732046",
+    "https://www.indiatvnews.com/business/markets/sensex-falls-537-points-nifty-ends-below-25-900-as-auto-realty-and-banks-drag-2026-12-01-1060835",
+    "https://www.equitymaster.com/indian-share-markets/12/01/2026/Sensex-Today-Tanks-538-Points--Nifty-Below-26000--Nifty-Auto-Index-Down-196",
+    "https://web.matrixnews.in/news/nfwquw2zbbv4e/sensex-and-nifty-seen-opening-lower-after-tuesdays-losses",
+    "https://money9live.com/share-market/stocks-to-watch-december-2-tata-steel-apl-apollo-hero-motocorp-eicher-motors-paytm-meesho-lenskart-article-117140.html",
+    "https://hdfcsky.com/news/markets-set-for-lower-open-as-gift-nifty-slips-below-nifty-close-rbi-policy-gdp-data-in-focus-december-1-2026"
+  ]
+}

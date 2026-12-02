@@ -132,24 +132,88 @@
    "avg_pct": 2.298,
    "hits": 2,
    "excess_pct": 1.573
+  },
+  {
+   "date": "2026-12-01",
+   "made_at": "2026-12-01T02:12:37Z",
+   "cost_pct": 0.182,
+   "universe_n": 148,
+   "all_avg_pct": -0.267,
+   "all_hit_rate": 0.25,
+   "status": "scored",
+   "picks": [
+    {
+     "symbol": "M&M",
+     "net_pct": -2.408,
+     "open": 3499.9,
+     "close": 3422.0
+    },
+    {
+     "symbol": "EICHERMOT",
+     "net_pct": 0.56,
+     "open": 8010.5,
+     "close": 8070.0
+    },
+    {
+     "symbol": "KOTAKBANK",
+     "net_pct": 0.73,
+     "open": 515.0,
+     "close": 519.7
+    }
+   ],
+   "avg_pct": -0.373,
+   "hits": 0,
+   "excess_pct": -0.106
+  },
+  {
+   "date": "2026-12-02",
+   "made_at": "2026-12-02T02:12:50Z",
+   "cost_pct": 0.182,
+   "universe_n": 148,
+   "all_avg_pct": -0.855,
+   "all_hit_rate": 0.088,
+   "status": "scored",
+   "picks": [
+    {
+     "symbol": "TATACONSUM",
+     "net_pct": -2.166,
+     "open": 1134.5,
+     "close": 1112.0
+    },
+    {
+     "symbol": "BEL",
+     "net_pct": -0.302,
+     "open": 418.0,
+     "close": 417.5
+    },
+    {
+     "symbol": "TMPV",
+     "net_pct": -2.758,
+     "open": 269.8,
+     "close": 262.85
+    }
+   ],
+   "avg_pct": -1.742,
+   "hits": 0,
+   "excess_pct": -0.887
   }
  ],
  "summary": {
-  "days_scored": 4,
+  "days_scored": 6,
   "days_missed": 0,
   "since": "2026-11-24",
   "hit_pct": 1.0,
   "cost_pct": 0.182,
-  "avg_pct": 0.379,
-  "all_avg_pct": -0.119,
-  "excess_pct": 0.498,
-  "t_stat": 0.66,
-  "hit_rate": 0.333,
-  "all_hit_rate": 0.262,
+  "avg_pct": -0.1,
+  "all_avg_pct": -0.267,
+  "excess_pct": 0.167,
+  "t_stat": 0.32,
+  "hit_rate": 0.222,
+  "all_hit_rate": 0.231,
   "beat_days": 2,
-  "value": 101482,
-  "all_value": 99518,
+  "value": 99342,
+  "all_value": 98404,
   "verdict": "TOO_EARLY",
-  "verdict_text": "Only 4 day(s) graded; luck dominates until there are a few months of results."
+  "verdict_text": "Only 6 day(s) graded; luck dominates until there are a few months of results."
  }
 }

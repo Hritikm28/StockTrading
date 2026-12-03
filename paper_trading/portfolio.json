@@ -1,176 +1,115 @@
 {
  "inception": "2026-11-04",
  "start_capital": 1000000.0,
- "cash": 23045.49578084139,
+ "cash": 314.1534387577267,
  "holdings": {
   "CUPID.NS": {
    "shares": 194.08217485475814,
    "entry_date": "2026-11-05",
    "entry_price": 341.0,
    "cost_basis": 66600.47206423931,
-   "last_price": 431.15
+   "last_price": 429.15
   },
   "WELCORP.NS": {
    "shares": 26.831681717778594,
    "entry_date": "2026-11-05",
    "entry_price": 2462.0,
    "cost_basis": 63317.68079676692,
-   "last_price": 2364.2
+   "last_price": 2385.9
   },
   "TDPOWERSYS.NS": {
    "shares": 88.92674972706514,
    "entry_date": "2026-11-05",
    "entry_price": 732.2,
    "cost_basis": 59702.47437999261,
-   "last_price": 653.05
+   "last_price": 676.7
   },
   "ATHERENERG.NS": {
    "shares": 36.66731100991548,
    "entry_date": "2026-11-05",
    "entry_price": 1818.0,
    "cost_basis": 66874.18916628443,
-   "last_price": 1950.0
+   "last_price": 1978.0
   },
   "APARINDS.NS": {
    "shares": 4.058130542007719,
    "entry_date": "2026-11-05",
    "entry_price": 16150.0,
    "cost_basis": 62578.1976461883,
-   "last_price": 15010.0
+   "last_price": 15701.0
   },
   "SYRMA.NS": {
    "shares": 42.56764936133362,
    "entry_date": "2026-11-05",
    "entry_price": 1550.0,
    "cost_basis": 64851.39653145055,
-   "last_price": 1594.0
+   "last_price": 1600.7
   },
   "LAURUSLABS.NS": {
    "shares": 28.563174579012816,
    "entry_date": "2026-11-05",
    "entry_price": 2328.3,
    "cost_basis": 66974.06704556759,
-   "last_price": 2571.4
+   "last_price": 2553.0
   },
   "AZAD.NS": {
    "shares": 24.77764753340883,
    "entry_date": "2026-11-05",
    "entry_price": 2649.0,
    "cost_basis": 63952.35531183046,
-   "last_price": 2560.9
-  },
-  "POWERINDIA.NS": {
-   "shares": 2.2871181895542323,
-   "entry_date": "2026-11-05",
-   "entry_price": 29055.0,
-   "cost_basis": 65363.25312451778,
-   "last_price": 32270.0
+   "last_price": 2590.9
   },
   "MCX.NS": {
    "shares": 19.760386529077472,
    "entry_date": "2026-11-05",
    "entry_price": 3360.0,
    "cost_basis": 68476.51457,
-   "last_price": 3930.0
-  },
-  "CHENNPETRO.NS": {
-   "shares": 41.79579198470801,
-   "entry_date": "2026-11-05",
-   "entry_price": 1590.0,
-   "cost_basis": 63692.488423428666,
-   "last_price": 1270.9
+   "last_price": 4070.0
   },
   "BHEL.NS": {
    "shares": 155.4483660139798,
    "entry_date": "2026-11-05",
    "entry_price": 428.0,
    "cost_basis": 66088.12439992133,
-   "last_price": 446.5
+   "last_price": 445.8
   },
   "SONACOMS.NS": {
    "shares": 73.70938054715148,
    "entry_date": "2026-11-05",
    "entry_price": 900.0,
    "cost_basis": 66806.20085271259,
-   "last_price": 939.15
+   "last_price": 969.0
   },
-  "STLTECH.NS": {
-   "shares": 88.7267201547505,
-   "entry_date": "2026-11-05",
-   "entry_price": 790.0,
-   "cost_basis": 65442.465923820826,
-   "last_price": 674.65
+  "DIVISLAB.NS": {
+   "shares": 5.266816431322209,
+   "entry_date": "2026-12-03",
+   "entry_price": 12464.0,
+   "cost_basis": 65789.1161175056,
+   "last_price": 12681.0
   },
-  "HFCL.NS": {
-   "shares": 301.57101975144906,
-   "entry_date": "2026-11-05",
-   "entry_price": 225.6,
-   "cost_basis": 66234.623982438,
-   "last_price": 178.67
+  "MOTHERSON.NS": {
+   "shares": 390.9337779895189,
+   "entry_date": "2026-12-03",
+   "entry_price": 167.92,
+   "cost_basis": 65789.1161175056,
+   "last_price": 167.2
+  },
+  "FEDERALBNK.NS": {
+   "shares": 183.23963712491278,
+   "entry_date": "2026-12-03",
+   "entry_price": 358.25,
+   "cost_basis": 65789.1161175056,
+   "last_price": 349.0
+  },
+  "ZYDUSLIFE.NS": {
+   "shares": 54.65911740216487,
+   "entry_date": "2026-12-03",
+   "entry_price": 1201.0,
+   "cost_basis": 65789.1161175056,
+   "last_price": 1205.8
   }
  },
- "pending": [
-  {
-   "symbol": "POWERINDIA.NS",
-   "side": "SELL",
-   "decided_on": "2026-12-02",
-   "reason": "rank_dropped"
-  },
-  {
-   "symbol": "CHENNPETRO.NS",
-   "side": "SELL",
-   "decided_on": "2026-12-02",
-   "reason": "rank_dropped"
-  },
-  {
-   "symbol": "STLTECH.NS",
-   "side": "SELL",
-   "decided_on": "2026-12-02",
-   "reason": "rank_dropped"
-  },
-  {
-   "symbol": "HFCL.NS",
-   "side": "SELL",
-   "decided_on": "2026-12-02",
-   "reason": "rank_dropped"
-  },
-  {
-   "symbol": "DIVISLAB.NS",
-   "side": "BUY",
-   "decided_on": "2026-12-02",
-   "value": 65645.6,
-   "reason": "top_rank",
-   "rank": 5,
-   "score": 0.966
-  },
-  {
-   "symbol": "MOTHERSON.NS",
-   "side": "BUY",
-   "decided_on": "2026-12-02",
-   "value": 65645.6,
-   "reason": "top_rank",
-   "rank": 8,
-   "score": 0.934
-  },
-  {
-   "symbol": "FEDERALBNK.NS",
-   "side": "BUY",
-   "decided_on": "2026-12-02",
-   "value": 65645.6,
-   "reason": "top_rank",
-   "rank": 9,
-   "score": 0.922
-  },
-  {
-   "symbol": "ZYDUSLIFE.NS",
-   "side": "BUY",
-   "decided_on": "2026-12-02",
-   "value": 65645.6,
-   "reason": "top_rank",
-   "rank": 11,
-   "score": 0.902
-  }
- ],
+ "pending": [],
  "last_rebalance": "2026-12",
  "nav": [
   {
@@ -332,6 +271,14 @@
    "n_holdings": 15,
    "nifty": 25670.0,
    "momfund": 55142.25
+  },
+  {
+   "date": "2026-12-03",
+   "nav": 1032459.11,
+   "cash": 314.15,
+   "n_holdings": 15,
+   "nifty": 25648.5,
+   "momfund": 55441.65
   }
  ],
  "trades": [
@@ -604,13 +551,101 @@
    "shares": 153.81690140845072,
    "value": 32763.0,
    "reason": "trend_restored"
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "POWERINDIA.NS",
+   "side": "SELL",
+   "price": 32350.0,
+   "shares": 2.2871181895542323,
+   "fraction": 1.0,
+   "value": 73988.27,
+   "reason": "rank_dropped",
+   "pnl_pct": 12.94,
+   "gain": 8458.43,
+   "held_days": 28
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "CHENNPETRO.NS",
+   "side": "SELL",
+   "price": 1275.0,
+   "shares": 41.79579198470801,
+   "fraction": 1.0,
+   "value": 53289.63,
+   "reason": "rank_dropped",
+   "pnl_pct": -16.53,
+   "gain": -10527.29,
+   "held_days": 28
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "STLTECH.NS",
+   "side": "SELL",
+   "price": 674.85,
+   "shares": 88.7267201547505,
+   "fraction": 1.0,
+   "value": 59877.23,
+   "reason": "rank_dropped",
+   "pnl_pct": -8.71,
+   "gain": -5703.09,
+   "held_days": 28
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "HFCL.NS",
+   "side": "SELL",
+   "price": 178.48,
+   "shares": 301.57101975144906,
+   "fraction": 1.0,
+   "value": 53824.4,
+   "reason": "rank_dropped",
+   "pnl_pct": -18.93,
+   "gain": -12535.76,
+   "held_days": 28
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "DIVISLAB.NS",
+   "side": "BUY",
+   "price": 12464.0,
+   "shares": 5.266816431322209,
+   "value": 65645.6,
+   "reason": "top_rank"
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "MOTHERSON.NS",
+   "side": "BUY",
+   "price": 167.92,
+   "shares": 390.9337779895189,
+   "value": 65645.6,
+   "reason": "top_rank"
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "FEDERALBNK.NS",
+   "side": "BUY",
+   "price": 358.25,
+   "shares": 183.23963712491278,
+   "value": 65645.6,
+   "reason": "top_rank"
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "ZYDUSLIFE.NS",
+   "side": "BUY",
+   "price": 1201.0,
+   "shares": 54.65911740216487,
+   "value": 65645.6,
+   "reason": "top_rank"
   }
  ],
  "exposure": 1.0,
  "day_open": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "exposure": 1.0,
-  "last_rebalance": "2026-11"
+  "last_rebalance": "2026-12"
  },
  "corporate_actions": [
   {

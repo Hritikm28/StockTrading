@@ -196,24 +196,56 @@
    "avg_pct": -1.742,
    "hits": 0,
    "excess_pct": -0.887
+  },
+  {
+   "date": "2026-12-03",
+   "made_at": "2026-12-03T02:12:59Z",
+   "cost_pct": 0.182,
+   "universe_n": 148,
+   "all_avg_pct": -0.35,
+   "all_hit_rate": 0.135,
+   "status": "scored",
+   "picks": [
+    {
+     "symbol": "TRENT",
+     "net_pct": -0.356,
+     "open": 3451.0,
+     "close": 3445.0
+    },
+    {
+     "symbol": "DIVISLAB",
+     "net_pct": 1.559,
+     "open": 12464.0,
+     "close": 12681.0
+    },
+    {
+     "symbol": "BSE",
+     "net_pct": 1.149,
+     "open": 4025.0,
+     "close": 4078.6
+    }
+   ],
+   "avg_pct": 0.784,
+   "hits": 2,
+   "excess_pct": 1.134
   }
  ],
  "summary": {
-  "days_scored": 6,
+  "days_scored": 7,
   "days_missed": 0,
   "since": "2026-11-24",
   "hit_pct": 1.0,
   "cost_pct": 0.182,
-  "avg_pct": -0.1,
-  "all_avg_pct": -0.267,
-  "excess_pct": 0.167,
-  "t_stat": 0.32,
-  "hit_rate": 0.222,
-  "all_hit_rate": 0.231,
-  "beat_days": 2,
-  "value": 99342,
-  "all_value": 98404,
+  "avg_pct": 0.027,
+  "all_avg_pct": -0.278,
+  "excess_pct": 0.305,
+  "t_stat": 0.65,
+  "hit_rate": 0.286,
+  "all_hit_rate": 0.217,
+  "beat_days": 3,
+  "value": 100121,
+  "all_value": 98059,
   "verdict": "TOO_EARLY",
-  "verdict_text": "Only 6 day(s) graded; luck dominates until there are a few months of results."
+  "verdict_text": "Only 7 day(s) graded; luck dominates until there are a few months of results."
  }
 }

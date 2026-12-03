@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-02",
-  "total_signals": 199,
+  "generated": "2026-12-03",
+  "total_signals": 203,
   "cost_model_pct": 0.4,
   "benchmark": "NIFTY50",
   "metrics": {
     "1d": {
-      "n_trades": 199,
-      "win_rate": 31.7,
+      "n_trades": 203,
+      "win_rate": 31.5,
       "avg_ret": -0.78,
       "median_ret": -0.54,
       "avg_win": 0.91,
       "avg_loss": -1.56,
-      "sharpe": -6.49,
+      "sharpe": -6.48,
       "best": 3.96,
       "worst": -11.59,
-      "avg_nifty": -0.1,
-      "avg_excess": -0.68,
-      "beat_nifty_rate": 32.7,
+      "avg_nifty": -0.11,
+      "avg_excess": -0.67,
+      "beat_nifty_rate": 33.0,
       "by_symbol": {
         "AARTIIND.NS": {
           "n": 4,
@@ -189,9 +189,9 @@
           "avg_ret": -0.3
         },
         "DIVISLAB.NS": {
-          "n": 8,
-          "win_rate": 25.0,
-          "avg_ret": -0.75
+          "n": 9,
+          "win_rate": 33.3,
+          "avg_ret": -0.52
         },
         "DMART.NS": {
           "n": 1,
@@ -207,6 +207,11 @@
           "n": 2,
           "win_rate": 50.0,
           "avg_ret": -0.38
+        },
+        "FEDERALBNK.NS": {
+          "n": 1,
+          "win_rate": 0.0,
+          "avg_ret": -2.98
         },
         "GRASIM.NS": {
           "n": 3,
@@ -292,6 +297,11 @@
           "n": 2,
           "win_rate": 0.0,
           "avg_ret": -0.48
+        },
+        "MOTHERSON.NS": {
+          "n": 1,
+          "win_rate": 0.0,
+          "avg_ret": -0.83
         },
         "NESTLEIND.NS": {
           "n": 1,
@@ -407,6 +417,11 @@
           "n": 2,
           "win_rate": 0.0,
           "avg_ret": -2.92
+        },
+        "ZYDUSLIFE.NS": {
+          "n": 1,
+          "win_rate": 0.0,
+          "avg_ret": 0.0
         }
       }
     },
@@ -1631,11 +1646,11 @@
   },
   "track_record": {
     "inception": "2026-05-25",
-    "last_graded": "2026-11-06",
-    "days_live": 22,
-    "total_trades": 199,
-    "cum_net_pct": -14.06,
-    "cum_nifty_pct": -2.24,
-    "cum_excess_pct": -11.82
+    "last_graded": "2026-12-02",
+    "days_live": 23,
+    "total_trades": 203,
+    "cum_net_pct": -14.59,
+    "cum_nifty_pct": -2.74,
+    "cum_excess_pct": -11.85
   }
 }

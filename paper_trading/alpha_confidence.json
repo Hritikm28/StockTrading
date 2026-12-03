@@ -1,13 +1,13 @@
 {
-  "mean_rev": {
-    "multiplier": 0.835,
-    "win_rate": 45.9,
-    "n": 61
-  },
   "delivery_pct": {
     "multiplier": 0.983,
     "win_rate": 54.1,
     "n": 37
+  },
+  "mean_rev": {
+    "multiplier": 0.835,
+    "win_rate": 45.9,
+    "n": 61
   },
   "corp_event": {
     "multiplier": 1.0,
@@ -34,6 +34,11 @@
     "win_rate": 53.3,
     "n": 30
   },
+  "hi52": {
+    "multiplier": 1.0,
+    "win_rate": 92.3,
+    "n": 13
+  },
   "mom_riskadj": {
     "multiplier": 0.97,
     "win_rate": 53.3,
@@ -43,11 +48,6 @@
     "multiplier": 1.0,
     "win_rate": 80.0,
     "n": 5
-  },
-  "hi52": {
-    "multiplier": 1.0,
-    "win_rate": 92.3,
-    "n": 13
   },
   "quality": {
     "multiplier": 1.0,

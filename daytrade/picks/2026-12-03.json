@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-03",
+  "made_at": "2026-12-03T07:42:58+05:30",
+  "pack_as_of": "2026-12-02",
+  "market_view": "GIFT Nifty signals are mixed going into the RBI's decision tomorrow, where a 25 bps hike is widely expected, and Brent is back above $96. I expect a cautious, range-bound session where rate-insensitive leaders at 52-week highs hold up better than banks and laggards.",
+  "picks": [
+    {"symbol": "TRENT", "reason": "Trent rose 3.8% to a fresh 52-week high on 2.7 times normal volume, the strongest large-cap move in a down market. A breakout on heavy volume in a consumption name that doesn't depend on rates tends to follow through early in the next session.", "confidence": 2, "expected_move_pct": 1.2},
+    {"symbol": "DIVISLAB", "reason": "Divi's is at a 52-week high after rising 23.7% in 20 days and 2.6% yesterday. Pharma exporters are defensive and benefit from a rupee near 93, which makes them a good place for money to sit ahead of a likely rate hike.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "BSE", "reason": "BSE received SEBI approval to launch derivatives on the MSCI BSE India index, a new revenue line, after the stock fell 2.7% on light volume yesterday. Motilal Oswal also lists it among its December Nifty picks, so the news should spark a rebound.", "confidence": 2, "expected_move_pct": 1.5}
+  ],
+  "sources": [
+    "https://scanx.trade/stock-market-news/markets/stocks-watch-today-december-3-2026-bharat-petroleum-jio-platforms/57807035",
+    "https://www.zeebiz.com/market-news/news-motilal-oswals-december-stock-picks-bharti-airtel-icici-bank-bel-titan-among-11-nifty-bets-full-list-406316",
+    "https://univest.in/blogs/rbi-policy-december-2026-preview",
+    "https://www.stockezee.com/gift-nifty-live",
+    "https://www.quantsapp.com/gift-nifty"
+  ]
+}

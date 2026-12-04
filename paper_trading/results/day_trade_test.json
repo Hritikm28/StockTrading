@@ -228,24 +228,56 @@
    "avg_pct": 0.784,
    "hits": 2,
    "excess_pct": 1.134
+  },
+  {
+   "date": "2026-12-04",
+   "made_at": "2026-12-04T02:12:14Z",
+   "cost_pct": 0.182,
+   "universe_n": 148,
+   "all_avg_pct": -0.246,
+   "all_hit_rate": 0.189,
+   "status": "scored",
+   "picks": [
+    {
+     "symbol": "CIPLA",
+     "net_pct": -0.182,
+     "open": 1470.0,
+     "close": 1470.0
+    },
+    {
+     "symbol": "DRREDDY",
+     "net_pct": -1.72,
+     "open": 1405.2,
+     "close": 1383.6
+    },
+    {
+     "symbol": "APOLLOHOSP",
+     "net_pct": -1.553,
+     "open": 9410.0,
+     "close": 9281.0
+    }
+   ],
+   "avg_pct": -1.152,
+   "hits": 0,
+   "excess_pct": -0.906
   }
  ],
  "summary": {
-  "days_scored": 7,
+  "days_scored": 8,
   "days_missed": 0,
   "since": "2026-11-24",
   "hit_pct": 1.0,
   "cost_pct": 0.182,
-  "avg_pct": 0.027,
-  "all_avg_pct": -0.278,
-  "excess_pct": 0.305,
-  "t_stat": 0.65,
-  "hit_rate": 0.286,
-  "all_hit_rate": 0.217,
+  "avg_pct": -0.121,
+  "all_avg_pct": -0.274,
+  "excess_pct": 0.154,
+  "t_stat": 0.36,
+  "hit_rate": 0.25,
+  "all_hit_rate": 0.214,
   "beat_days": 3,
-  "value": 100121,
-  "all_value": 98059,
+  "value": 98968,
+  "all_value": 97818,
   "verdict": "TOO_EARLY",
-  "verdict_text": "Only 7 day(s) graded; luck dominates until there are a few months of results."
+  "verdict_text": "Only 8 day(s) graded; luck dominates until there are a few months of results."
  }
 }

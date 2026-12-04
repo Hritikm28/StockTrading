@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-04",
+  "made_at": "2026-12-04T07:42:13+05:30",
+  "pack_as_of": "2026-12-03",
+  "market_view": "The RBI announces its policy at 10:00 IST, with a 25-50 bps hike widely expected, and GIFT Nifty signals conflict on the open. I expect a volatile, risk-off day for banks, autos and realty, while defensive healthcare, already yesterday's leading sector, holds up best.",
+  "picks": [
+    {"symbol": "CIPLA", "reason": "Cipla rose 2.2% on 2.6 times normal volume, the heaviest large-cap buying in the pack, as money moved into pharma. A rate hike barely affects export-led pharma earnings, and the stock is only 4% below its high.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "DRREDDY", "reason": "Dr Reddy's closed at a 52-week high after a 2.9% gain on 1.5 times normal volume and is on today's watchlists. A rate-insensitive exporter breaking out with a rupee near 93 should keep attracting money on a policy-risk day.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "APOLLOHOSP", "reason": "Apollo Hospitals hit a 52-week high (+3.0%) as hospital stocks rallied together (Max Healthcare +5.9%), and Motilal Oswal lists it among its December Nifty picks. Hospital demand doesn't depend on rates, so it is a defensive momentum pick for a hike day.", "confidence": 2, "expected_move_pct": 1.0}
+  ],
+  "sources": [
+    "https://upstox.com/news/market-news/stocks/gift-nifty-futures-signal-gap-down-open-for-indian-stocks-ahead-of-rbi-mpc-outcome-key-things-to-track-today/article-204446/",
+    "https://hdfcsky.com/news/gift-nifty-signals-higher-open-for-sensex-nifty-on-friday-2",
+    "https://www.zeebiz.com/market-news/news-stocks-to-watch-december-4-ksh-international-tvs-motor-paras-defence-nbcc-emcure-pharma-in-focus-today-406417",
+    "https://aa.com.tr/en/economy/us-stocks-close-mixed-as-nasdaq-rises-dow-slips-ahead-of-jobs-report/4147304",
+    "https://www.zeebiz.com/market-news/news-motilal-oswals-december-stock-picks-bharti-airtel-icici-bank-bel-titan-among-11-nifty-bets-full-list-406316"
+  ]
+}

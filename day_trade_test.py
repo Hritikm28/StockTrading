@@ -310,12 +310,15 @@ def grade_all(today: date, picks: Dict[str, Tuple[Dict, Optional[str]]],
 
 
 # ---------------------------------------------------------------------------
-# The owner's second rule, tracked alongside (asked for on 2026-12-06):
-# buy at the 09:15 open, then sell the moment the price is TARGET_PCT above
-# the buying price, on that day or any later day. No stop-loss, so a pick
-# that never gets there stays open; it is valued at the latest close.
+# The owner's other rules, tracked alongside the same-day rule (A):
+#   B (asked 2026-12-06): buy at the 09:15 open, sell the moment the price is
+#     TARGET_PCT above the buy, that day or any later day. No stop-loss, so a
+#     pick that never gets there stays open, valued at the latest close.
+#   C (asked 2026-12-06): B plus a stop-loss: also sell if the price falls
+#     STOP_PCT below the buy.
 # ---------------------------------------------------------------------------
 TARGET_PCT = 1.0        # sell when the price is this much above the buy
+STOP_PCT = 3.0          # rule C: sell when it is this much below the buy
 
 
 def target_cost_pct(same_day: bool) -> float:
@@ -337,8 +340,10 @@ def _weekdays(start: date, end: date) -> List[date]:
 
 
 def track_targets(state: Dict, days: List[Dict], today: date,
-                  fetch: Callable[[date], Optional[pd.DataFrame]]) -> Dict:
-    """Follow every scored pick under the sell-at-+TARGET_PCT rule.
+                  fetch: Callable[[date], Optional[pd.DataFrame]],
+                  stop_pct: Optional[float] = None) -> Dict:
+    """Follow every scored pick under the sell-at-+TARGET_PCT rule (B), or
+    with `stop_pct`, also sell at -stop_pct (C).
 
     `fetch(day)` gives that day's rows with open, high, close and prevclose
     (bhav_history.fetch_day with extra=True): an empty frame on a holiday,
@@ -346,6 +351,10 @@ def track_targets(state: Dict, days: List[Dict], today: date,
 
     The sell is a limit order at the target: it fills at the target when
     the day's high reaches it, or at the open if a later day opens above it.
+    The stop is a stop-loss order: it fills at the stop when the day's low
+    reaches it, or at the open if a later day opens below it. Daily bars
+    don't show which came first on a day that touched both, so that day is
+    counted as stopped out (the cautious reading).
     Splits and bonuses are handled with NSE's adjusted previous close."""
     positions = [dict(p) for p in state.get('positions', [])]
     have = {(p['entry_date'], p['symbol']) for p in positions}
@@ -357,6 +366,8 @@ def track_targets(state: Dict, days: List[Dict], today: date,
                 positions.append({'symbol': p['symbol'], 'entry_date': d['date'],
                                   'entry': float(p['open']),
                                   'target': float(p['open']) * (1 + TARGET_PCT / 100),
+                                  'stop': (float(p['open']) * (1 - stop_pct / 100)
+                                           if stop_pct else None),
                                   'status': 'open', 'checked_to': None,
                                   'last_close': None})
                 have.add((d['date'], p['symbol']))
@@ -381,22 +392,30 @@ def track_targets(state: Dict, days: List[Dict], today: date,
                     continue              # holiday, or the stock didn't trade
                 r = px.loc[p['symbol']]
                 o, c = float(r['open']), float(r['close'])
-                h = float(r['high']) if pd.notna(r.get('high')) else c
+                h = float(r['high']) if pd.notna(r.get('high')) else max(o, c)
+                lo = float(r['low']) if pd.notna(r.get('low')) else min(o, c)
                 pc = float(r['prevclose']) if pd.notna(r.get('prevclose')) else 0.0
                 if not entry_day and p['last_close'] and pc > 0 \
                         and abs(pc / p['last_close'] - 1) > 0.005:
                     f = pc / p['last_close']          # split / bonus
                     p['entry'] *= f
                     p['target'] *= f
-                if not entry_day and o >= p['target']:
-                    exit_px = o
+                    if p.get('stop'):
+                        p['stop'] *= f
+                stop = p.get('stop')
+                if stop and not entry_day and o <= stop:
+                    exit_px, why = o, 'stop'
+                elif not entry_day and o >= p['target']:
+                    exit_px, why = o, 'target'
+                elif stop and lo <= stop:
+                    exit_px, why = stop, 'stop'
                 elif h >= p['target']:
-                    exit_px = p['target']
+                    exit_px, why = p['target'], 'target'
                 else:
                     p['last_close'] = c
                     continue
                 p.update(status='closed', exit_date=day.isoformat(), exit=exit_px,
-                         same_day=entry_day)
+                         same_day=entry_day, exit_reason=why)
 
     for p in positions:
         if p['status'] == 'closed':
@@ -411,10 +430,12 @@ def track_targets(state: Dict, days: List[Dict], today: date,
                                            date.fromisoformat(p['checked_to']))) - 1
         else:
             p['net_pct'] = None
-    return {'rule': (f"Buy at the 09:15 open; sell when the price is "
-                     f"{TARGET_PCT:g}% above the buy, that day or later. No "
-                     "stop-loss: picks that never get there stay open, valued "
-                     "at the latest close."),
+    rule = (f"Buy at the 09:15 open; sell when the price is {TARGET_PCT:g}% "
+            "above the buy, that day or later. " +
+            (f"Also sell if it falls {stop_pct:g}% below the buy." if stop_pct else
+             "No stop-loss: picks that never get there stay open, valued at "
+             "the latest close."))
+    return {'rule': rule,
             'positions': positions, 'summary': target_summary(positions, days)}
 
 
@@ -422,6 +443,7 @@ def target_summary(positions: List[Dict], days: List[Dict]) -> Dict:
     """Rs 1 lakh per pick under each rule, on the same picks."""
     valued = [p for p in positions if p.get('net_pct') is not None]
     closed = [p for p in valued if p['status'] == 'closed']
+    hit = [p for p in closed if p.get('exit_reason', 'target') == 'target']
     still = [p for p in valued if p['status'] == 'open']
     keys = {(p['entry_date'], p['symbol']) for p in valued}
     same_day = [q['net_pct'] or 0.0 for d in days if d.get('status') == 'scored'
@@ -429,10 +451,11 @@ def target_summary(positions: List[Dict], days: List[Dict]) -> Dict:
     lakh = lambda xs: round(sum(1000 * x for x in xs))
     return {
         'picks': len(valued),
-        'sold_at_target': len(closed),
+        'sold_at_target': len(hit),
+        'stopped_out': len(closed) - len(hit),
         'sold_same_day': sum(p['same_day'] for p in closed),
-        'avg_days_to_target': (round(float(np.mean([p['days_held'] for p in closed])), 1)
-                               if closed else None),
+        'avg_days_to_target': (round(float(np.mean([p['days_held'] for p in hit])), 1)
+                               if hit else None),
         'still_open': len(still),
         'open_avg_pct': (round(float(np.mean([p['net_pct'] for p in still])), 2)
                          if still else None),
@@ -497,19 +520,32 @@ def weekly_html(res: Dict) -> str:
         f"<b>{s['hit_rate'] * 100:.0f}%</b>, random <b>{s['all_hit_rate'] * 100:.0f}%</b></li>"
         f"<li>₹1,00,000 traded this way every day: Claude <b>₹{s['value']:,}</b>, "
         f"random <b>₹{s['all_value']:,}</b></li>"
-        + _target_li(res.get('target')) + "</ul>")
+        + _target_li(res.get('target'), res.get('target_stop')) + "</ul>")
 
 
-def _target_li(t: Optional[Dict]) -> str:
-    s = (t or {}).get('summary') or {}
-    if not s.get('picks'):
+def _target_li(b: Optional[Dict], c: Optional[Dict] = None) -> str:
+    """The three rules side by side, Rs 1 lakh a pick, open positions at
+    the latest close."""
+    sb = (b or {}).get('summary') or {}
+    sc = (c or {}).get('summary') or {}
+    if not sb.get('picks'):
         return ""
-    stuck = (f"; {s['still_open']} still waiting (average {_fmt(s['open_avg_pct'])}, "
-             f"₹{s['capital_stuck_rupees']:,} tied up)" if s['still_open'] else "")
-    return (f"<li>Sell-at-+{TARGET_PCT:g}% rule (any day, no stop-loss), ₹1 lakh a "
-            f"pick: {s['sold_at_target']} of {s['picks']} sold at the target{stuck}. "
-            f"Profit so far <b>₹{s['pnl_rupees']:,}</b> vs <b>₹{s['same_day_rule_pnl_rupees']:,}</b> "
-            f"selling every pick at the close</li>")
+
+    def waiting(s):
+        return (f"; {s['still_open']} still waiting (average {_fmt(s['open_avg_pct'])}, "
+                f"₹{s['capital_stuck_rupees']:,} tied up)" if s['still_open'] else "")
+    out = (f"<li>Profit so far, ₹1 lakh a pick: <b>A</b> sell at the close "
+           f"<b>₹{sb['same_day_rule_pnl_rupees']:,}</b>; <b>B</b> sell at "
+           f"+{TARGET_PCT:g}% any day <b>₹{sb['pnl_rupees']:,}</b>")
+    if sc.get('picks'):
+        out += (f"; <b>C</b> B with a {STOP_PCT:g}% stop-loss "
+                f"<b>₹{sc['pnl_rupees']:,}</b>")
+    out += (f"</li><li>B: {sb['sold_at_target']} of {sb['picks']} sold at the "
+            f"target{waiting(sb)}</li>")
+    if sc.get('picks'):
+        out += (f"<li>C: {sc['sold_at_target']} sold at the target, "
+                f"{sc['stopped_out']} stopped out{waiting(sc)}</li>")
+    return out
 
 
 # ---------------------------------------------------------------------------
@@ -549,13 +585,21 @@ def main_grade(today: date):
                      res.get('days', []))
     out = {'about': __doc__.strip().split('\n\n')[0], 'days': days,
            'summary': scorecard(days)}
-    try:
-        out['target'] = track_targets(res.get('target', {}), days, today,
-                                      lambda d: bh.fetch_day(d, extra=True))
-    except Exception as e:              # never let it break the main grade
-        print(f"Target-rule tracking skipped: {e}")
-        if res.get('target'):
-            out['target'] = res['target']
+    cache: Dict[date, Optional[pd.DataFrame]] = {}
+
+    def fetch(d):
+        if cache.get(d) is None:
+            cache[d] = bh.fetch_day(d, extra=True)
+        return cache[d]
+
+    for key, stop in (('target', None), ('target_stop', STOP_PCT)):
+        try:                            # never let these break the main grade
+            out[key] = track_targets(res.get(key, {}), days, today, fetch,
+                                     stop_pct=stop)
+        except Exception as e:
+            print(f"Rule tracking ({key}) skipped: {e}")
+            if res.get(key):
+                out[key] = res[key]
     RESULTS_FILE.parent.mkdir(parents=True, exist_ok=True)
     RESULTS_FILE.write_text(json.dumps(out, indent=1))
     s = out['summary']

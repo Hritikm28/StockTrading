@@ -259,13 +259,56 @@ def test_target_rule_adjusts_for_a_bonus_issue():
     assert p['net_pct'] == pytest.approx(0 - dt.target_cost_pct(False), abs=1e-3)
 
 
-def test_weekly_email_mentions_the_target_rule():
+def test_stop_loss_rule_sells_losers_at_minus_three_percent():
+    days = [scored_day('2026-11-25', ('AAA', 100, -1.0), ('BBB', 100, -1.0),
+                       ('CCC', 100, 0.5), ('DDD', 100, -5.0))]
+    feed = {
+        date(2026, 11, 25): bars({'AAA': (100, 100.5, 99, 99),
+                                  'BBB': (100, 100.4, 99, 99),
+                                  'CCC': (100, 101.5, 100.5, 99),   # touches both
+                                  'DDD': (100, 100.2, 95, 99)}),
+        date(2026, 11, 26): bars({'AAA': (98, 98.5, 97.5, 99),
+                                  'BBB': (95, 96, 95.5, 99)}),      # gaps below
+        date(2026, 11, 27): bars({'AAA': (97.5, 101.2, 101, 97.5)}),
+    }
+    lows = {('CCC', date(2026, 11, 25)): 96.5, ('DDD', date(2026, 11, 25)): 94.8,
+            ('AAA', date(2026, 11, 26)): 97.2, ('BBB', date(2026, 11, 26)): 94.5,
+            ('AAA', date(2026, 11, 27)): 97.4}
+
+    def fetch(d):
+        r = feed.get(d)
+        if r is not None:
+            r = r.copy()
+            r['low'] = [lows.get((s, d), min(o, c)) for s, o, c in
+                        zip(r['symbol'], r['open'], r['close'])]
+        return r
+    c = dt.track_targets({}, days, date(2026, 11, 27), fetch, stop_pct=3.0)
+    by = {p['symbol']: p for p in c['positions']}
+    assert by['AAA']['exit_reason'] == 'target' and by['AAA']['exit_date'] == '2026-11-27'
+    assert by['BBB']['exit_reason'] == 'stop' and by['BBB']['exit'] == 95   # at the open
+    # touched both on one day: counted as stopped out (the cautious reading)
+    assert by['CCC']['exit_reason'] == 'stop' and by['CCC']['same_day']
+    assert by['CCC']['net_pct'] == pytest.approx(-3 - dt.COST_PCT, abs=1e-3)
+    assert by['DDD']['exit'] == pytest.approx(97)
+    s = c['summary']
+    assert s['sold_at_target'] == 1 and s['stopped_out'] == 3 and s['still_open'] == 0
+    # without the stop (B), DDD is still open at -5% and CCC is sold at +1%
+    b = dt.track_targets({}, days, date(2026, 11, 27), fetch)
+    byb = {p['symbol']: p for p in b['positions']}
+    assert byb['DDD']['status'] == 'open' and byb['CCC']['exit_reason'] == 'target'
+
+
+def test_weekly_email_compares_the_three_rules():
     res = {'summary': dt.scorecard([{'date': '2026-11-25', 'status': 'scored',
                                      'hits': 1, 'all_hit_rate': 0.2,
                                      'avg_pct': 1, 'all_avg_pct': 0,
                                      'excess_pct': 1}]),
            'target': {'summary': {'picks': 3, 'sold_at_target': 2, 'still_open': 1,
                                   'open_avg_pct': -2.0, 'capital_stuck_rupees': 100_000,
-                                  'pnl_rupees': 500, 'same_day_rule_pnl_rupees': 300}}}
+                                  'pnl_rupees': 500, 'same_day_rule_pnl_rupees': 300}},
+           'target_stop': {'summary': {'picks': 3, 'sold_at_target': 2,
+                                       'stopped_out': 1, 'still_open': 0,
+                                       'pnl_rupees': -400}}}
     html = dt.weekly_html(res)
-    assert 'Sell-at-+1% rule' in html and '₹100,000 tied up' in html
+    assert '<b>A</b>' in html and '<b>B</b>' in html and '<b>C</b>' in html
+    assert '₹100,000 tied up' in html and '1 stopped out' in html and '₹-400' in html

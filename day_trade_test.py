@@ -310,6 +310,141 @@ def grade_all(today: date, picks: Dict[str, Tuple[Dict, Optional[str]]],
 
 
 # ---------------------------------------------------------------------------
+# The owner's second rule, tracked alongside (asked for on 2026-12-06):
+# buy at the 09:15 open, then sell the moment the price is TARGET_PCT above
+# the buying price, on that day or any later day. No stop-loss, so a pick
+# that never gets there stays open; it is valued at the latest close.
+# ---------------------------------------------------------------------------
+TARGET_PCT = 1.0        # sell when the price is this much above the buy
+
+
+def target_cost_pct(same_day: bool) -> float:
+    """Costs as % of the buy: same-day (intraday) if sold the day it was
+    bought, delivery (STT both ways, DP charge) if held overnight."""
+    if same_day:
+        return COST_PCT
+    from costs import buy_cost, sell_cost
+    return (buy_cost(NOTIONAL) + sell_cost(NOTIONAL)) / NOTIONAL * 100
+
+
+def _weekdays(start: date, end: date) -> List[date]:
+    out, d = [], start
+    while d <= end:
+        if d.weekday() < 5:
+            out.append(d)
+        d += timedelta(days=1)
+    return out
+
+
+def track_targets(state: Dict, days: List[Dict], today: date,
+                  fetch: Callable[[date], Optional[pd.DataFrame]]) -> Dict:
+    """Follow every scored pick under the sell-at-+TARGET_PCT rule.
+
+    `fetch(day)` gives that day's rows with open, high, close and prevclose
+    (bhav_history.fetch_day with extra=True): an empty frame on a holiday,
+    None if the download failed (then stop and retry next run).
+
+    The sell is a limit order at the target: it fills at the target when
+    the day's high reaches it, or at the open if a later day opens above it.
+    Splits and bonuses are handled with NSE's adjusted previous close."""
+    positions = [dict(p) for p in state.get('positions', [])]
+    have = {(p['entry_date'], p['symbol']) for p in positions}
+    for d in days:
+        if d.get('status') != 'scored':
+            continue
+        for p in d.get('picks', []):
+            if p.get('symbol') and p.get('open') and (d['date'], p['symbol']) not in have:
+                positions.append({'symbol': p['symbol'], 'entry_date': d['date'],
+                                  'entry': float(p['open']),
+                                  'target': float(p['open']) * (1 + TARGET_PCT / 100),
+                                  'status': 'open', 'checked_to': None,
+                                  'last_close': None})
+                have.add((d['date'], p['symbol']))
+
+    def first_day(p):
+        return (date.fromisoformat(p['entry_date']) if p['checked_to'] is None
+                else date.fromisoformat(p['checked_to']) + timedelta(days=1))
+
+    open_pos = [p for p in positions if p['status'] == 'open']
+    if open_pos:
+        for day in _weekdays(min(first_day(p) for p in open_pos), today):
+            rows = fetch(day)
+            if rows is None or (not len(rows) and day >= today):
+                break                     # not out yet / failed: next run
+            px = rows.drop_duplicates('symbol').set_index('symbol') if len(rows) else None
+            for p in positions:
+                if p['status'] != 'open' or first_day(p) > day:
+                    continue
+                entry_day = p['checked_to'] is None
+                p['checked_to'] = day.isoformat()
+                if px is None or p['symbol'] not in px.index:
+                    continue              # holiday, or the stock didn't trade
+                r = px.loc[p['symbol']]
+                o, c = float(r['open']), float(r['close'])
+                h = float(r['high']) if pd.notna(r.get('high')) else c
+                pc = float(r['prevclose']) if pd.notna(r.get('prevclose')) else 0.0
+                if not entry_day and p['last_close'] and pc > 0 \
+                        and abs(pc / p['last_close'] - 1) > 0.005:
+                    f = pc / p['last_close']          # split / bonus
+                    p['entry'] *= f
+                    p['target'] *= f
+                if not entry_day and o >= p['target']:
+                    exit_px = o
+                elif h >= p['target']:
+                    exit_px = p['target']
+                else:
+                    p['last_close'] = c
+                    continue
+                p.update(status='closed', exit_date=day.isoformat(), exit=exit_px,
+                         same_day=entry_day)
+
+    for p in positions:
+        if p['status'] == 'closed':
+            gross = (p['exit'] / p['entry'] - 1) * 100
+            p['net_pct'] = round(gross - target_cost_pct(p['same_day']), 3)
+            p['days_held'] = len(_weekdays(date.fromisoformat(p['entry_date']),
+                                           date.fromisoformat(p['exit_date']))) - 1
+        elif p['last_close']:
+            gross = (p['last_close'] / p['entry'] - 1) * 100
+            p['net_pct'] = round(gross - target_cost_pct(False), 3)
+            p['days_held'] = len(_weekdays(date.fromisoformat(p['entry_date']),
+                                           date.fromisoformat(p['checked_to']))) - 1
+        else:
+            p['net_pct'] = None
+    return {'rule': (f"Buy at the 09:15 open; sell when the price is "
+                     f"{TARGET_PCT:g}% above the buy, that day or later. No "
+                     "stop-loss: picks that never get there stay open, valued "
+                     "at the latest close."),
+            'positions': positions, 'summary': target_summary(positions, days)}
+
+
+def target_summary(positions: List[Dict], days: List[Dict]) -> Dict:
+    """Rs 1 lakh per pick under each rule, on the same picks."""
+    valued = [p for p in positions if p.get('net_pct') is not None]
+    closed = [p for p in valued if p['status'] == 'closed']
+    still = [p for p in valued if p['status'] == 'open']
+    keys = {(p['entry_date'], p['symbol']) for p in valued}
+    same_day = [q['net_pct'] or 0.0 for d in days if d.get('status') == 'scored'
+                for q in d['picks'] if (d['date'], q.get('symbol')) in keys]
+    lakh = lambda xs: round(sum(1000 * x for x in xs))
+    return {
+        'picks': len(valued),
+        'sold_at_target': len(closed),
+        'sold_same_day': sum(p['same_day'] for p in closed),
+        'avg_days_to_target': (round(float(np.mean([p['days_held'] for p in closed])), 1)
+                               if closed else None),
+        'still_open': len(still),
+        'open_avg_pct': (round(float(np.mean([p['net_pct'] for p in still])), 2)
+                         if still else None),
+        'open_worst_pct': min((p['net_pct'] for p in still), default=None),
+        'pnl_rupees': lakh(p['net_pct'] for p in valued),
+        'pnl_booked_rupees': lakh(p['net_pct'] for p in closed),
+        'same_day_rule_pnl_rupees': lakh(same_day),
+        'capital_stuck_rupees': int(NOTIONAL * len(still)),
+    }
+
+
+# ---------------------------------------------------------------------------
 # Email
 # ---------------------------------------------------------------------------
 def _fmt(v):
@@ -361,7 +496,20 @@ def weekly_html(res: Dict) -> str:
         f"<li>Picks that made {s['hit_pct']:.0f}% or more: Claude "
         f"<b>{s['hit_rate'] * 100:.0f}%</b>, random <b>{s['all_hit_rate'] * 100:.0f}%</b></li>"
         f"<li>₹1,00,000 traded this way every day: Claude <b>₹{s['value']:,}</b>, "
-        f"random <b>₹{s['all_value']:,}</b></li></ul>")
+        f"random <b>₹{s['all_value']:,}</b></li>"
+        + _target_li(res.get('target')) + "</ul>")
+
+
+def _target_li(t: Optional[Dict]) -> str:
+    s = (t or {}).get('summary') or {}
+    if not s.get('picks'):
+        return ""
+    stuck = (f"; {s['still_open']} still waiting (average {_fmt(s['open_avg_pct'])}, "
+             f"₹{s['capital_stuck_rupees']:,} tied up)" if s['still_open'] else "")
+    return (f"<li>Sell-at-+{TARGET_PCT:g}% rule (any day, no stop-loss), ₹1 lakh a "
+            f"pick: {s['sold_at_target']} of {s['picks']} sold at the target{stuck}. "
+            f"Profit so far <b>₹{s['pnl_rupees']:,}</b> vs <b>₹{s['same_day_rule_pnl_rupees']:,}</b> "
+            f"selling every pick at the close</li>")
 
 
 # ---------------------------------------------------------------------------
@@ -401,6 +549,13 @@ def main_grade(today: date):
                      res.get('days', []))
     out = {'about': __doc__.strip().split('\n\n')[0], 'days': days,
            'summary': scorecard(days)}
+    try:
+        out['target'] = track_targets(res.get('target', {}), days, today,
+                                      lambda d: bh.fetch_day(d, extra=True))
+    except Exception as e:              # never let it break the main grade
+        print(f"Target-rule tracking skipped: {e}")
+        if res.get('target'):
+            out['target'] = res['target']
     RESULTS_FILE.parent.mkdir(parents=True, exist_ok=True)
     RESULTS_FILE.write_text(json.dumps(out, indent=1))
     s = out['summary']

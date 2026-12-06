@@ -191,3 +191,81 @@ def test_pack_ignores_a_holiday_copy_of_the_day_before():
         frames[f'S{i}'] = pd.DataFrame({'Close': c, 'Volume': 1000.0}, index=idx)
     p = dt.build_pack(date(2026, 11, 24), list(frames), frames)
     assert all(s['r1'] > 0 for s in p['stocks'])          # 23 Nov's real move
+
+
+# --- the sell-at-+1% rule (any day, no stop-loss) ---------------------------
+def bars(prices):
+    """{sym: (open, high, close, prevclose)} -> bhav rows with highs."""
+    return pd.DataFrame([{'symbol': s, 'series': 'EQ', 'open': o, 'high': h,
+                          'close': c, 'prevclose': pc, 'value': 1e8}
+                         for s, (o, h, c, pc) in prices.items()])
+
+
+def scored_day(day, *picks):
+    return {'date': day, 'status': 'scored',
+            'picks': [{'symbol': s, 'open': o, 'net_pct': n} for s, o, n in picks]}
+
+
+def test_target_rule_sells_at_plus_one_percent_on_any_day():
+    days = [scored_day('2026-11-25', ('AAA', 100, 2.0), ('BBB', 100, -1.0),
+                       ('CCC', 100, -2.0))]
+    feed = {
+        date(2026, 11, 25): bars({'AAA': (100, 102.5, 102, 99),     # hits same day
+                                  'BBB': (100, 100.5, 99, 99),      # misses
+                                  'CCC': (100, 100.2, 98, 99)}),
+        date(2026, 11, 26): bars({'BBB': (99.5, 101.2, 100, 99),    # hits next day
+                                  'CCC': (97, 98, 97, 98)}),
+        date(2026, 11, 27): pd.DataFrame(columns=['symbol']),        # holiday
+        date(2026, 11, 30): bars({'CCC': (103, 104, 103, 97)}),     # gaps above
+    }
+    t = dt.track_targets({}, days, date(2026, 11, 30), lambda d: feed.get(d))
+    by = {p['symbol']: p for p in t['positions']}
+    assert by['AAA']['same_day'] and by['AAA']['exit'] == pytest.approx(101)
+    assert by['AAA']['net_pct'] == pytest.approx(1 - dt.COST_PCT, abs=1e-3)
+    deliv = dt.target_cost_pct(False)
+    assert deliv > dt.COST_PCT                       # overnight costs more
+    assert by['BBB']['exit_date'] == '2026-11-26' and by['BBB']['days_held'] == 1
+    assert by['BBB']['net_pct'] == pytest.approx(1 - deliv, abs=1e-3)
+    assert by['CCC']['exit'] == 103                  # filled at the open
+    assert t['summary']['sold_at_target'] == 3 and t['summary']['still_open'] == 0
+
+
+def test_target_rule_keeps_losers_open_and_resumes_next_run():
+    days = [scored_day('2026-11-25', ('AAA', 100, -3.0))]
+    feed = {date(2026, 11, 25): bars({'AAA': (100, 100.5, 97, 99)})}
+    t = dt.track_targets({}, days, date(2026, 11, 26), lambda d: feed.get(d))
+    p = t['positions'][0]
+    # the 26th failed to download: stop there, value at the 25th's close
+    assert p['status'] == 'open' and p['checked_to'] == '2026-11-25'
+    assert p['net_pct'] == pytest.approx(-3 - dt.target_cost_pct(False), abs=1e-3)
+    s = t['summary']
+    assert s['still_open'] == 1 and s['capital_stuck_rupees'] == 100_000
+    assert s['same_day_rule_pnl_rupees'] == -3000
+    feed[date(2026, 11, 26)] = bars({'AAA': (97, 101.5, 101, 97)})
+    t2 = dt.track_targets(t, days, date(2026, 11, 26), lambda d: feed.get(d))
+    assert t2['positions'][0]['status'] == 'closed'
+    assert len(t2['positions']) == 1                 # not added twice
+
+
+def test_target_rule_adjusts_for_a_bonus_issue():
+    days = [scored_day('2026-11-25', ('AAA', 100, -1.0))]
+    feed = {date(2026, 11, 25): bars({'AAA': (100, 100.5, 99, 99)}),
+            # 1:1 bonus: prices halve and NSE's prevclose is adjusted to 49.5
+            date(2026, 11, 26): bars({'AAA': (49.6, 50.2, 50, 49.5)})}
+    t = dt.track_targets({}, days, date(2026, 11, 26), lambda d: feed.get(d))
+    p = t['positions'][0]
+    assert p['entry'] == pytest.approx(50) and p['target'] == pytest.approx(50.5)
+    assert p['status'] == 'open'                     # 50.2 < 50.5: not a fake loss
+    assert p['net_pct'] == pytest.approx(0 - dt.target_cost_pct(False), abs=1e-3)
+
+
+def test_weekly_email_mentions_the_target_rule():
+    res = {'summary': dt.scorecard([{'date': '2026-11-25', 'status': 'scored',
+                                     'hits': 1, 'all_hit_rate': 0.2,
+                                     'avg_pct': 1, 'all_avg_pct': 0,
+                                     'excess_pct': 1}]),
+           'target': {'summary': {'picks': 3, 'sold_at_target': 2, 'still_open': 1,
+                                  'open_avg_pct': -2.0, 'capital_stuck_rupees': 100_000,
+                                  'pnl_rupees': 500, 'same_day_rule_pnl_rupees': 300}}}
+    html = dt.weekly_html(res)
+    assert 'Sell-at-+1% rule' in html and '₹100,000 tied up' in html

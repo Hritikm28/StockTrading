@@ -22,6 +22,14 @@ on:
     #      lands mid-session (~12:00 IST); an evening run can be hours late
     #      and the email still arrives well before the next market open.
     - cron: '33 14 * * 1-5'
+    # Backups for the same evening. In practice the 20:03 run has started
+    # more than 14 hours late (30 Nov 2026 began at 10:20 IST the next day),
+    # which left the Claude day-trade test's 07:40 IST morning step with a
+    # stale pack. Each backup checks first and skips if that evening's run
+    # already committed (see the `check` job), so only one full run happens
+    # per evening.
+    - cron: '3 18 * * 1-5'   # 23:33 IST, same evening
+    - cron: '3 22 * * 1-5'   # 03:33 IST, before the next morning
   workflow_dispatch:
 
 permissions:
@@ -32,7 +40,49 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Decides whether this run has work to do. A scheduled run skips when a
+  # signals commit has already landed since the latest weekday 14:33 UTC
+  # slot, i.e. an earlier run (main or backup) already did tonight's work.
+  # Manual runs (workflow_dispatch) always go ahead.
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.decide.outputs.run }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+
+      - name: Skip if tonight's run already finished
+        id: decide
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" != "schedule" ]; then
+            echo "Manual run: going ahead."
+            echo "run=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          now=$(date -u +%s)
+          slot=0
+          for back in 0 1 2 3 4 5 6; do
+            day=$(date -u -d "@$((now - back*86400))" +%F)
+            t=$(date -u -d "$day 14:33" +%s)
+            dow=$(date -u -d "$day" +%u)
+            if [ "$dow" -le 5 ] && [ "$t" -le "$now" ]; then slot=$t; break; fi
+          done
+          last=$(git log -1 --format=%ct --grep='^signals: ' HEAD || true)
+          echo "Latest 20:03 IST slot: $(date -u -d "@$slot") / last signals commit: ${last:+$(date -u -d "@$last")}"
+          if [ -n "$last" ] && [ "$last" -ge "$slot" ]; then
+            echo "Tonight's run already committed: skipping."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   generate-signals:
+    needs: check
+    if: needs.check.outputs.run == 'true'
     runs-on: ubuntu-latest
     env:
       # Example amount for the "if you copy this" share counts in the emails.

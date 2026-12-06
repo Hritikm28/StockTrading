@@ -1028,7 +1028,7 @@
 "pct_above_200dma_month_ago": 41.0,
 "new_highs": 26,
 "new_lows": 9,
-"advancers": 190,
+"advancers": 192,
 "decliners": 307,
 "n_stocks": 500,
 "series": {
@@ -3884,56 +3884,56 @@
 {
 "symbol": "DX-Y.NYB",
 "name": "US dollar index",
-"last": 104.94,
-"week": 0.9,
-"month": 3.38,
+"last": 104.9,
+"week": 0.86,
+"month": 3.34,
 "points": false,
 "as_of": "2026-12-04"
 },
 {
 "symbol": "INR=X",
 "name": "Rupees per US dollar",
-"last": 92.96,
-"week": 0.55,
-"month": -1.65,
+"last": 92.98,
+"week": -0.01,
+"month": -1.57,
 "points": false,
-"as_of": "2026-12-04"
+"as_of": "2026-12-06"
 },
 {
 "symbol": "BZ=F",
 "name": "Crude oil (Brent)",
-"last": 91.44,
-"week": -4.19,
-"month": -3.36,
+"last": 91.63,
+"week": -3.99,
+"month": -3.16,
 "points": false,
 "as_of": "2026-12-04"
 },
 {
 "symbol": "GC=F",
 "name": "Gold",
-"last": 3820.1,
-"week": 4.96,
-"month": -6.21,
+"last": 3783.3,
+"week": 3.95,
+"month": -7.11,
 "points": false,
 "as_of": "2026-12-04"
 },
 {
 "symbol": "^N225",
 "name": "Japan shares (Nikkei)",
-"last": 61609.9,
-"week": 7.15,
-"month": -2.33,
+"last": 59944.73,
+"week": 2.1,
+"month": -3.61,
 "points": false,
-"as_of": "2026-12-03"
+"as_of": "2026-12-04"
 },
 {
 "symbol": "^HSI",
 "name": "Hong Kong shares (Hang Seng)",
-"last": 22536.62,
-"week": 1.39,
-"month": -5.78,
+"last": 22272.52,
+"week": -1.86,
+"month": -10.18,
 "points": false,
-"as_of": "2026-12-03"
+"as_of": "2026-12-04"
 }
 ],
 "us_vs_200dma_pct": -0.95,

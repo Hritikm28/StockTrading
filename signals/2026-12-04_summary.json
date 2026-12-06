@@ -16,7 +16,7 @@
     "option_chain": 0.0,
     "pead": 90.0,
     "pledge": 1.3,
-    "quality": 98.7,
+    "quality": 99.3,
     "resid_mom": 98.7,
     "sast": 0.0,
     "sector_mom": 58.0,
@@ -315,7 +315,7 @@
       "symbol": "WELCORP.NS",
       "signal": "HOLD",
       "composite_score": 0.974,
-      "composite_confidence": 73.8,
+      "composite_confidence": 57.5,
       "cs_label": "TOP_BUY"
     },
     {
@@ -343,21 +343,21 @@
       "symbol": "MOTHERSON.NS",
       "signal": "HOLD",
       "composite_score": 0.938,
-      "composite_confidence": 77.5,
+      "composite_confidence": 75.4,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "MCX.NS",
       "signal": "HOLD",
       "composite_score": 0.93,
-      "composite_confidence": 77.5,
+      "composite_confidence": 77.1,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "SYRMA.NS",
       "signal": "HOLD",
       "composite_score": 0.91,
-      "composite_confidence": 72.1,
+      "composite_confidence": 55.0,
       "cs_label": "NEUTRAL"
     },
     {
@@ -371,77 +371,77 @@
       "symbol": "AUROPHARMA.NS",
       "signal": "HOLD",
       "composite_score": 0.898,
-      "composite_confidence": 77.5,
+      "composite_confidence": 59.2,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "ZYDUSLIFE.NS",
       "signal": "HOLD",
       "composite_score": 0.89,
-      "composite_confidence": 60.0,
+      "composite_confidence": 55.0,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "ADANIPORTS.NS",
       "signal": "HOLD",
       "composite_score": 0.882,
-      "composite_confidence": 57.1,
+      "composite_confidence": 62.5,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "FEDERALBNK.NS",
       "signal": "HOLD",
       "composite_score": 0.87,
-      "composite_confidence": 74.6,
+      "composite_confidence": 74.2,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "NYKAA.NS",
       "signal": "HOLD",
       "composite_score": 0.862,
-      "composite_confidence": 77.1,
+      "composite_confidence": 76.7,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "APARINDS.NS",
       "signal": "HOLD",
       "composite_score": 0.858,
-      "composite_confidence": 77.5,
+      "composite_confidence": 53.8,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "INDHOTEL.NS",
       "signal": "HOLD",
       "composite_score": 0.854,
-      "composite_confidence": 57.9,
+      "composite_confidence": 71.7,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "TVSMOTOR.NS",
       "signal": "HOLD",
       "composite_score": 0.85,
-      "composite_confidence": 55.4,
+      "composite_confidence": 54.2,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "MAHABANK.NS",
       "signal": "HOLD",
       "composite_score": 0.842,
-      "composite_confidence": 77.5,
+      "composite_confidence": 72.9,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "BHARATFORG.NS",
       "signal": "HOLD",
       "composite_score": 0.83,
-      "composite_confidence": 63.8,
+      "composite_confidence": 57.9,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "AZAD.NS",
       "signal": "HOLD",
       "composite_score": 0.826,
-      "composite_confidence": 77.5,
+      "composite_confidence": 57.5,
       "cs_label": "NEUTRAL"
     },
     {
@@ -455,14 +455,14 @@
       "symbol": "TDPOWERSYS.NS",
       "signal": "HOLD",
       "composite_score": 0.818,
-      "composite_confidence": 77.5,
+      "composite_confidence": 61.7,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "ADANIENSOL.NS",
       "signal": "HOLD",
       "composite_score": 0.81,
-      "composite_confidence": 53.3,
+      "composite_confidence": 59.6,
       "cs_label": "NEUTRAL"
     },
     {
@@ -483,70 +483,70 @@
       "symbol": "SOLARINDS.NS",
       "signal": "HOLD",
       "composite_score": 0.79,
-      "composite_confidence": 56.7,
+      "composite_confidence": 58.8,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "TITAN.NS",
       "signal": "HOLD",
       "composite_score": 0.778,
-      "composite_confidence": 65.0,
+      "composite_confidence": 59.2,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "PAYTM.NS",
       "signal": "HOLD",
       "composite_score": 0.77,
-      "composite_confidence": 69.6,
+      "composite_confidence": 61.7,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "ABB.NS",
       "signal": "HOLD",
       "composite_score": 0.762,
-      "composite_confidence": 71.2,
+      "composite_confidence": 54.6,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "GLENMARK.NS",
       "signal": "HOLD",
       "composite_score": 0.758,
-      "composite_confidence": 75.4,
+      "composite_confidence": 68.3,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "JSWSTEEL.NS",
       "signal": "HOLD",
       "composite_score": 0.75,
-      "composite_confidence": 58.3,
+      "composite_confidence": 64.6,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "TORNTPHARM.NS",
       "signal": "HOLD",
       "composite_score": 0.738,
-      "composite_confidence": 67.1,
+      "composite_confidence": 55.4,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "ADANIPOWER.NS",
       "signal": "HOLD",
       "composite_score": 0.726,
-      "composite_confidence": 64.6,
+      "composite_confidence": 62.5,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "KOTAKBANK.NS",
       "signal": "HOLD",
       "composite_score": 0.702,
-      "composite_confidence": 62.9,
+      "composite_confidence": 75.8,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "ADANIGREEN.NS",
       "signal": "HOLD",
       "composite_score": 0.69,
-      "composite_confidence": 73.8,
+      "composite_confidence": 75.0,
       "cs_label": "NEUTRAL"
     },
     {
@@ -560,7 +560,7 @@
       "symbol": "BSE.NS",
       "signal": "HOLD",
       "composite_score": 0.674,
-      "composite_confidence": 66.7,
+      "composite_confidence": 56.7,
       "cs_label": "NEUTRAL"
     },
     {
@@ -574,28 +574,28 @@
       "symbol": "UNIONBANK.NS",
       "signal": "HOLD",
       "composite_score": 0.646,
-      "composite_confidence": 56.2,
+      "composite_confidence": 56.7,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "APOLLOHOSP.NS",
       "signal": "HOLD",
       "composite_score": 0.642,
-      "composite_confidence": 54.2,
+      "composite_confidence": 68.3,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "RADICO.NS",
       "signal": "HOLD",
       "composite_score": 0.626,
-      "composite_confidence": 76.2,
+      "composite_confidence": 75.8,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "SAIL.NS",
       "signal": "HOLD",
       "composite_score": 0.618,
-      "composite_confidence": 58.8,
+      "composite_confidence": 65.4,
       "cs_label": "NEUTRAL"
     },
     {
@@ -609,49 +609,49 @@
       "symbol": "GVT&D.NS",
       "signal": "HOLD",
       "composite_score": 0.61,
-      "composite_confidence": 57.9,
+      "composite_confidence": 53.8,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "ETERNAL.NS",
       "signal": "HOLD",
       "composite_score": 0.598,
-      "composite_confidence": 56.2,
+      "composite_confidence": 57.1,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "OFSS.NS",
       "signal": "HOLD",
       "composite_score": 0.582,
-      "composite_confidence": 57.1,
+      "composite_confidence": 62.1,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "CHENNPETRO.NS",
       "signal": "HOLD",
       "composite_score": 0.578,
-      "composite_confidence": 72.9,
+      "composite_confidence": 72.5,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "TECHM.NS",
       "signal": "HOLD",
       "composite_score": 0.574,
-      "composite_confidence": 68.8,
+      "composite_confidence": 60.0,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "HINDALCO.NS",
       "signal": "HOLD",
       "composite_score": 0.566,
-      "composite_confidence": 62.1,
+      "composite_confidence": 68.8,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "MARICO.NS",
       "signal": "HOLD",
       "composite_score": 0.558,
-      "composite_confidence": 52.9,
+      "composite_confidence": 61.2,
       "cs_label": "NEUTRAL"
     },
     {
@@ -665,105 +665,105 @@
       "symbol": "HAL.NS",
       "signal": "HOLD",
       "composite_score": 0.542,
-      "composite_confidence": 63.3,
+      "composite_confidence": 53.3,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "ADANIENT.NS",
       "signal": "HOLD",
       "composite_score": 0.538,
-      "composite_confidence": 55.0,
+      "composite_confidence": 64.2,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "SHRIRAMFIN.NS",
       "signal": "HOLD",
       "composite_score": 0.534,
-      "composite_confidence": 70.4,
+      "composite_confidence": 70.8,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "DATAPATTNS.NS",
       "signal": "HOLD",
       "composite_score": 0.53,
-      "composite_confidence": 56.7,
+      "composite_confidence": 60.4,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "ASHOKLEY.NS",
       "signal": "HOLD",
       "composite_score": 0.522,
-      "composite_confidence": 68.3,
+      "composite_confidence": 71.7,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "NATIONALUM.NS",
       "signal": "HOLD",
       "composite_score": 0.506,
-      "composite_confidence": 74.2,
+      "composite_confidence": 69.6,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "ICICIBANK.NS",
       "signal": "HOLD",
       "composite_score": 0.502,
-      "composite_confidence": 58.8,
+      "composite_confidence": 65.0,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "TATASTEEL.NS",
       "signal": "HOLD",
       "composite_score": 0.494,
-      "composite_confidence": 61.7,
+      "composite_confidence": 58.3,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "HINDCOPPER.NS",
       "signal": "HOLD",
       "composite_score": 0.478,
-      "composite_confidence": 75.0,
+      "composite_confidence": 74.6,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "CGPOWER.NS",
       "signal": "HOLD",
       "composite_score": 0.474,
-      "composite_confidence": 60.4,
+      "composite_confidence": 57.1,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "LT.NS",
       "signal": "HOLD",
       "composite_score": 0.466,
-      "composite_confidence": 58.3,
+      "composite_confidence": 77.5,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "POWERINDIA.NS",
       "signal": "HOLD",
       "composite_score": 0.462,
-      "composite_confidence": 55.4,
+      "composite_confidence": 59.6,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "EICHERMOT.NS",
       "signal": "HOLD",
       "composite_score": 0.45,
-      "composite_confidence": 60.0,
+      "composite_confidence": 70.4,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "NETWEB.NS",
       "signal": "HOLD",
       "composite_score": 0.442,
-      "composite_confidence": 77.5,
+      "composite_confidence": 52.5,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "HINDZINC.NS",
       "signal": "HOLD",
       "composite_score": 0.438,
-      "composite_confidence": 66.2,
+      "composite_confidence": 67.9,
       "cs_label": "NEUTRAL"
     },
     {
@@ -777,154 +777,154 @@
       "symbol": "DRREDDY.NS",
       "signal": "HOLD",
       "composite_score": 0.43,
-      "composite_confidence": 59.6,
+      "composite_confidence": 57.9,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "TRENT.NS",
       "signal": "HOLD",
       "composite_score": 0.414,
-      "composite_confidence": 60.4,
+      "composite_confidence": 64.6,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "ANGELONE.NS",
       "signal": "HOLD",
       "composite_score": 0.41,
-      "composite_confidence": 64.2,
+      "composite_confidence": 63.8,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "INDUSINDBK.NS",
       "signal": "HOLD",
       "composite_score": 0.398,
-      "composite_confidence": 69.2,
+      "composite_confidence": 67.5,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "ULTRACEMCO.NS",
       "signal": "HOLD",
       "composite_score": 0.394,
-      "composite_confidence": 53.3,
+      "composite_confidence": 58.8,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "MANAPPURAM.NS",
       "signal": "HOLD",
       "composite_score": 0.386,
-      "composite_confidence": 72.1,
+      "composite_confidence": 70.4,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "COFORGE.NS",
       "signal": "HOLD",
       "composite_score": 0.378,
-      "composite_confidence": 61.7,
+      "composite_confidence": 63.3,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "DLF.NS",
       "signal": "HOLD",
       "composite_score": 0.37,
-      "composite_confidence": 54.6,
+      "composite_confidence": 76.2,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "CUMMINSIND.NS",
       "signal": "HOLD",
       "composite_score": 0.358,
-      "composite_confidence": 57.5,
+      "composite_confidence": 72.1,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "COALINDIA.NS",
       "signal": "HOLD",
       "composite_score": 0.338,
-      "composite_confidence": 62.9,
+      "composite_confidence": 67.5,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "CHOLAFIN.NS",
       "signal": "HOLD",
       "composite_score": 0.322,
-      "composite_confidence": 59.2,
+      "composite_confidence": 52.9,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "POLYCAB.NS",
       "signal": "HOLD",
       "composite_score": 0.314,
-      "composite_confidence": 68.8,
+      "composite_confidence": 67.1,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "BAJFINANCE.NS",
       "signal": "HOLD",
       "composite_score": 0.306,
-      "composite_confidence": 62.1,
+      "composite_confidence": 55.4,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "BANDHANBNK.NS",
       "signal": "HOLD",
       "composite_score": 0.294,
-      "composite_confidence": 75.8,
+      "composite_confidence": 77.5,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "NTPC.NS",
       "signal": "HOLD",
       "composite_score": 0.27,
-      "composite_confidence": 66.7,
+      "composite_confidence": 72.9,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "KALYANKJIL.NS",
       "signal": "HOLD",
       "composite_score": 0.242,
-      "composite_confidence": 77.5,
+      "composite_confidence": 76.7,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "GAIL.NS",
       "signal": "HOLD",
       "composite_score": 0.238,
-      "composite_confidence": 66.2,
+      "composite_confidence": 77.5,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "AXISBANK.NS",
       "signal": "HOLD",
       "composite_score": 0.218,
-      "composite_confidence": 62.5,
+      "composite_confidence": 70.0,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "PNB.NS",
       "signal": "HOLD",
       "composite_score": 0.214,
-      "composite_confidence": 60.8,
+      "composite_confidence": 55.8,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "AUBANK.NS",
       "signal": "HOLD",
       "composite_score": 0.194,
-      "composite_confidence": 67.9,
+      "composite_confidence": 62.9,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "SUNPHARMA.NS",
       "signal": "HOLD",
       "composite_score": 0.19,
-      "composite_confidence": 59.6,
+      "composite_confidence": 74.6,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "POWERGRID.NS",
       "signal": "HOLD",
       "composite_score": 0.158,
-      "composite_confidence": 64.2,
+      "composite_confidence": 58.3,
       "cs_label": "NEUTRAL"
     },
     {
@@ -938,49 +938,49 @@
       "symbol": "LODHA.NS",
       "signal": "HOLD",
       "composite_score": 0.094,
-      "composite_confidence": 63.8,
+      "composite_confidence": 52.9,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "HDFCAMC.NS",
       "signal": "HOLD",
       "composite_score": 0.07,
-      "composite_confidence": 70.0,
+      "composite_confidence": 66.7,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "KEI.NS",
       "signal": "HOLD",
       "composite_score": 0.066,
-      "composite_confidence": 71.7,
+      "composite_confidence": 77.5,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "PERSISTENT.NS",
       "signal": "HOLD",
       "composite_score": 0.058,
-      "composite_confidence": 55.8,
+      "composite_confidence": 56.2,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "IDFCFIRSTB.NS",
       "signal": "HOLD",
       "composite_score": 0.018,
-      "composite_confidence": 63.3,
+      "composite_confidence": 63.8,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "TATAPOWER.NS",
       "signal": "HOLD",
       "composite_score": 0.01,
-      "composite_confidence": 67.5,
+      "composite_confidence": 60.0,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "BHARTIARTL.NS",
       "signal": "HOLD",
       "composite_score": 0.006,
-      "composite_confidence": 65.8,
+      "composite_confidence": 66.2,
       "cs_label": "NEUTRAL"
     },
     {
@@ -1000,134 +1000,134 @@
     {
       "symbol": "LICHSGFIN.NS",
       "signal": "HOLD",
-      "composite_score": -0.014,
-      "composite_confidence": 55.0,
+      "composite_score": -0.01,
+      "composite_confidence": 54.2,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "NESTLEIND.NS",
       "signal": "HOLD",
-      "composite_score": -0.046,
-      "composite_confidence": 72.5,
+      "composite_score": -0.042,
+      "composite_confidence": 69.2,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "ONGC.NS",
       "signal": "HOLD",
-      "composite_score": -0.062,
-      "composite_confidence": 76.7,
+      "composite_score": -0.058,
+      "composite_confidence": 62.1,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "MPHASIS.NS",
       "signal": "HOLD",
-      "composite_score": -0.078,
-      "composite_confidence": 68.3,
+      "composite_score": -0.074,
+      "composite_confidence": 53.3,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "PFC.NS",
       "signal": "HOLD",
-      "composite_score": -0.09,
-      "composite_confidence": 57.5,
+      "composite_score": -0.086,
+      "composite_confidence": 60.8,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "BEL.NS",
       "signal": "HOLD",
-      "composite_score": -0.098,
-      "composite_confidence": 67.5,
+      "composite_score": -0.094,
+      "composite_confidence": 77.5,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "VBL.NS",
       "signal": "HOLD",
-      "composite_score": -0.11,
-      "composite_confidence": 75.4,
+      "composite_score": -0.106,
+      "composite_confidence": 77.5,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "NAUKRI.NS",
       "signal": "HOLD",
-      "composite_score": -0.138,
-      "composite_confidence": 65.4,
+      "composite_score": -0.134,
+      "composite_confidence": 56.2,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "ENRIN.NS",
       "signal": "HOLD",
-      "composite_score": -0.142,
-      "composite_confidence": 64.6,
+      "composite_score": -0.138,
+      "composite_confidence": 54.6,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "INDIGO.NS",
       "signal": "HOLD",
-      "composite_score": -0.146,
-      "composite_confidence": 55.8,
+      "composite_score": -0.142,
+      "composite_confidence": 62.9,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "OLAELEC.NS",
       "signal": "HOLD",
-      "composite_score": -0.162,
-      "composite_confidence": 70.0,
+      "composite_score": -0.158,
+      "composite_confidence": 55.8,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "CIPLA.NS",
       "signal": "HOLD",
       "composite_score": -0.186,
-      "composite_confidence": 72.5,
+      "composite_confidence": 75.0,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "HCLTECH.NS",
       "signal": "HOLD",
       "composite_score": -0.194,
-      "composite_confidence": 70.8,
+      "composite_confidence": 71.2,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "DIXON.NS",
       "signal": "HOLD",
       "composite_score": -0.202,
-      "composite_confidence": 65.4,
+      "composite_confidence": 63.3,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "HEROMOTOCO.NS",
       "signal": "HOLD",
-      "composite_score": -0.25,
-      "composite_confidence": 71.2,
+      "composite_score": -0.254,
+      "composite_confidence": 75.4,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "CDSL.NS",
       "signal": "HOLD",
-      "composite_score": -0.254,
-      "composite_confidence": 74.6,
+      "composite_score": -0.258,
+      "composite_confidence": 70.8,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "LICI.NS",
       "signal": "HOLD",
       "composite_score": -0.274,
-      "composite_confidence": 70.4,
+      "composite_confidence": 72.5,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "TATACONSUM.NS",
       "signal": "HOLD",
       "composite_score": -0.31,
-      "composite_confidence": 61.2,
+      "composite_confidence": 65.8,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "RELIANCE.NS",
       "signal": "HOLD",
       "composite_score": -0.334,
-      "composite_confidence": 73.3,
+      "composite_confidence": 67.1,
       "cs_label": "NEUTRAL"
     },
     {
@@ -1141,56 +1141,56 @@
       "symbol": "CANBK.NS",
       "signal": "HOLD",
       "composite_score": -0.39,
-      "composite_confidence": 75.0,
+      "composite_confidence": 77.5,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "BAJAJFINSV.NS",
       "signal": "HOLD",
       "composite_score": -0.422,
-      "composite_confidence": 62.5,
+      "composite_confidence": 66.2,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "TCS.NS",
       "signal": "HOLD",
       "composite_score": -0.462,
-      "composite_confidence": 76.2,
+      "composite_confidence": 72.1,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "HINDPETRO.NS",
       "signal": "HOLD",
       "composite_score": -0.47,
-      "composite_confidence": 75.8,
+      "composite_confidence": 73.3,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "WIPRO.NS",
       "signal": "HOLD",
       "composite_score": -0.49,
-      "composite_confidence": 74.2,
+      "composite_confidence": 77.5,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "VEDL.NS",
       "signal": "HOLD",
       "composite_score": -0.494,
-      "composite_confidence": 72.9,
+      "composite_confidence": 77.5,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "TMPV.NS",
       "signal": "HOLD",
       "composite_score": -0.498,
-      "composite_confidence": 53.8,
+      "composite_confidence": 73.8,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "ASIANPAINT.NS",
       "signal": "HOLD",
       "composite_score": -0.502,
-      "composite_confidence": 67.9,
+      "composite_confidence": 77.1,
       "cs_label": "NEUTRAL"
     },
     {
@@ -1204,35 +1204,35 @@
       "symbol": "SBILIFE.NS",
       "signal": "HOLD",
       "composite_score": -0.534,
-      "composite_confidence": 65.0,
+      "composite_confidence": 68.8,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "INFY.NS",
       "signal": "HOLD",
       "composite_score": -0.538,
-      "composite_confidence": 67.1,
+      "composite_confidence": 65.4,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "DMART.NS",
       "signal": "HOLD",
       "composite_score": -0.59,
-      "composite_confidence": 71.7,
+      "composite_confidence": 60.4,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "LTM.NS",
       "signal": "HOLD",
       "composite_score": -0.638,
-      "composite_confidence": 54.6,
+      "composite_confidence": 65.0,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "WAAREEENER.NS",
       "signal": "HOLD",
       "composite_score": -0.646,
-      "composite_confidence": 52.9,
+      "composite_confidence": 70.0,
       "cs_label": "NEUTRAL"
     },
     {
@@ -1253,14 +1253,14 @@
       "symbol": "HINDUNILVR.NS",
       "signal": "HOLD",
       "composite_score": -0.702,
-      "composite_confidence": 77.1,
+      "composite_confidence": 77.5,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "MUTHOOTFIN.NS",
       "signal": "HOLD",
       "composite_score": -0.714,
-      "composite_confidence": 54.2,
+      "composite_confidence": 76.2,
       "cs_label": "NEUTRAL"
     },
     {
@@ -1274,7 +1274,7 @@
       "symbol": "POLICYBZR.NS",
       "signal": "HOLD",
       "composite_score": -0.746,
-      "composite_confidence": 76.7,
+      "composite_confidence": 67.9,
       "cs_label": "NEUTRAL"
     },
     {
@@ -1288,28 +1288,28 @@
       "symbol": "YESBANK.NS",
       "signal": "HOLD",
       "composite_score": -0.786,
-      "composite_confidence": 53.8,
+      "composite_confidence": 64.2,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "SUZLON.NS",
       "signal": "HOLD",
       "composite_score": -0.794,
-      "composite_confidence": 70.8,
+      "composite_confidence": 77.5,
       "cs_label": "NEUTRAL"
     },
     {
       "symbol": "JIOFIN.NS",
       "signal": "HOLD",
       "composite_score": -0.826,
-      "composite_confidence": 52.5,
+      "composite_confidence": 66.7,
       "cs_label": "AVOID"
     },
     {
       "symbol": "HDFCLIFE.NS",
       "signal": "HOLD",
       "composite_score": -0.914,
-      "composite_confidence": 77.5,
+      "composite_confidence": 74.2,
       "cs_label": "AVOID"
     },
     {
@@ -1323,14 +1323,14 @@
       "symbol": "ITC.NS",
       "signal": "HOLD",
       "composite_score": -0.962,
-      "composite_confidence": 77.5,
+      "composite_confidence": 73.8,
       "cs_label": "AVOID"
     },
     {
       "symbol": "SWIGGY.NS",
       "signal": "HOLD",
       "composite_score": -0.982,
-      "composite_confidence": 59.2,
+      "composite_confidence": 71.2,
       "cs_label": "AVOID"
     }
   ]

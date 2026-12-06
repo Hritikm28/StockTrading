@@ -209,39 +209,39 @@
    },
    {
     "name": "US dollar index",
-    "last": 104.94,
-    "week_pct": 0.9,
+    "last": 104.9,
+    "week_pct": 0.86,
     "as_of": "2026-12-04"
    },
    {
     "name": "Rupees per US dollar",
-    "last": 92.96,
-    "week_pct": 0.55,
-    "as_of": "2026-12-04"
+    "last": 92.98,
+    "week_pct": -0.01,
+    "as_of": "2026-12-06"
    },
    {
     "name": "Crude oil (Brent)",
-    "last": 91.44,
-    "week_pct": -4.19,
+    "last": 91.63,
+    "week_pct": -3.99,
     "as_of": "2026-12-04"
    },
    {
     "name": "Gold",
-    "last": 3820.1,
-    "week_pct": 4.96,
+    "last": 3783.3,
+    "week_pct": 3.95,
     "as_of": "2026-12-04"
    },
    {
     "name": "Japan shares (Nikkei)",
-    "last": 61609.9,
-    "week_pct": 7.15,
-    "as_of": "2026-12-03"
+    "last": 59944.73,
+    "week_pct": 2.1,
+    "as_of": "2026-12-04"
    },
    {
     "name": "Hong Kong shares (Hang Seng)",
-    "last": 22536.62,
-    "week_pct": 1.39,
-    "as_of": "2026-12-03"
+    "last": 22272.52,
+    "week_pct": -1.86,
+    "as_of": "2026-12-04"
    }
   ]
  },

@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-06",
   "since": "2026-07-01",
   "hold_days": 20,
   "top_n": 15,
   "cost_pct": 0.4,
   "window": {
     "first_signal": "2026-07-01",
-    "last_signal": "2026-12-03",
-    "signal_days": 108,
-    "gate_open_days": 19,
+    "last_signal": "2026-12-04",
+    "signal_days": 109,
+    "gate_open_days": 20,
     "last_price_date": "2026-12-04",
-    "stocks_with_prices": 242
+    "stocks_with_prices": 244
   },
   "shadow_portfolio": {
     "top_picks_net_pct": 2.26,
@@ -92,7 +92,7 @@
         "n_dates": 85,
         "pct_positive": 61.2
       },
-      "coverage_pct": 61.7
+      "coverage_pct": 61.2
     },
     "fii_dii": {
       "5d": {
@@ -107,7 +107,7 @@
         "n_dates": 0,
         "pct_positive": null
       },
-      "coverage_pct": 62.0
+      "coverage_pct": 61.5
     },
     "fo_ban": {
       "5d": {
@@ -137,7 +137,7 @@
         "n_dates": 85,
         "pct_positive": 50.6
       },
-      "coverage_pct": 47.2
+      "coverage_pct": 46.8
     },
     "insider": {
       "5d": {
@@ -167,7 +167,7 @@
         "n_dates": 85,
         "pct_positive": 57.6
       },
-      "coverage_pct": 32.5
+      "coverage_pct": 32.2
     },
     "mom_riskadj": {
       "5d": {
@@ -177,12 +177,12 @@
         "pct_positive": 66.7
       },
       "20d": {
-        "ic": 0.1127,
+        "ic": 0.1126,
         "t_stat": null,
         "n_dates": 1,
         "pct_positive": 100.0
       },
-      "coverage_pct": 12.0
+      "coverage_pct": 12.3
     },
     "momentum": {
       "5d": {
@@ -197,7 +197,7 @@
         "n_dates": 85,
         "pct_positive": 52.9
       },
-      "coverage_pct": 61.0
+      "coverage_pct": 60.5
     },
     "pead": {
       "5d": {
@@ -212,7 +212,7 @@
         "n_dates": 1,
         "pct_positive": 0.0
       },
-      "coverage_pct": 9.1
+      "coverage_pct": 9.5
     },
     "pledge": {
       "5d": {
@@ -242,7 +242,7 @@
         "n_dates": 1,
         "pct_positive": 100.0
       },
-      "coverage_pct": 9.8
+      "coverage_pct": 10.2
     },
     "resid_mom": {
       "5d": {
@@ -257,7 +257,7 @@
         "n_dates": 0,
         "pct_positive": null
       },
-      "coverage_pct": 10.0
+      "coverage_pct": 10.4
     },
     "sector_mom": {
       "5d": {
@@ -272,7 +272,7 @@
         "n_dates": 85,
         "pct_positive": 21.2
       },
-      "coverage_pct": 29.2
+      "coverage_pct": 29.0
     }
   },
   "verdict": "NO_EDGE",

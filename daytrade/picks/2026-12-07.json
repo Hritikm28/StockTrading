@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-07",
+  "made_at": "2026-12-07T07:42:07+05:30",
+  "pack_as_of": "2026-12-04",
+  "market_view": "GIFT Nifty points to a gap-up after Friday's recovery, when the Nifty closed higher despite the RBI's 50 bps hike to 6%. Banks led as higher rates lift lending margins. I expect banks and pharma to lead while autos and realty lag on costlier loans.",
+  "picks": [
+    {"symbol": "AXISBANK", "reason": "Banks were the clear winners of the RBI's 50 bps hike on Friday, and Axis rose 2.5% to within 0.2% of its 52-week high on 1.6 times normal volume. A post-policy breakout in a bank with a large floating-rate loan book can extend into Monday's gap-up.", "confidence": 2, "expected_move_pct": 1.1},
+    {"symbol": "BANKBARODA", "reason": "Bank of Baroda was among the top gainers on hike day (+4.4%, 1.7 times normal volume) and is up 15.8% over 20 days. A rate hike quickly reprices its loan book, and it is still 11% below its high, so it has more room than the private banks.", "confidence": 2, "expected_move_pct": 1.2},
+    {"symbol": "GLENMARK", "reason": "Glenmark is at a 52-week high (+2.9% Friday, +21.5% over 20 days) after a credit-rating revision, and pharma is on today's watchlists. A rate-insensitive exporter in a strong trend suits a day when rate-sensitive sectors lag.", "confidence": 2, "expected_move_pct": 1.0}
+  ],
+  "sources": [
+    "https://univest.in/blogs/rbi-policy-highlights-december-2026-repo-rate-hike-50-bps-6-percent-gdp-inflation",
+    "https://www.multibagg.ai/market-pulse/articles/rbi-repo-hike-market-impact-cmxbyxt6w00202rpnzlsj9mx8",
+    "https://upstox.com/news/market-news/stocks/further-gains-for-dalal-street-today-gift-nifty-futures-signal-gap-up-open-on-dec-7-key-things-that-could-move-markets/article-204542/",
+    "https://www.quantsapp.com/gift-nifty"
+  ]
+}

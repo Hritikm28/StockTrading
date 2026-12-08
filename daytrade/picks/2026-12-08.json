@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-08",
+  "made_at": "2026-12-08T07:41:58+05:30",
+  "pack_as_of": "2026-12-04",
+  "market_view": "Monday's 0.9% Nifty gain was led by a 4.6% IT rally and pharma, while private banks lagged. With the US Fed deciding on 8-9 December, I expect a cautious, range-bound day. Last night's pack wasn't rebuilt, so Monday's moves come from news reports.",
+  "picks": [
+    {"symbol": "COFORGE", "reason": "IT was Monday's strongest sector (+4.6%), and Coforge closed Friday within 1% of its 52-week high after a 2.8% gain. A mid-cap IT leader breaking to new highs on sector-wide buying is more likely to follow through than the large caps that already jumped about 5%.", "confidence": 2, "expected_move_pct": 1.2},
+    {"symbol": "SBIN", "reason": "The RBI's 50 bps hike lifts bank lending margins, and SBI, with the largest floating-rate loan book, has lagged the rally (8% below its high on light volume). Foreign buying continues, so the largest PSU bank should catch up.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "BHARTIARTL", "reason": "Airtel is one of Motilal Oswal's December Nifty picks and has gone sideways for weeks (flat over 20 days, 5% below its high). Ahead of the Fed decision, money tends to rotate into steady large-caps like telecom that don't depend on rates.", "confidence": 2, "expected_move_pct": 1.0}
+  ],
+  "sources": [
+    "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07",
+    "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-7-tech-m-hcl-tech-tcs-soar-5-kotak-mahindra-bank-drops-1/article-204603/",
+    "https://www.kotakneo.com/news/market-news/pre-market-07-december-2026-gift-nifty-hints-at-positive-opening/",
+    "https://www.zeebiz.com/market-news/news-motilal-oswals-december-stock-picks-bharti-airtel-icici-bank-bel-titan-among-11-nifty-bets-full-list-406316"
+  ]
+}

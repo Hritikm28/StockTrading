@@ -260,25 +260,57 @@
    "avg_pct": -1.152,
    "hits": 0,
    "excess_pct": -0.906
+  },
+  {
+   "date": "2026-12-07",
+   "made_at": "2026-12-07T02:12:08Z",
+   "cost_pct": 0.182,
+   "universe_n": 148,
+   "all_avg_pct": 0.469,
+   "all_hit_rate": 0.351,
+   "status": "scored",
+   "picks": [
+    {
+     "symbol": "AXISBANK",
+     "net_pct": 0.51,
+     "open": 1444.0,
+     "close": 1454.0
+    },
+    {
+     "symbol": "BANKBARODA",
+     "net_pct": 0.628,
+     "open": 290.0,
+     "close": 292.35
+    },
+    {
+     "symbol": "GLENMARK",
+     "net_pct": -1.769,
+     "open": 3025.0,
+     "close": 2977.0
+    }
+   ],
+   "avg_pct": -0.21,
+   "hits": 0,
+   "excess_pct": -0.679
   }
  ],
  "summary": {
-  "days_scored": 8,
+  "days_scored": 9,
   "days_missed": 0,
   "since": "2026-11-24",
   "hit_pct": 1.0,
   "cost_pct": 0.182,
-  "avg_pct": -0.121,
-  "all_avg_pct": -0.274,
-  "excess_pct": 0.154,
-  "t_stat": 0.36,
-  "hit_rate": 0.25,
-  "all_hit_rate": 0.214,
+  "avg_pct": -0.131,
+  "all_avg_pct": -0.192,
+  "excess_pct": 0.061,
+  "t_stat": 0.16,
+  "hit_rate": 0.222,
+  "all_hit_rate": 0.229,
   "beat_days": 3,
-  "value": 98968,
-  "all_value": 97818,
+  "value": 98760,
+  "all_value": 98277,
   "verdict": "TOO_EARLY",
-  "verdict_text": "Only 8 day(s) graded; luck dominates until there are a few months of results."
+  "verdict_text": "Only 9 day(s) graded; luck dominates until there are a few months of results."
  },
  "target": {
   "rule": "Buy at the 09:15 open; sell when the price is 1% above the buy, that day or later. No stop-loss: picks that never get there stay open, valued at the latest close.",
@@ -345,10 +377,10 @@
     "entry": 1922.0,
     "target": 1941.22,
     "status": "open",
-    "checked_to": "2026-12-04",
-    "last_close": 1776.6,
-    "net_pct": -8.003,
-    "days_held": 6
+    "checked_to": "2026-12-07",
+    "last_close": 1799.2,
+    "net_pct": -6.827,
+    "days_held": 7
    },
    {
     "symbol": "TRENT",
@@ -426,10 +458,10 @@
     "entry": 224.3,
     "target": 226.543,
     "status": "open",
-    "checked_to": "2026-12-04",
-    "last_close": 222.13,
-    "net_pct": -1.406,
-    "days_held": 4
+    "checked_to": "2026-12-07",
+    "last_close": 225.98,
+    "net_pct": 0.311,
+    "days_held": 5
    },
    {
     "symbol": "ICICIBANK",
@@ -451,10 +483,10 @@
     "entry": 3499.9,
     "target": 3534.8990000000003,
     "status": "open",
-    "checked_to": "2026-12-04",
-    "last_close": 3385.0,
-    "net_pct": -3.721,
-    "days_held": 3
+    "checked_to": "2026-12-07",
+    "last_close": 3370.0,
+    "net_pct": -4.15,
+    "days_held": 4
    },
    {
     "symbol": "EICHERMOT",
@@ -490,10 +522,10 @@
     "entry": 1134.5,
     "target": 1145.845,
     "status": "open",
-    "checked_to": "2026-12-04",
-    "last_close": 1117.8,
-    "net_pct": -1.91,
-    "days_held": 2
+    "checked_to": "2026-12-07",
+    "last_close": 1137.4,
+    "net_pct": -0.183,
+    "days_held": 3
    },
    {
     "symbol": "BEL",
@@ -515,10 +547,10 @@
     "entry": 269.8,
     "target": 272.498,
     "status": "open",
-    "checked_to": "2026-12-04",
-    "last_close": 259.0,
-    "net_pct": -4.441,
-    "days_held": 2
+    "checked_to": "2026-12-07",
+    "last_close": 260.65,
+    "net_pct": -3.83,
+    "days_held": 3
    },
    {
     "symbol": "TRENT",
@@ -526,10 +558,10 @@
     "entry": 3451.0,
     "target": 3485.51,
     "status": "open",
-    "checked_to": "2026-12-04",
-    "last_close": 3354.3,
-    "net_pct": -3.24,
-    "days_held": 1
+    "checked_to": "2026-12-07",
+    "last_close": 3321.1,
+    "net_pct": -4.202,
+    "days_held": 2
    },
    {
     "symbol": "DIVISLAB",
@@ -564,22 +596,30 @@
     "entry_date": "2026-12-04",
     "entry": 1470.0,
     "target": 1484.7,
-    "status": "open",
-    "checked_to": "2026-12-04",
+    "status": "closed",
+    "checked_to": "2026-12-07",
     "last_close": 1470.0,
-    "net_pct": -0.438,
-    "days_held": 0
+    "net_pct": 0.562,
+    "days_held": 1,
+    "exit_date": "2026-12-07",
+    "exit": 1484.7,
+    "same_day": false,
+    "exit_reason": "target"
    },
    {
     "symbol": "DRREDDY",
     "entry_date": "2026-12-04",
     "entry": 1405.2,
     "target": 1419.252,
-    "status": "open",
-    "checked_to": "2026-12-04",
+    "status": "closed",
+    "checked_to": "2026-12-07",
     "last_close": 1383.6,
-    "net_pct": -1.975,
-    "days_held": 0
+    "net_pct": 0.562,
+    "days_held": 1,
+    "exit_date": "2026-12-07",
+    "exit": 1419.252,
+    "same_day": false,
+    "exit_reason": "target"
    },
    {
     "symbol": "APOLLOHOSP",
@@ -587,25 +627,61 @@
     "entry": 9410.0,
     "target": 9504.1,
     "status": "open",
-    "checked_to": "2026-12-04",
-    "last_close": 9281.0,
-    "net_pct": -1.809,
+    "checked_to": "2026-12-07",
+    "last_close": 9348.0,
+    "net_pct": -1.097,
+    "days_held": 1
+   },
+   {
+    "symbol": "AXISBANK",
+    "entry_date": "2026-12-07",
+    "entry": 1444.0,
+    "target": 1458.44,
+    "stop": null,
+    "status": "open",
+    "checked_to": "2026-12-07",
+    "last_close": 1454.0,
+    "net_pct": 0.254,
+    "days_held": 0
+   },
+   {
+    "symbol": "BANKBARODA",
+    "entry_date": "2026-12-07",
+    "entry": 290.0,
+    "target": 292.9,
+    "stop": null,
+    "status": "open",
+    "checked_to": "2026-12-07",
+    "last_close": 292.35,
+    "net_pct": 0.372,
+    "days_held": 0
+   },
+   {
+    "symbol": "GLENMARK",
+    "entry_date": "2026-12-07",
+    "entry": 3025.0,
+    "target": 3055.25,
+    "stop": null,
+    "status": "open",
+    "checked_to": "2026-12-07",
+    "last_close": 2977.0,
+    "net_pct": -2.025,
     "days_held": 0
    }
   ],
   "summary": {
-   "picks": 24,
-   "sold_at_target": 15,
+   "picks": 27,
+   "sold_at_target": 17,
    "stopped_out": 0,
    "sold_same_day": 10,
-   "avg_days_to_target": 0.4,
-   "still_open": 9,
-   "open_avg_pct": -2.99,
-   "open_worst_pct": -8.003,
-   "pnl_rupees": -15953,
-   "pnl_booked_rupees": 10990,
-   "same_day_rule_pnl_rupees": -2894,
-   "capital_stuck_rupees": 900000
+   "avg_days_to_target": 0.5,
+   "still_open": 10,
+   "open_avg_pct": -2.14,
+   "open_worst_pct": -6.827,
+   "pnl_rupees": -9263,
+   "pnl_booked_rupees": 12114,
+   "same_day_rule_pnl_rupees": -3525,
+   "capital_stuck_rupees": 1000000
   }
  },
  "target_stop": {
@@ -778,10 +854,10 @@
     "target": 226.543,
     "stop": 217.571,
     "status": "open",
-    "checked_to": "2026-12-04",
-    "last_close": 222.13,
-    "net_pct": -1.406,
-    "days_held": 4
+    "checked_to": "2026-12-07",
+    "last_close": 225.98,
+    "net_pct": 0.311,
+    "days_held": 5
    },
    {
     "symbol": "ICICIBANK",
@@ -854,10 +930,10 @@
     "target": 1145.845,
     "stop": 1100.465,
     "status": "open",
-    "checked_to": "2026-12-04",
-    "last_close": 1117.8,
-    "net_pct": -1.91,
-    "days_held": 2
+    "checked_to": "2026-12-07",
+    "last_close": 1137.4,
+    "net_pct": -0.183,
+    "days_held": 3
    },
    {
     "symbol": "BEL",
@@ -945,11 +1021,15 @@
     "entry": 1470.0,
     "target": 1484.7,
     "stop": 1425.8999999999999,
-    "status": "open",
-    "checked_to": "2026-12-04",
+    "status": "closed",
+    "checked_to": "2026-12-07",
     "last_close": 1470.0,
-    "net_pct": -0.438,
-    "days_held": 0
+    "net_pct": 0.562,
+    "days_held": 1,
+    "exit_date": "2026-12-07",
+    "exit": 1484.7,
+    "same_day": false,
+    "exit_reason": "target"
    },
    {
     "symbol": "DRREDDY",
@@ -957,11 +1037,15 @@
     "entry": 1405.2,
     "target": 1419.252,
     "stop": 1363.044,
-    "status": "open",
-    "checked_to": "2026-12-04",
+    "status": "closed",
+    "checked_to": "2026-12-07",
     "last_close": 1383.6,
-    "net_pct": -1.975,
-    "days_held": 0
+    "net_pct": 0.562,
+    "days_held": 1,
+    "exit_date": "2026-12-07",
+    "exit": 1419.252,
+    "same_day": false,
+    "exit_reason": "target"
    },
    {
     "symbol": "APOLLOHOSP",
@@ -970,25 +1054,61 @@
     "target": 9504.1,
     "stop": 9127.699999999999,
     "status": "open",
-    "checked_to": "2026-12-04",
-    "last_close": 9281.0,
-    "net_pct": -1.809,
+    "checked_to": "2026-12-07",
+    "last_close": 9348.0,
+    "net_pct": -1.097,
+    "days_held": 1
+   },
+   {
+    "symbol": "AXISBANK",
+    "entry_date": "2026-12-07",
+    "entry": 1444.0,
+    "target": 1458.44,
+    "stop": 1400.68,
+    "status": "open",
+    "checked_to": "2026-12-07",
+    "last_close": 1454.0,
+    "net_pct": 0.254,
+    "days_held": 0
+   },
+   {
+    "symbol": "BANKBARODA",
+    "entry_date": "2026-12-07",
+    "entry": 290.0,
+    "target": 292.9,
+    "stop": 281.3,
+    "status": "open",
+    "checked_to": "2026-12-07",
+    "last_close": 292.35,
+    "net_pct": 0.372,
+    "days_held": 0
+   },
+   {
+    "symbol": "GLENMARK",
+    "entry_date": "2026-12-07",
+    "entry": 3025.0,
+    "target": 3055.25,
+    "stop": 2934.25,
+    "status": "open",
+    "checked_to": "2026-12-07",
+    "last_close": 2977.0,
+    "net_pct": -2.025,
     "days_held": 0
    }
   ],
   "summary": {
-   "picks": 24,
-   "sold_at_target": 15,
+   "picks": 27,
+   "sold_at_target": 17,
    "stopped_out": 4,
    "sold_same_day": 11,
-   "avg_days_to_target": 0.4,
-   "still_open": 5,
-   "open_avg_pct": -1.51,
-   "open_worst_pct": -1.975,
-   "pnl_rupees": -10044,
-   "pnl_booked_rupees": -2506,
-   "same_day_rule_pnl_rupees": -2894,
-   "capital_stuck_rupees": 500000
+   "avg_days_to_target": 0.5,
+   "still_open": 6,
+   "open_avg_pct": -0.39,
+   "open_worst_pct": -2.025,
+   "pnl_rupees": -3750,
+   "pnl_booked_rupees": -1382,
+   "same_day_rule_pnl_rupees": -3525,
+   "capital_stuck_rupees": 600000
   }
  }
 }

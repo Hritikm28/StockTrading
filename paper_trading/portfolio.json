@@ -8,105 +8,105 @@
    "entry_date": "2026-11-05",
    "entry_price": 341.0,
    "cost_basis": 66600.47206423931,
-   "last_price": 439.9
+   "last_price": 453.75
   },
   "WELCORP.NS": {
    "shares": 26.831681717778594,
    "entry_date": "2026-11-05",
    "entry_price": 2462.0,
    "cost_basis": 63317.68079676692,
-   "last_price": 2335.0
+   "last_price": 2391.4
   },
   "TDPOWERSYS.NS": {
    "shares": 88.92674972706514,
    "entry_date": "2026-11-05",
    "entry_price": 732.2,
    "cost_basis": 59702.47437999261,
-   "last_price": 684.2
+   "last_price": 682.25
   },
   "ATHERENERG.NS": {
    "shares": 36.66731100991548,
    "entry_date": "2026-11-05",
    "entry_price": 1818.0,
    "cost_basis": 66874.18916628443,
-   "last_price": 1947.0
+   "last_price": 1936.7
   },
   "APARINDS.NS": {
    "shares": 4.058130542007719,
    "entry_date": "2026-11-05",
    "entry_price": 16150.0,
    "cost_basis": 62578.1976461883,
-   "last_price": 15567.0
+   "last_price": 15424.0
   },
   "SYRMA.NS": {
    "shares": 42.56764936133362,
    "entry_date": "2026-11-05",
    "entry_price": 1550.0,
    "cost_basis": 64851.39653145055,
-   "last_price": 1608.3
+   "last_price": 1660.0
   },
   "LAURUSLABS.NS": {
    "shares": 28.563174579012816,
    "entry_date": "2026-11-05",
    "entry_price": 2328.3,
    "cost_basis": 66974.06704556759,
-   "last_price": 2592.0
+   "last_price": 2752.0
   },
   "AZAD.NS": {
    "shares": 24.77764753340883,
    "entry_date": "2026-11-05",
    "entry_price": 2649.0,
    "cost_basis": 63952.35531183046,
-   "last_price": 2602.5
+   "last_price": 2601.2
   },
   "MCX.NS": {
    "shares": 19.760386529077472,
    "entry_date": "2026-11-05",
    "entry_price": 3360.0,
    "cost_basis": 68476.51457,
-   "last_price": 4112.3
+   "last_price": 4072.0
   },
   "BHEL.NS": {
    "shares": 155.4483660139798,
    "entry_date": "2026-11-05",
    "entry_price": 428.0,
    "cost_basis": 66088.12439992133,
-   "last_price": 437.5
+   "last_price": 433.95
   },
   "SONACOMS.NS": {
    "shares": 73.70938054715148,
    "entry_date": "2026-11-05",
    "entry_price": 900.0,
    "cost_basis": 66806.20085271259,
-   "last_price": 958.5
+   "last_price": 979.0
   },
   "DIVISLAB.NS": {
    "shares": 5.266816431322209,
    "entry_date": "2026-12-03",
    "entry_price": 12464.0,
    "cost_basis": 65789.1161175056,
-   "last_price": 12841.0
+   "last_price": 12875.0
   },
   "MOTHERSON.NS": {
    "shares": 390.9337779895189,
    "entry_date": "2026-12-03",
    "entry_price": 167.92,
    "cost_basis": 65789.1161175056,
-   "last_price": 163.32
+   "last_price": 167.0
   },
   "FEDERALBNK.NS": {
    "shares": 183.23963712491278,
    "entry_date": "2026-12-03",
    "entry_price": 358.25,
    "cost_basis": 65789.1161175056,
-   "last_price": 355.9
+   "last_price": 358.5
   },
   "ZYDUSLIFE.NS": {
    "shares": 54.65911740216487,
    "entry_date": "2026-12-03",
    "entry_price": 1201.0,
    "cost_basis": 65789.1161175056,
-   "last_price": 1188.0
+   "last_price": 1205.0
   }
  },
  "pending": [],
@@ -287,6 +287,14 @@
    "n_holdings": 15,
    "nifty": 25698.9,
    "momfund": 55227.7
+  },
+  {
+   "date": "2026-12-07",
+   "nav": 1045274.9,
+   "cash": 314.15,
+   "n_holdings": 15,
+   "nifty": 25921.2,
+   "momfund": 55535.1
   }
  ],
  "trades": [
@@ -651,7 +659,7 @@
  ],
  "exposure": 1.0,
  "day_open": {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "exposure": 1.0,
   "last_rebalance": "2026-12"
  },

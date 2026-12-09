@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-09",
+  "made_at": "2026-12-09T07:41:55+05:30",
+  "pack_as_of": "2026-12-08",
+  "market_view": "GIFT Nifty points to a gap-up of up to about 1% despite a weak Wall Street, with India VIX at a calm 14.4. The Fed decision is due tonight IST, so I expect a firm start, then range-bound trading led by domestic stories rather than global ones.",
+  "picks": [
+    {"symbol": "TITAN", "reason": "Titan rose 3.4% on 1.9 times normal volume after an analyst meet, and Motilal Oswal names it among its December Nifty picks. It is 6.6% below its high, and wedding-season jewellery demand is a domestic story that doesn't depend on the Fed.", "confidence": 2, "expected_move_pct": 1.1},
+    {"symbol": "HEROMOTOCO", "reason": "Hero rose 3.0% on 1.8 times normal volume, a fresh breakout after a week of building strength. Two-wheeler demand holds up better than cars under the RBI hike, and it is 7% below its high.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "POLYCAB", "reason": "Cable makers rallied together yesterday (Polycab +4.6%, KEI +4.8%) after Polycab's analyst meet. Polycab is still 24% below its high, so a sector rerating that has only just started has room to continue on a gap-up day.", "confidence": 2, "expected_move_pct": 1.2}
+  ],
+  "sources": [
+    "https://hdfcsky.com/news/gift-nifty-points-to-higher-open-for-sensex-nifty-on-wednesday",
+    "https://upstox.com/news/market-news/stocks/gift-nifty-futures-signal-positive-open-on-dec-9-amid-cautious-global-cues-key-things-that-could-move-markets-today/article-204691",
+    "https://www.zeebiz.com/market-news/news-motilal-oswals-december-stock-picks-bharti-airtel-icici-bank-bel-titan-among-11-nifty-bets-full-list-406316",
+    "https://www.business-standard.com/markets/news/beml-bharat-forge-data-patterns-soar-up-to-10-what-s-behind-the-rally-126120800184_1.html"
+  ]
+}

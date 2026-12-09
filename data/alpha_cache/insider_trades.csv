@@ -984,4 +984,5 @@ filed,trade_date,symbol,category,instrument,txn,mode,value_inr,shares,pre_pct,po
 2026-12-07,2026-12-02,TVSINVIT,Promoter Group,Any other instrument,Sell,Inter-se-Transfer,197797500.0,1675000.0,0.0102,0.0017,False,https://nsearchives.nseindia.com/corporate/xbrl/IT_26484_WebXMLFile_20261207_194802514.xml,Disclosure1
 2026-12-07,2026-12-02,TVSINVIT,Promoter Group,Any other instrument,Buy,Inter-se-Transfer,197797500.0,1675000.0,0.0,0.0085,False,https://nsearchives.nseindia.com/corporate/xbrl/IT_26484_WebXMLFile_20261207_194802514.xml,Disclosure2
 2026-12-07,2026-12-04,WIPRO,Designated Person,Any other instrument,Buy,ESOP,8717253.0,42588.0,0.0,0.0,False,https://nsearchives.nseindia.com/corporate/xbrl/IT_624_WebXMLFile_20261207_171808530.xml,Disclosure1
-2026-12-08,2026-12-04,TAINWALCHM,Promoter Group,Equity,Buy,Market Purchase,620400.0,3000.0,0.0076,0.0079,false,https://nsearchives.nseindia.com/corporate/xbrl/IT_481_WebXMLFile_20261208_083608528.xml,Disclosure1
+2026-12-08,2026-12-07,SANGAMIND,Trust,Equity,Sell,ESOP,199735.0,500.0,0.0186,0.0186,False,https://nsearchives.nseindia.com/corporate/xbrl/IT_1381_WebXMLFile_20261208_094834010.xml,Disclosure1
+2026-12-08,2026-12-04,TAINWALCHM,Promoter Group,Equity,Buy,Market Purchase,620400.0,3000.0,0.0076,0.0079,False,https://nsearchives.nseindia.com/corporate/xbrl/IT_481_WebXMLFile_20261208_083608528.xml,Disclosure1

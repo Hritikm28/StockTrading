@@ -1022,5 +1022,77 @@
       "fii_dii": 2,
       "mean_rev": 2
     }
+  },
+  "FEDERALBNK.NS": {
+    "n_trades": 1,
+    "multipliers": {
+      "momentum": 0.963,
+      "fii_dii": 0.963,
+      "pead": 0.963,
+      "delivery_pct": 0.963,
+      "hi52": 0.963,
+      "sector_mom": 0.963
+    },
+    "sig_counts": {
+      "momentum": 1,
+      "fii_dii": 1,
+      "pead": 1,
+      "delivery_pct": 1,
+      "hi52": 1,
+      "sector_mom": 1
+    }
+  },
+  "DIVISLAB.NS": {
+    "n_trades": 1,
+    "multipliers": {
+      "momentum": 1.038,
+      "fii_dii": 1.038,
+      "pead": 1.038,
+      "mean_rev": 0.963,
+      "delivery_pct": 1.038,
+      "hi52": 1.038
+    },
+    "sig_counts": {
+      "momentum": 1,
+      "fii_dii": 1,
+      "pead": 1,
+      "mean_rev": 1,
+      "delivery_pct": 1,
+      "hi52": 1
+    }
+  },
+  "MOTHERSON.NS": {
+    "n_trades": 1,
+    "multipliers": {
+      "momentum": 1.038,
+      "fii_dii": 1.038,
+      "pead": 0.963,
+      "delivery_pct": 1.038,
+      "hi52": 1.038
+    },
+    "sig_counts": {
+      "momentum": 1,
+      "fii_dii": 1,
+      "pead": 1,
+      "delivery_pct": 1,
+      "hi52": 1
+    }
+  },
+  "ZYDUSLIFE.NS": {
+    "n_trades": 1,
+    "multipliers": {
+      "momentum": 1.038,
+      "fii_dii": 1.038,
+      "pead": 1.038,
+      "delivery_pct": 1.038,
+      "hi52": 1.038
+    },
+    "sig_counts": {
+      "momentum": 1,
+      "fii_dii": 1,
+      "pead": 1,
+      "delivery_pct": 1,
+      "hi52": 1
+    }
   }
 }

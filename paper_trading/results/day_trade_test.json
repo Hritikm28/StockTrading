@@ -324,25 +324,57 @@
    "avg_pct": -0.408,
    "hits": 0,
    "excess_pct": -0.606
+  },
+  {
+   "date": "2026-12-09",
+   "made_at": "2026-12-09T02:11:56Z",
+   "cost_pct": 0.182,
+   "universe_n": 149,
+   "all_avg_pct": 0.029,
+   "all_hit_rate": 0.208,
+   "status": "scored",
+   "picks": [
+    {
+     "symbol": "TITAN",
+     "net_pct": -1.307,
+     "open": 4820.0,
+     "close": 4765.8
+    },
+    {
+     "symbol": "HEROMOTOCO",
+     "net_pct": -2.501,
+     "open": 5564.0,
+     "close": 5435.0
+    },
+    {
+     "symbol": "POLYCAB",
+     "net_pct": -0.978,
+     "open": 7600.0,
+     "close": 7539.5
+    }
+   ],
+   "avg_pct": -1.595,
+   "hits": 0,
+   "excess_pct": -1.624
   }
  ],
  "summary": {
-  "days_scored": 10,
+  "days_scored": 11,
   "days_missed": 0,
   "since": "2026-11-24",
   "hit_pct": 1.0,
   "cost_pct": 0.182,
-  "avg_pct": -0.158,
-  "all_avg_pct": -0.153,
-  "excess_pct": -0.006,
-  "t_stat": -0.02,
-  "hit_rate": 0.2,
-  "all_hit_rate": 0.231,
+  "avg_pct": -0.289,
+  "all_avg_pct": -0.136,
+  "excess_pct": -0.153,
+  "t_stat": -0.43,
+  "hit_rate": 0.182,
+  "all_hit_rate": 0.229,
   "beat_days": 3,
-  "value": 98357,
-  "all_value": 98472,
+  "value": 96788,
+  "all_value": 98500,
   "verdict": "TOO_EARLY",
-  "verdict_text": "Only 10 day(s) graded; luck dominates until there are a few months of results."
+  "verdict_text": "Only 11 day(s) graded; luck dominates until there are a few months of results."
  },
  "target": {
   "rule": "Buy at the 09:15 open; sell when the price is 1% above the buy, that day or later. No stop-loss: picks that never get there stay open, valued at the latest close.",
@@ -409,10 +441,10 @@
     "entry": 1922.0,
     "target": 1941.22,
     "status": "open",
-    "checked_to": "2026-12-08",
-    "last_close": 1834.3,
-    "net_pct": -5.001,
-    "days_held": 8
+    "checked_to": "2026-12-09",
+    "last_close": 1831.0,
+    "net_pct": -5.173,
+    "days_held": 9
    },
    {
     "symbol": "TRENT",
@@ -490,10 +522,10 @@
     "entry": 224.3,
     "target": 226.543,
     "status": "open",
-    "checked_to": "2026-12-08",
-    "last_close": 225.0,
-    "net_pct": -0.126,
-    "days_held": 6
+    "checked_to": "2026-12-09",
+    "last_close": 221.59,
+    "net_pct": -1.646,
+    "days_held": 7
    },
    {
     "symbol": "ICICIBANK",
@@ -515,10 +547,10 @@
     "entry": 3499.9,
     "target": 3534.8990000000003,
     "status": "open",
-    "checked_to": "2026-12-08",
-    "last_close": 3403.2,
-    "net_pct": -3.201,
-    "days_held": 5
+    "checked_to": "2026-12-09",
+    "last_close": 3366.0,
+    "net_pct": -4.264,
+    "days_held": 6
    },
    {
     "symbol": "EICHERMOT",
@@ -583,10 +615,10 @@
     "entry": 269.8,
     "target": 272.498,
     "status": "open",
-    "checked_to": "2026-12-08",
-    "last_close": 262.15,
-    "net_pct": -3.274,
-    "days_held": 4
+    "checked_to": "2026-12-09",
+    "last_close": 260.75,
+    "net_pct": -3.793,
+    "days_held": 5
    },
    {
     "symbol": "TRENT",
@@ -594,10 +626,10 @@
     "entry": 3451.0,
     "target": 3485.51,
     "status": "open",
-    "checked_to": "2026-12-08",
-    "last_close": 3302.0,
-    "net_pct": -4.756,
-    "days_held": 3
+    "checked_to": "2026-12-09",
+    "last_close": 3295.0,
+    "net_pct": -4.959,
+    "days_held": 4
    },
    {
     "symbol": "DIVISLAB",
@@ -663,10 +695,10 @@
     "entry": 9410.0,
     "target": 9504.1,
     "status": "open",
-    "checked_to": "2026-12-08",
-    "last_close": 9350.0,
-    "net_pct": -1.076,
-    "days_held": 2
+    "checked_to": "2026-12-09",
+    "last_close": 9360.0,
+    "net_pct": -0.97,
+    "days_held": 3
    },
    {
     "symbol": "AXISBANK",
@@ -675,10 +707,10 @@
     "target": 1458.44,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-08",
-    "last_close": 1427.0,
-    "net_pct": -1.615,
-    "days_held": 1
+    "checked_to": "2026-12-09",
+    "last_close": 1418.3,
+    "net_pct": -2.218,
+    "days_held": 2
    },
    {
     "symbol": "BANKBARODA",
@@ -702,11 +734,15 @@
     "entry": 3025.0,
     "target": 3055.25,
     "stop": null,
-    "status": "open",
-    "checked_to": "2026-12-08",
+    "status": "closed",
+    "checked_to": "2026-12-09",
     "last_close": 2984.9,
-    "net_pct": -1.764,
-    "days_held": 1
+    "net_pct": 0.562,
+    "days_held": 2,
+    "exit_date": "2026-12-09",
+    "exit": 3055.25,
+    "same_day": false,
+    "exit_reason": "target"
    },
    {
     "symbol": "COFORGE",
@@ -747,25 +783,65 @@
     "target": 2070.5,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-08",
-    "last_close": 2033.8,
-    "net_pct": -1.228,
+    "checked_to": "2026-12-09",
+    "last_close": 2030.9,
+    "net_pct": -1.37,
+    "days_held": 1
+   },
+   {
+    "symbol": "TITAN",
+    "entry_date": "2026-12-09",
+    "entry": 4820.0,
+    "target": 4868.2,
+    "stop": null,
+    "status": "closed",
+    "checked_to": "2026-12-09",
+    "last_close": null,
+    "exit_date": "2026-12-09",
+    "exit": 4868.2,
+    "same_day": true,
+    "exit_reason": "target",
+    "net_pct": 0.818,
+    "days_held": 0
+   },
+   {
+    "symbol": "HEROMOTOCO",
+    "entry_date": "2026-12-09",
+    "entry": 5564.0,
+    "target": 5619.64,
+    "stop": null,
+    "status": "open",
+    "checked_to": "2026-12-09",
+    "last_close": 5435.0,
+    "net_pct": -2.757,
+    "days_held": 0
+   },
+   {
+    "symbol": "POLYCAB",
+    "entry_date": "2026-12-09",
+    "entry": 7600.0,
+    "target": 7676.0,
+    "stop": null,
+    "status": "open",
+    "checked_to": "2026-12-09",
+    "last_close": 7539.5,
+    "net_pct": -1.234,
     "days_held": 0
    }
   ],
   "summary": {
-   "picks": 30,
-   "sold_at_target": 21,
+   "picks": 33,
+   "sold_at_target": 23,
    "stopped_out": 0,
-   "sold_same_day": 12,
-   "avg_days_to_target": 0.6,
-   "still_open": 9,
-   "open_avg_pct": -2.45,
-   "open_worst_pct": -5.001,
-   "pnl_rupees": -6650,
-   "pnl_booked_rupees": 15391,
-   "same_day_rule_pnl_rupees": -4748,
-   "capital_stuck_rupees": 900000
+   "sold_same_day": 13,
+   "avg_days_to_target": 0.7,
+   "still_open": 10,
+   "open_avg_pct": -2.84,
+   "open_worst_pct": -5.173,
+   "pnl_rupees": -11613,
+   "pnl_booked_rupees": 16771,
+   "same_day_rule_pnl_rupees": -9534,
+   "capital_stuck_rupees": 1000000
   }
  },
  "target_stop": {
@@ -938,10 +1014,10 @@
     "target": 226.543,
     "stop": 217.571,
     "status": "open",
-    "checked_to": "2026-12-08",
-    "last_close": 225.0,
-    "net_pct": -0.126,
-    "days_held": 6
+    "checked_to": "2026-12-09",
+    "last_close": 221.59,
+    "net_pct": -1.646,
+    "days_held": 7
    },
    {
     "symbol": "ICICIBANK",
@@ -1142,10 +1218,10 @@
     "target": 9504.1,
     "stop": 9127.699999999999,
     "status": "open",
-    "checked_to": "2026-12-08",
-    "last_close": 9350.0,
-    "net_pct": -1.076,
-    "days_held": 2
+    "checked_to": "2026-12-09",
+    "last_close": 9360.0,
+    "net_pct": -0.97,
+    "days_held": 3
    },
    {
     "symbol": "AXISBANK",
@@ -1154,10 +1230,10 @@
     "target": 1458.44,
     "stop": 1400.68,
     "status": "open",
-    "checked_to": "2026-12-08",
-    "last_close": 1427.0,
-    "net_pct": -1.615,
-    "days_held": 1
+    "checked_to": "2026-12-09",
+    "last_close": 1418.3,
+    "net_pct": -2.218,
+    "days_held": 2
    },
    {
     "symbol": "BANKBARODA",
@@ -1181,11 +1257,15 @@
     "entry": 3025.0,
     "target": 3055.25,
     "stop": 2934.25,
-    "status": "open",
-    "checked_to": "2026-12-08",
+    "status": "closed",
+    "checked_to": "2026-12-09",
     "last_close": 2984.9,
-    "net_pct": -1.764,
-    "days_held": 1
+    "net_pct": 0.562,
+    "days_held": 2,
+    "exit_date": "2026-12-09",
+    "exit": 3055.25,
+    "same_day": false,
+    "exit_reason": "target"
    },
    {
     "symbol": "COFORGE",
@@ -1226,25 +1306,65 @@
     "target": 2070.5,
     "stop": 1988.5,
     "status": "open",
-    "checked_to": "2026-12-08",
-    "last_close": 2033.8,
-    "net_pct": -1.228,
+    "checked_to": "2026-12-09",
+    "last_close": 2030.9,
+    "net_pct": -1.37,
+    "days_held": 1
+   },
+   {
+    "symbol": "TITAN",
+    "entry_date": "2026-12-09",
+    "entry": 4820.0,
+    "target": 4868.2,
+    "stop": 4675.4,
+    "status": "closed",
+    "checked_to": "2026-12-09",
+    "last_close": null,
+    "exit_date": "2026-12-09",
+    "exit": 4868.2,
+    "same_day": true,
+    "exit_reason": "target",
+    "net_pct": 0.818,
+    "days_held": 0
+   },
+   {
+    "symbol": "HEROMOTOCO",
+    "entry_date": "2026-12-09",
+    "entry": 5564.0,
+    "target": 5619.64,
+    "stop": 5397.08,
+    "status": "open",
+    "checked_to": "2026-12-09",
+    "last_close": 5435.0,
+    "net_pct": -2.757,
+    "days_held": 0
+   },
+   {
+    "symbol": "POLYCAB",
+    "entry_date": "2026-12-09",
+    "entry": 7600.0,
+    "target": 7676.0,
+    "stop": 7372.0,
+    "status": "open",
+    "checked_to": "2026-12-09",
+    "last_close": 7539.5,
+    "net_pct": -1.234,
     "days_held": 0
    }
   ],
   "summary": {
-   "picks": 30,
-   "sold_at_target": 21,
+   "picks": 33,
+   "sold_at_target": 23,
    "stopped_out": 4,
-   "sold_same_day": 13,
-   "avg_days_to_target": 0.6,
-   "still_open": 5,
-   "open_avg_pct": -1.16,
-   "open_worst_pct": -1.764,
-   "pnl_rupees": -3914,
-   "pnl_booked_rupees": 1895,
-   "same_day_rule_pnl_rupees": -4748,
-   "capital_stuck_rupees": 500000
+   "sold_same_day": 14,
+   "avg_days_to_target": 0.7,
+   "still_open": 6,
+   "open_avg_pct": -1.7,
+   "open_worst_pct": -2.757,
+   "pnl_rupees": -6920,
+   "pnl_booked_rupees": 3275,
+   "same_day_rule_pnl_rupees": -9534,
+   "capital_stuck_rupees": 600000
   }
  }
 }

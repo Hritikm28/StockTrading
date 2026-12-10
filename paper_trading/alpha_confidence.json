@@ -1,8 +1,8 @@
 {
   "delivery_pct": {
-    "multiplier": 0.983,
-    "win_rate": 54.1,
-    "n": 37
+    "multiplier": 1.005,
+    "win_rate": 55.3,
+    "n": 38
   },
   "mean_rev": {
     "multiplier": 0.835,
@@ -15,9 +15,9 @@
     "n": 6
   },
   "momentum": {
-    "multiplier": 0.909,
-    "win_rate": 50.0,
-    "n": 86
+    "multiplier": 0.929,
+    "win_rate": 51.1,
+    "n": 90
   },
   "rel_strength": {
     "multiplier": 0.741,
@@ -25,33 +25,38 @@
     "n": 27
   },
   "sector_mom": {
-    "multiplier": 1.104,
-    "win_rate": 60.7,
-    "n": 28
+    "multiplier": 1.066,
+    "win_rate": 58.6,
+    "n": 29
   },
   "fii_dii": {
-    "multiplier": 0.97,
-    "win_rate": 53.3,
-    "n": 30
+    "multiplier": 1.016,
+    "win_rate": 55.9,
+    "n": 34
   },
   "hi52": {
-    "multiplier": 1.0,
-    "win_rate": 92.3,
-    "n": 13
+    "multiplier": 1.15,
+    "win_rate": 88.2,
+    "n": 17
   },
   "mom_riskadj": {
-    "multiplier": 0.97,
-    "win_rate": 53.3,
-    "n": 30
+    "multiplier": 1.016,
+    "win_rate": 55.9,
+    "n": 34
   },
   "pead": {
     "multiplier": 1.0,
-    "win_rate": 80.0,
-    "n": 5
+    "win_rate": 85.7,
+    "n": 7
   },
   "quality": {
     "multiplier": 1.0,
-    "win_rate": 40.0,
-    "n": 5
+    "win_rate": 50.0,
+    "n": 6
+  },
+  "resid_mom": {
+    "multiplier": 1.0,
+    "win_rate": 75.0,
+    "n": 4
   }
 }

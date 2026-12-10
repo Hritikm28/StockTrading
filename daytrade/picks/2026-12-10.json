@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-10",
+  "made_at": "2026-12-10T07:42:04+05:30",
+  "pack_as_of": "2026-12-08",
+  "market_view": "The Fed raised rates 25 bps and signalled two more hikes in 2027, but the S&P 500 recovered its intraday loss to close flat, so the shock was absorbed. After four straight up days for the Nifty, led by IT and PSU banks, I expect a steady open and selective buying. Last night's pack wasn't rebuilt, so Wednesday's moves come from news reports.",
+  "picks": [
+    {"symbol": "HCLTECH", "reason": "A hawkish Fed keeps the dollar strong, which helps rupee earnings for IT exporters. HCLTech has led Nifty IT for a week (+3.2% Wednesday, about 8.5% in five days, 1.8 times normal volume Monday). It is still about 7% below its high after a long slump, so the catch-up has room.", "confidence": 2, "expected_move_pct": 1.1},
+    {"symbol": "POWERGRID", "reason": "Power Grid was among Wednesday's top Nifty gainers (+2.4%) after a weak week. It is a defensive utility with regulated returns, and it is 18% below its high, so it should attract steady money after a global rate scare.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "UNIONBANK", "reason": "PSU banks led Wednesday's gains as the RBI's 50 bps hike reprices their loan books. Union Bank is only 3% below its 52-week high and hasn't moved yet, so it is a laggard in a leading group that could break out.", "confidence": 2, "expected_move_pct": 1.2}
+  ],
+  "sources": [
+    "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-9-eternal-rallies-6-hcl-tech-jumps-3-adan-enterprises-falls-2-check-list/article-204754/",
+    "https://hdfcsky.com/news/market-close-report-today-december-9-2026-sensex-nifty-end-marginally-higher-ahead-of-fed-rate-decision",
+    "https://www.toledoblade.com/business/stock-market/2026/12/09/wall-street-swings-sharply-worries-interest-rates/stories/20261209106",
+    "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+  ]
+}

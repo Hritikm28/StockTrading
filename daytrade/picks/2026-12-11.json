@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-11",
+  "made_at": "2026-12-11T07:42:06+05:30",
+  "pack_as_of": "2026-12-09",
+  "market_view": "Thursday's 0.9% Nifty fall after the Fed's hawkish hike broke a four-day run, led by IT, Reliance and metals. GIFT Nifty points to a small rebound, and most of Asia ended higher, so I expect a mildly positive Friday where stocks that held up on Thursday keep leading. Last night's pack wasn't rebuilt, so Thursday's moves come from news reports.",
+  "picks": [
+    {"symbol": "BEL", "reason": "BEL was the top Nifty gainer (+1.85%) on a day when 37 of 50 Nifty stocks fell, and defence stocks still have the AMCA consortium and West Asia stories behind them. Strength on a down day, while 12% below its high, points to buying that should continue as the market steadies.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "M&M", "reason": "M&M rose 1.2% on Thursday's down day after strong November volumes. It is 11.5% below its high, and domestic autos are holding up better than global-facing IT and metals after the Fed hike.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "MARUTI", "reason": "Maruti also rose (+1.2%) against Thursday's fall and is 22% below its 52-week high, the deepest discount among large automakers. Buying that shows up on a risk-off day often continues when the market rebounds.", "confidence": 2, "expected_move_pct": 1.0}
+  ],
+  "sources": [
+    "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-10-ril-hcl-tech-shares-tumble-3-bel-rises-2-m-and-m-up-1-check-list/article-204832/",
+    "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-10-2026-bel-and-m-m-gain-while-reliance-drops-over-3",
+    "https://hdfcsky.com/news/gift-nifty-points-to-higher-open-for-sensex-nifty-on-friday-2",
+    "https://thelibraryestate.com/india-markets-closing-report-sensex-and-nifty-snap-four-day-gain-as-it-and-reliance-drag-after-hawkish-fed-hike-dec-10-2026/"
+  ]
+}

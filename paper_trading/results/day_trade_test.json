@@ -388,25 +388,57 @@
    "avg_pct": -1.57,
    "hits": 0,
    "excess_pct": -0.698
+  },
+  {
+   "date": "2026-12-11",
+   "made_at": "2026-12-11T02:12:06Z",
+   "cost_pct": 0.182,
+   "universe_n": 149,
+   "all_avg_pct": 0.61,
+   "all_hit_rate": 0.369,
+   "status": "scored",
+   "picks": [
+    {
+     "symbol": "BEL",
+     "net_pct": 0.668,
+     "open": 417.45,
+     "close": 421.0
+    },
+    {
+     "symbol": "M&M",
+     "net_pct": 2.506,
+     "open": 3388.9,
+     "close": 3480.0
+    },
+    {
+     "symbol": "MARUTI",
+     "net_pct": 0.995,
+     "open": 13590.0,
+     "close": 13750.0
+    }
+   ],
+   "avg_pct": 1.39,
+   "hits": 1,
+   "excess_pct": 0.78
   }
  ],
  "summary": {
-  "days_scored": 12,
+  "days_scored": 13,
   "days_missed": 0,
   "since": "2026-11-24",
   "hit_pct": 1.0,
   "cost_pct": 0.182,
-  "avg_pct": -0.396,
-  "all_avg_pct": -0.198,
-  "excess_pct": -0.198,
-  "t_stat": -0.61,
-  "hit_rate": 0.167,
-  "all_hit_rate": 0.215,
-  "beat_days": 3,
-  "value": 95269,
-  "all_value": 97641,
+  "avg_pct": -0.258,
+  "all_avg_pct": -0.135,
+  "excess_pct": -0.123,
+  "t_stat": -0.4,
+  "hit_rate": 0.179,
+  "all_hit_rate": 0.227,
+  "beat_days": 4,
+  "value": 96593,
+  "all_value": 98237,
   "verdict": "TOO_EARLY",
-  "verdict_text": "Only 12 day(s) graded; luck dominates until there are a few months of results."
+  "verdict_text": "Only 13 day(s) graded; luck dominates until there are a few months of results."
  },
  "target": {
   "rule": "Buy at the 09:15 open; sell when the price is 1% above the buy, that day or later. No stop-loss: picks that never get there stay open, valued at the latest close.",
@@ -473,10 +505,10 @@
     "entry": 1922.0,
     "target": 1941.22,
     "status": "open",
-    "checked_to": "2026-12-10",
-    "last_close": 1835.5,
-    "net_pct": -4.939,
-    "days_held": 10
+    "checked_to": "2026-12-11",
+    "last_close": 1865.0,
+    "net_pct": -3.404,
+    "days_held": 11
    },
    {
     "symbol": "TRENT",
@@ -554,10 +586,10 @@
     "entry": 224.3,
     "target": 226.543,
     "status": "open",
-    "checked_to": "2026-12-10",
-    "last_close": 221.4,
-    "net_pct": -1.731,
-    "days_held": 8
+    "checked_to": "2026-12-11",
+    "last_close": 219.29,
+    "net_pct": -2.672,
+    "days_held": 9
    },
    {
     "symbol": "ICICIBANK",
@@ -579,10 +611,10 @@
     "entry": 3499.9,
     "target": 3534.8990000000003,
     "status": "open",
-    "checked_to": "2026-12-10",
-    "last_close": 3406.0,
-    "net_pct": -3.121,
-    "days_held": 7
+    "checked_to": "2026-12-11",
+    "last_close": 3480.0,
+    "net_pct": -1.007,
+    "days_held": 8
    },
    {
     "symbol": "EICHERMOT",
@@ -647,10 +679,10 @@
     "entry": 269.8,
     "target": 272.498,
     "status": "open",
-    "checked_to": "2026-12-10",
-    "last_close": 258.0,
-    "net_pct": -4.812,
-    "days_held": 6
+    "checked_to": "2026-12-11",
+    "last_close": 266.65,
+    "net_pct": -1.606,
+    "days_held": 7
    },
    {
     "symbol": "TRENT",
@@ -658,10 +690,10 @@
     "entry": 3451.0,
     "target": 3485.51,
     "status": "open",
-    "checked_to": "2026-12-10",
-    "last_close": 3245.7,
-    "net_pct": -6.387,
-    "days_held": 5
+    "checked_to": "2026-12-11",
+    "last_close": 3225.0,
+    "net_pct": -6.987,
+    "days_held": 6
    },
    {
     "symbol": "DIVISLAB",
@@ -727,10 +759,10 @@
     "entry": 9410.0,
     "target": 9504.1,
     "status": "open",
-    "checked_to": "2026-12-10",
-    "last_close": 9275.0,
-    "net_pct": -1.873,
-    "days_held": 4
+    "checked_to": "2026-12-11",
+    "last_close": 9360.0,
+    "net_pct": -0.97,
+    "days_held": 5
    },
    {
     "symbol": "AXISBANK",
@@ -738,11 +770,15 @@
     "entry": 1444.0,
     "target": 1458.44,
     "stop": null,
-    "status": "open",
-    "checked_to": "2026-12-10",
+    "status": "closed",
+    "checked_to": "2026-12-11",
     "last_close": 1424.0,
-    "net_pct": -1.823,
-    "days_held": 3
+    "net_pct": 0.562,
+    "days_held": 4,
+    "exit_date": "2026-12-11",
+    "exit": 1458.44,
+    "same_day": false,
+    "exit_reason": "target"
    },
    {
     "symbol": "BANKBARODA",
@@ -815,10 +851,10 @@
     "target": 2070.5,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-10",
-    "last_close": 2000.0,
-    "net_pct": -2.877,
-    "days_held": 2
+    "checked_to": "2026-12-11",
+    "last_close": 2024.0,
+    "net_pct": -1.706,
+    "days_held": 3
    },
    {
     "symbol": "TITAN",
@@ -843,10 +879,10 @@
     "target": 5619.64,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-10",
-    "last_close": 5409.0,
-    "net_pct": -3.224,
-    "days_held": 1
+    "checked_to": "2026-12-11",
+    "last_close": 5502.5,
+    "net_pct": -1.543,
+    "days_held": 2
    },
    {
     "symbol": "POLYCAB",
@@ -855,10 +891,10 @@
     "target": 7676.0,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-10",
-    "last_close": 7450.0,
-    "net_pct": -2.412,
-    "days_held": 1
+    "checked_to": "2026-12-11",
+    "last_close": 7428.0,
+    "net_pct": -2.701,
+    "days_held": 2
    },
    {
     "symbol": "HCLTECH",
@@ -867,10 +903,10 @@
     "target": 1612.97,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-10",
-    "last_close": 1556.5,
-    "net_pct": -2.974,
-    "days_held": 0
+    "checked_to": "2026-12-11",
+    "last_close": 1536.1,
+    "net_pct": -4.252,
+    "days_held": 1
    },
    {
     "symbol": "POWERGRID",
@@ -879,10 +915,10 @@
     "target": 273.71,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-10",
-    "last_close": 263.9,
-    "net_pct": -3.058,
-    "days_held": 0
+    "checked_to": "2026-12-11",
+    "last_close": 265.45,
+    "net_pct": -2.486,
+    "days_held": 1
    },
    {
     "symbol": "UNIONBANK",
@@ -899,21 +935,69 @@
     "exit_reason": "target",
     "net_pct": 0.818,
     "days_held": 0
+   },
+   {
+    "symbol": "BEL",
+    "entry_date": "2026-12-11",
+    "entry": 417.45,
+    "target": 421.6245,
+    "stop": null,
+    "status": "closed",
+    "checked_to": "2026-12-11",
+    "last_close": null,
+    "exit_date": "2026-12-11",
+    "exit": 421.6245,
+    "same_day": true,
+    "exit_reason": "target",
+    "net_pct": 0.818,
+    "days_held": 0
+   },
+   {
+    "symbol": "M&M",
+    "entry_date": "2026-12-11",
+    "entry": 3388.9,
+    "target": 3422.789,
+    "stop": null,
+    "status": "closed",
+    "checked_to": "2026-12-11",
+    "last_close": null,
+    "exit_date": "2026-12-11",
+    "exit": 3422.789,
+    "same_day": true,
+    "exit_reason": "target",
+    "net_pct": 0.818,
+    "days_held": 0
+   },
+   {
+    "symbol": "MARUTI",
+    "entry_date": "2026-12-11",
+    "entry": 13590.0,
+    "target": 13725.9,
+    "stop": null,
+    "status": "closed",
+    "checked_to": "2026-12-11",
+    "last_close": null,
+    "exit_date": "2026-12-11",
+    "exit": 13725.9,
+    "same_day": true,
+    "exit_reason": "target",
+    "net_pct": 0.818,
+    "days_held": 0
    }
   ],
   "summary": {
-   "picks": 36,
-   "sold_at_target": 24,
+   "picks": 39,
+   "sold_at_target": 28,
    "stopped_out": 0,
-   "sold_same_day": 14,
-   "avg_days_to_target": 0.6,
-   "still_open": 12,
-   "open_avg_pct": -3.27,
-   "open_worst_pct": -6.387,
-   "pnl_rupees": -21642,
-   "pnl_booked_rupees": 17589,
-   "same_day_rule_pnl_rupees": -14245,
-   "capital_stuck_rupees": 1200000
+   "sold_same_day": 17,
+   "avg_days_to_target": 0.7,
+   "still_open": 11,
+   "open_avg_pct": -2.67,
+   "open_worst_pct": -6.987,
+   "pnl_rupees": -8729,
+   "pnl_booked_rupees": 20605,
+   "same_day_rule_pnl_rupees": -10076,
+   "capital_stuck_rupees": 1100000
   }
  },
  "target_stop": {
@@ -1086,10 +1170,10 @@
     "target": 226.543,
     "stop": 217.571,
     "status": "open",
-    "checked_to": "2026-12-10",
-    "last_close": 221.4,
-    "net_pct": -1.731,
-    "days_held": 8
+    "checked_to": "2026-12-11",
+    "last_close": 219.29,
+    "net_pct": -2.672,
+    "days_held": 9
    },
    {
     "symbol": "ICICIBANK",
@@ -1290,10 +1374,10 @@
     "target": 9504.1,
     "stop": 9127.699999999999,
     "status": "open",
-    "checked_to": "2026-12-10",
-    "last_close": 9275.0,
-    "net_pct": -1.873,
-    "days_held": 4
+    "checked_to": "2026-12-11",
+    "last_close": 9360.0,
+    "net_pct": -0.97,
+    "days_held": 5
    },
    {
     "symbol": "AXISBANK",
@@ -1301,11 +1385,15 @@
     "entry": 1444.0,
     "target": 1458.44,
     "stop": 1400.68,
-    "status": "open",
-    "checked_to": "2026-12-10",
+    "status": "closed",
+    "checked_to": "2026-12-11",
     "last_close": 1424.0,
-    "net_pct": -1.823,
-    "days_held": 3
+    "net_pct": 0.562,
+    "days_held": 4,
+    "exit_date": "2026-12-11",
+    "exit": 1458.44,
+    "same_day": false,
+    "exit_reason": "target"
    },
    {
     "symbol": "BANKBARODA",
@@ -1409,11 +1497,15 @@
     "entry": 5564.0,
     "target": 5619.64,
     "stop": 5397.08,
-    "status": "open",
-    "checked_to": "2026-12-10",
+    "status": "closed",
+    "checked_to": "2026-12-11",
     "last_close": 5409.0,
-    "net_pct": -3.224,
-    "days_held": 1
+    "net_pct": -3.438,
+    "days_held": 2,
+    "exit_date": "2026-12-11",
+    "exit": 5397.08,
+    "same_day": false,
+    "exit_reason": "stop"
    },
    {
     "symbol": "POLYCAB",
@@ -1421,11 +1513,15 @@
     "entry": 7600.0,
     "target": 7676.0,
     "stop": 7372.0,
-    "status": "open",
-    "checked_to": "2026-12-10",
+    "status": "closed",
+    "checked_to": "2026-12-11",
     "last_close": 7450.0,
-    "net_pct": -2.412,
-    "days_held": 1
+    "net_pct": -3.438,
+    "days_held": 2,
+    "exit_date": "2026-12-11",
+    "exit": 7372.0,
+    "same_day": false,
+    "exit_reason": "stop"
    },
    {
     "symbol": "HCLTECH",
@@ -1433,11 +1529,15 @@
     "entry": 1597.0,
     "target": 1612.97,
     "stop": 1549.09,
-    "status": "open",
-    "checked_to": "2026-12-10",
+    "status": "closed",
+    "checked_to": "2026-12-11",
     "last_close": 1556.5,
-    "net_pct": -2.974,
-    "days_held": 0
+    "net_pct": -3.438,
+    "days_held": 1,
+    "exit_date": "2026-12-11",
+    "exit": 1549.09,
+    "same_day": false,
+    "exit_reason": "stop"
    },
    {
     "symbol": "POWERGRID",
@@ -1445,11 +1545,15 @@
     "entry": 271.0,
     "target": 273.71,
     "stop": 262.87,
-    "status": "open",
-    "checked_to": "2026-12-10",
+    "status": "closed",
+    "checked_to": "2026-12-11",
     "last_close": 263.9,
-    "net_pct": -3.058,
-    "days_held": 0
+    "net_pct": -3.438,
+    "days_held": 1,
+    "exit_date": "2026-12-11",
+    "exit": 262.87,
+    "same_day": false,
+    "exit_reason": "stop"
    },
    {
     "symbol": "UNIONBANK",
@@ -1466,21 +1570,69 @@
     "exit_reason": "target",
     "net_pct": 0.818,
     "days_held": 0
+   },
+   {
+    "symbol": "BEL",
+    "entry_date": "2026-12-11",
+    "entry": 417.45,
+    "target": 421.6245,
+    "stop": 404.9265,
+    "status": "closed",
+    "checked_to": "2026-12-11",
+    "last_close": null,
+    "exit_date": "2026-12-11",
+    "exit": 421.6245,
+    "same_day": true,
+    "exit_reason": "target",
+    "net_pct": 0.818,
+    "days_held": 0
+   },
+   {
+    "symbol": "M&M",
+    "entry_date": "2026-12-11",
+    "entry": 3388.9,
+    "target": 3422.789,
+    "stop": 3287.233,
+    "status": "closed",
+    "checked_to": "2026-12-11",
+    "last_close": null,
+    "exit_date": "2026-12-11",
+    "exit": 3422.789,
+    "same_day": true,
+    "exit_reason": "target",
+    "net_pct": 0.818,
+    "days_held": 0
+   },
+   {
+    "symbol": "MARUTI",
+    "entry_date": "2026-12-11",
+    "entry": 13590.0,
+    "target": 13725.9,
+    "stop": 13182.3,
+    "status": "closed",
+    "checked_to": "2026-12-11",
+    "last_close": null,
+    "exit_date": "2026-12-11",
+    "exit": 13725.9,
+    "same_day": true,
+    "exit_reason": "target",
+    "net_pct": 0.818,
+    "days_held": 0
    }
   ],
   "summary": {
-   "picks": 36,
-   "sold_at_target": 24,
-   "stopped_out": 5,
-   "sold_same_day": 15,
-   "avg_days_to_target": 0.6,
-   "still_open": 7,
-   "open_avg_pct": -2.44,
-   "open_worst_pct": -3.224,
-   "pnl_rupees": -16440,
-   "pnl_booked_rupees": 655,
-   "same_day_rule_pnl_rupees": -14245,
-   "capital_stuck_rupees": 700000
+   "picks": 39,
+   "sold_at_target": 28,
+   "stopped_out": 9,
+   "sold_same_day": 18,
+   "avg_days_to_target": 0.7,
+   "still_open": 2,
+   "open_avg_pct": -1.82,
+   "open_worst_pct": -2.672,
+   "pnl_rupees": -13723,
+   "pnl_booked_rupees": -10081,
+   "same_day_rule_pnl_rupees": -10076,
+   "capital_stuck_rupees": 200000
   }
  }
 }

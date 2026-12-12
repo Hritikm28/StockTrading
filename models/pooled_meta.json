@@ -1,5 +1,5 @@
 {
-  "trained": "2026-12-05",
+  "trained": "2026-12-12",
   "horizon_days": 5,
   "label": "cross-sectional pctile of 5d fwd return",
   "objective": "rank-regression",
@@ -35,10 +35,10 @@
     "rs_63d"
   ],
   "metrics": {
-    "val_ic": 0.038,
-    "top_decile_edge_5d_pct": 0.316,
-    "n_train": 132842,
-    "n_val": 28958,
-    "split_date": "2026-09-01"
+    "val_ic": 0.0295,
+    "top_decile_edge_5d_pct": 0.319,
+    "n_train": 134770,
+    "n_val": 29405,
+    "split_date": "2026-09-07"
   }
 }

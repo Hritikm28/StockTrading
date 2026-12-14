@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-14",
+  "made_at": "2026-12-14T07:42:11+05:30",
+  "pack_as_of": "2026-12-11",
+  "market_view": "The Nifty ended Friday near 25,920 after a choppy post-Fed week, and GIFT Nifty quotes point to a flat-to-slightly-higher open with India VIX calm at 14.8. US stocks fell about 3% over the week, so I'm avoiding global-facing names and yesterday's big movers. I'm favouring strong uptrends that dipped slightly on Friday, spread across three sectors.",
+  "picks": [
+    {"symbol": "LAURUSLABS", "reason": "Laurus is in a strong uptrend (+13.5% over 20 days) and closed 1% below its 52-week high after a small 0.6% dip on light volume. A shallow pullback in a leading pharma name is the kind of setup that has tended to recover the next day, and it doesn't depend on the US or on rates.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "CUPID", "reason": "Cupid is up 20.9% over 20 days and sits 1% below its high after a 1.0% dip on light volume (0.4x), so the dip looks like a pause rather than selling. A domestic consumer name with strong momentum suits a weak global backdrop.", "confidence": 2, "expected_move_pct": 1.2},
+    {"symbol": "ABB", "reason": "ABB is in a steady uptrend (+6.1% over 20 days) and slipped 1.0% on light volume to 4.8% below its high. Capital-goods orders are a domestic story, and a mild pullback in a trending large-cap is the setup that worked best in this test so far.", "confidence": 2, "expected_move_pct": 1.0}
+  ],
+  "sources": [
+    "https://www.quantsapp.com/gift-nifty",
+    "https://www.kotakneo.com/indices/global-indices/gift-nifty/",
+    "https://www.indmoney.com/share-market-today/stocks-to-buy"
+  ]
+}

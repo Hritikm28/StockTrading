@@ -6,11 +6,11 @@
   "cost_pct": 0.4,
   "window": {
     "first_signal": "2026-07-01",
-    "last_signal": "2026-12-11",
-    "signal_days": 114,
-    "gate_open_days": 25,
+    "last_signal": "2026-12-15",
+    "signal_days": 115,
+    "gate_open_days": 26,
     "last_price_date": "2026-12-15",
-    "stocks_with_prices": 245
+    "stocks_with_prices": 246
   },
   "shadow_portfolio": {
     "top_picks_net_pct": 2.54,
@@ -92,7 +92,7 @@
         "n_dates": 93,
         "pct_positive": 62.4
       },
-      "coverage_pct": 61.0
+      "coverage_pct": 60.7
     },
     "fii_dii": {
       "5d": {
@@ -107,7 +107,7 @@
         "n_dates": 0,
         "pct_positive": null
       },
-      "coverage_pct": 61.3
+      "coverage_pct": 61.0
     },
     "fo_ban": {
       "5d": {
@@ -137,7 +137,7 @@
         "n_dates": 93,
         "pct_positive": 54.8
       },
-      "coverage_pct": 46.6
+      "coverage_pct": 46.4
     },
     "insider": {
       "5d": {
@@ -167,7 +167,7 @@
         "n_dates": 93,
         "pct_positive": 59.1
       },
-      "coverage_pct": 31.9
+      "coverage_pct": 31.7
     },
     "mom_riskadj": {
       "5d": {
@@ -182,7 +182,7 @@
         "n_dates": 9,
         "pct_positive": 100.0
       },
-      "coverage_pct": 14.4
+      "coverage_pct": 14.7
     },
     "momentum": {
       "5d": {
@@ -197,7 +197,7 @@
         "n_dates": 93,
         "pct_positive": 55.9
       },
-      "coverage_pct": 60.2
+      "coverage_pct": 60.0
     },
     "pead": {
       "5d": {
@@ -212,7 +212,7 @@
         "n_dates": 9,
         "pct_positive": 88.9
       },
-      "coverage_pct": 11.4
+      "coverage_pct": 11.6
     },
     "pledge": {
       "5d": {
@@ -242,7 +242,7 @@
         "n_dates": 9,
         "pct_positive": 100.0
       },
-      "coverage_pct": 12.4
+      "coverage_pct": 12.8
     },
     "resid_mom": {
       "5d": {
@@ -257,7 +257,7 @@
         "n_dates": 6,
         "pct_positive": 83.3
       },
-      "coverage_pct": 12.5
+      "coverage_pct": 12.9
     },
     "sector_mom": {
       "5d": {
@@ -272,7 +272,7 @@
         "n_dates": 93,
         "pct_positive": 24.7
       },
-      "coverage_pct": 29.4
+      "coverage_pct": 29.3
     }
   },
   "verdict": "NO_EDGE",

@@ -7,7 +7,7 @@
     "corp_event": 0.0,
     "delivery_pct": 99.3,
     "fii_dii": 100.0,
-    "fo_ban": 2.7,
+    "fo_ban": 2.0,
     "hi52": 76.0,
     "insider": 1.3,
     "mean_rev": 49.3,
@@ -38,14 +38,12 @@
     "nifty_return_pct": 8.1,
     "excess_pct": -4.08,
     "momfund_name": "Nifty500 Momentum 50",
-    "momfund_return_pct": 3.58,
+    "momfund_return_pct": 3.8,
     "data_check": {
       "prices_as_of": "2026-12-15",
       "stale_stocks": [],
-      "stale_benchmarks": [
-        "Nifty500 Momentum 50"
-      ],
-      "ok": false
+      "stale_benchmarks": [],
+      "ok": true
     },
     "if_sold_today": {
       "after_costs": 1037875.89,

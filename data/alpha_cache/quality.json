@@ -464,7 +464,7 @@
   "sector": "Industrials"
  },
  "BAGMANE.NS": {
-  "fetched": "2026-12-08",
+  "fetched": "2026-12-15",
   "missing": true
  },
  "BAJAJ-AUTO.NS": {
@@ -676,7 +676,7 @@
   "sector": "Healthcare"
  },
  "BIRET.NS": {
-  "fetched": "2026-12-08",
+  "fetched": "2026-12-15",
   "missing": true
  },
  "BLS.NS": {
@@ -1672,7 +1672,7 @@
   "sector": "Industrials"
  },
  "HEGRAPHITE.NS": {
-  "fetched": "2026-12-04",
+  "fetched": "2026-12-15",
   "missing": true
  },
  "HEROMOTOCO.NS": {
@@ -3616,7 +3616,7 @@
   "sector": "Financial Services"
  },
  "TATAMTRDVR.NS": {
-  "fetched": "2026-12-06",
+  "fetched": "2026-12-15",
   "missing": true
  },
  "TATAPOWER.NS": {

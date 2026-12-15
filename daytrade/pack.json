@@ -164,85 +164,85 @@
    },
    {
     "name": "Price tag",
-    "text": "NIFTY costs 21.1 times its yearly profits, pricier than on 29% of days since 2021 (cheaper than usual)."
+    "text": "NIFTY costs 21.1 times its yearly profits, pricier than on 28% of days since 2021 (cheaper than usual)."
    },
    {
     "name": "Fear",
-    "text": "The fear gauge (India VIX) is 15.0: calm."
+    "text": "The fear gauge (India VIX) is 14.2: calm."
    },
    {
     "name": "Foreign money",
-    "text": "Foreign investors bought a net \u20b962,203 crore of shares over the last 20 trading days."
+    "text": "Foreign investors bought a net \u20b957,535 crore of shares over the last 20 trading days."
    },
    {
     "name": "Foreign bets",
-    "text": "26% of foreign investors' index-futures bets are on the market rising (it was 37% a month ago)."
+    "text": "26% of foreign investors' index-futures bets are on the market rising (it was 35% a month ago)."
    },
    {
     "name": "World",
-    "text": "US shares are 5.3% below their 200-day average; the US fear gauge is 24.2."
+    "text": "US shares are 5.8% below their 200-day average; the US fear gauge is 25.1."
    }
   ],
   "global": [
    {
     "name": "US shares (S&P 500)",
-    "last": 6984.58,
-    "week_pct": -3.29,
-    "as_of": "2026-12-14"
+    "last": 6947.76,
+    "week_pct": -4.26,
+    "as_of": "2026-12-15"
    },
    {
     "name": "US tech shares (Nasdaq)",
-    "last": 23308.75,
-    "week_pct": -2.17,
-    "as_of": "2026-12-14"
+    "last": 23295.01,
+    "week_pct": -3.04,
+    "as_of": "2026-12-15"
    },
    {
     "name": "US fear gauge (VIX)",
-    "last": 24.17,
-    "week_pct": 2.34,
+    "last": 25.11,
+    "week_pct": 3.28,
     "as_of": "2026-12-15"
    },
    {
     "name": "US 10-year interest rate",
     "last": 4.86,
     "week_pct": -0.14,
-    "as_of": "2026-12-14"
+    "as_of": "2026-12-15"
    },
    {
     "name": "US dollar index",
-    "last": 106.0,
-    "week_pct": 1.2,
+    "last": 105.92,
+    "week_pct": 1.12,
     "as_of": "2026-12-15"
    },
    {
     "name": "Rupees per US dollar",
-    "last": 91.99,
-    "week_pct": -0.8,
+    "last": 91.98,
+    "week_pct": -0.81,
     "as_of": "2026-12-15"
    },
    {
     "name": "Crude oil (Brent)",
-    "last": 82.76,
-    "week_pct": -8.8,
+    "last": 81.86,
+    "week_pct": -9.8,
     "as_of": "2026-12-15"
    },
    {
     "name": "Gold",
-    "last": 3716.0,
-    "week_pct": -2.14,
+    "last": 3721.3,
+    "week_pct": -2.0,
     "as_of": "2026-12-15"
    },
    {
     "name": "Japan shares (Nikkei)",
-    "last": 58198.21,
-    "week_pct": -3.02,
-    "as_of": "2026-12-15"
+    "last": 58683.56,
+    "week_pct": -1.58,
+    "as_of": "2026-12-14"
    },
    {
     "name": "Hong Kong shares (Hang Seng)",
-    "last": 22126.36,
-    "week_pct": -1.89,
-    "as_of": "2026-12-15"
+    "last": 22332.37,
+    "week_pct": -0.09,
+    "as_of": "2026-12-14"
    }
   ]
  },
@@ -257,6 +257,8 @@
    "off_high": -12.7,
    "vol_x": 1.0,
    "news": [
+    "2026-12-15: news: Change in Directors/KMP/SMP/Auditor/RTA",
+    "2026-12-15: news: Change in Director(s)",
     "2026-12-15: news: Change in Directors/KMP/SMP/Auditor/RTA"
    ]
   },
@@ -283,9 +285,10 @@
    "off_high": -1.0,
    "vol_x": 1.0,
    "news": [
-    "2026-12-14: news: Confirmation of Redemption/Payment of Interest and Principal",
     "2026-12-15: news: ESOP/ESOS/ESPS",
-    "2026-12-15: news: Alteration Of Capital and Fund Raising-XBRL"
+    "2026-12-15: news: Alteration Of Capital and Fund Raising-XBRL",
+    "2026-12-15: news: Credit Rating",
+    "2026-12-15: news: Credit rating"
    ]
   },
   {
@@ -484,7 +487,10 @@
    "r5": 0.21,
    "r20": 8.61,
    "off_high": -21.0,
-   "vol_x": 0.9
+   "vol_x": 0.9,
+   "news": [
+    "2026-12-15: news: General Updates"
+   ]
   },
   {
    "symbol": "PAYTM",
@@ -537,7 +543,11 @@
    "r5": -1.06,
    "r20": 4.12,
    "off_high": -2.9,
-   "vol_x": 0.4
+   "vol_x": 0.4,
+   "news": [
+    "2026-12-15: news: Acquisition",
+    "2026-12-15: news: Acquisition (including agreement to acquire)-XBRL"
+   ]
   },
   {
    "symbol": "ITC",
@@ -794,7 +804,10 @@
    "r5": 6.39,
    "r20": 9.38,
    "off_high": 0.0,
-   "vol_x": 1.8
+   "vol_x": 1.8,
+   "news": [
+    "2026-12-15: news: Credit Rating"
+   ]
   },
   {
    "symbol": "POLICYBZR",
@@ -851,10 +864,10 @@
    "off_high": -3.0,
    "vol_x": 0.8,
    "news": [
-    "2026-12-12: news: Press Release",
     "2026-12-15: news: Acquisition",
     "2026-12-15: news: Updates",
-    "2026-12-15: news: Committee Meeting Updates"
+    "2026-12-15: news: Committee Meeting Updates",
+    "2026-12-15: news: Acquisition (including agreement to acquire)-XBRL"
    ]
   },
   {
@@ -954,7 +967,11 @@
    "r5": -2.42,
    "r20": -2.01,
    "off_high": -18.4,
-   "vol_x": 0.6
+   "vol_x": 0.6,
+   "news": [
+    "2026-12-15: news: Credit rating",
+    "2026-12-15: news: Credit Rating"
+   ]
   },
   {
    "symbol": "POLYCAB",
@@ -964,7 +981,11 @@
    "r5": -2.48,
    "r20": -6.25,
    "off_high": -26.0,
-   "vol_x": 0.6
+   "vol_x": 0.6,
+   "news": [
+    "2026-12-15: news: General Updates",
+    "2026-12-15: news: Analyst/Investor Meet Para A-XBRL"
+   ]
   },
   {
    "symbol": "WELCORP",
@@ -987,9 +1008,9 @@
    "vol_x": 1.2,
    "news": [
     "2026-12-14: news: Confirmation of Redemption/Payment of Interest and Principal",
-    "2026-12-14: news: Confirmation of Redemption/Payment of Interest and Principal",
     "2026-12-14: news: Security Cover Certificate",
-    "2026-12-14: news: Security Cover Certificate"
+    "2026-12-14: news: Security Cover Certificate",
+    "2026-12-15: news: Acquisition"
    ]
   },
   {
@@ -1070,7 +1091,11 @@
    "r5": 2.26,
    "r20": 8.57,
    "off_high": -4.9,
-   "vol_x": 0.4
+   "vol_x": 0.4,
+   "news": [
+    "2026-12-15: news: Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+    "2026-12-15: news: Pendency of any litigation(s) or dispute(s)-(Sub-para 8-Para B)"
+   ]
   },
   {
    "symbol": "WIPRO",
@@ -1082,9 +1107,10 @@
    "off_high": -28.8,
    "vol_x": 0.8,
    "news": [
-    "2026-12-14: news: General Updates",
-    "2026-12-14: news: Acquisition of 'to be incorporated companies'-XBRL",
-    "2026-12-15: news: Press Release"
+    "2026-12-15: news: Updates",
+    "2026-12-15: news: Alteration Of Capital and Fund Raising-XBRL",
+    "2026-12-15: news: Alteration Of Capital and Fund Raising-XBRL",
+    "2026-12-15: news: Alteration Of Capital and Fund Raising-XBRL"
    ]
   },
   {
@@ -1270,7 +1296,10 @@
    "r5": -10.19,
    "r20": -2.86,
    "off_high": -25.2,
-   "vol_x": 0.5
+   "vol_x": 0.5,
+   "news": [
+    "2026-12-15: news: Copy of Newspaper Publication"
+   ]
   },
   {
    "symbol": "APARINDS",
@@ -1280,7 +1309,10 @@
    "r5": -3.87,
    "r20": 1.51,
    "off_high": -20.5,
-   "vol_x": 0.9
+   "vol_x": 0.9,
+   "news": [
+    "2026-12-15: news: Press Release"
+   ]
   },
   {
    "symbol": "SAIL",
@@ -1305,10 +1337,10 @@
    "off_high": -9.9,
    "vol_x": 0.8,
    "news": [
-    "2026-12-14: news: Analyst/Investor Meet Para A-XBRL",
-    "2026-12-14: news: Trading Window",
     "2026-12-14: news: Trading Window-XBRL",
-    "2026-12-15: news: Investor Presentation"
+    "2026-12-15: news: Investor Presentation",
+    "2026-12-15: news: Analysts/Institutional Investor Meet/Con. Call Updates",
+    "2026-12-15: news: Analyst/Investor Meet Para A-XBRL"
    ]
   },
   {
@@ -1516,7 +1548,9 @@
    "off_high": -14.1,
    "vol_x": 0.7,
    "news": [
-    "2026-12-14: news: Analysts/Institutional Investor Meet/Con. Call Updates"
+    "2026-12-14: news: Analysts/Institutional Investor Meet/Con. Call Updates",
+    "2026-12-15: news: ESOP/ESOS/ESPS",
+    "2026-12-15: news: Alteration Of Capital and Fund Raising-XBRL"
    ]
   },
   {
@@ -1537,7 +1571,10 @@
    "r5": -1.32,
    "r20": -0.63,
    "off_high": -16.3,
-   "vol_x": 0.6
+   "vol_x": 0.6,
+   "news": [
+    "2026-12-15: news: Copy of Newspaper Publication"
+   ]
   },
   {
    "symbol": "HINDCOPPER",
@@ -1592,7 +1629,8 @@
    "off_high": -7.0,
    "vol_x": 0.5,
    "news": [
-    "2026-12-15: news: General Updates"
+    "2026-12-15: news: General Updates",
+    "2026-12-15: news: Updates"
    ]
   },
   {
@@ -1674,6 +1712,9 @@
    "off_high": -32.6,
    "vol_x": 1.2,
    "news": [
+    "2026-12-15: news: Updates",
+    "2026-12-15: news: Analyst/Investor Meet Para A-XBRL",
+    "2026-12-15: news: Analyst/Investor Meet Para A-XBRL",
     "2026-12-15: news: Updates"
    ]
   },
@@ -1870,7 +1911,8 @@
    "vol_x": 0.8,
    "news": [
     "2026-12-14: news: General Updates",
-    "2026-12-15: news: Copy of Newspaper Publication"
+    "2026-12-15: news: Copy of Newspaper Publication",
+    "2026-12-15: news: General Updates"
    ]
   },
   {
@@ -1921,7 +1963,8 @@
    "news": [
     "2026-12-12: news: ESOP/ESOS/ESPS",
     "2026-12-12: news: Alteration Of Capital and Fund Raising-XBRL",
-    "2026-12-12: news: Alteration Of Capital and Fund Raising-XBRL"
+    "2026-12-12: news: Alteration Of Capital and Fund Raising-XBRL",
+    "2026-12-15: news: Analysts/Institutional Investor Meet/Con. Call Updates"
    ]
   },
   {
@@ -1955,7 +1998,13 @@
    "r5": 1.73,
    "r20": 4.42,
    "off_high": -1.2,
-   "vol_x": 0.5
+   "vol_x": 0.5,
+   "news": [
+    "2026-12-15: news: Outcome of Board Meeting",
+    "2026-12-15: news: Acquisition",
+    "2026-12-15: news: Press Release",
+    "2026-12-15: news: Acquisition (including agreement to acquire)-XBRL"
+   ]
   },
   {
    "symbol": "ENRIN",
@@ -1977,10 +2026,10 @@
    "off_high": -10.0,
    "vol_x": 1.2,
    "news": [
-    "2026-12-14: news: Updates",
     "2026-12-14: news: Committee Meeting Updates",
     "2026-12-14: news: Qualified Institutional Placement",
-    "2026-12-14: news: General Updates"
+    "2026-12-14: news: General Updates",
+    "2026-12-15: news: Updates"
    ]
   },
   {

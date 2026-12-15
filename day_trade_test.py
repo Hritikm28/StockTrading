@@ -203,6 +203,8 @@ def grade_day(day: date, doc: Optional[Dict], made_at: Optional[str],
         graded.append({'symbol': None, 'net_pct': None,
                        'note': 'missing pick: counted as 0%'})
     vals = [g['net_pct'] or 0.0 for g in graded]
+    if doc.get('rules_version') is not None:
+        out['rules_version'] = doc['rules_version']
     out.update(status='scored', picks=graded,
                avg_pct=round(float(np.mean(vals)), 3),
                hits=sum(v >= HIT_PCT for v in vals))
@@ -307,6 +309,90 @@ def grade_all(today: date, picks: Dict[str, Tuple[Dict, Optional[str]]],
         doc, made_at = picks.get(day, (None, None))
         done[day] = grade_day(date.fromisoformat(day), doc, made_at, rows, universe)
     return sorted(done.values(), key=lambda d: d['date'])
+
+
+# ---------------------------------------------------------------------------
+# Strategy D (asked 2026-12-15): the morning picking rule run by itself, no
+# research. From the pack built the night before: stocks in a 20-day uptrend
+# (r20 >= 5%), near the 52-week high (within 6%), that dipped 0.5-2% that
+# day; closest to the high first, one per industry. Graded exactly like
+# Claude's picks (open to close, after costs). The picks are rebuilt from
+# the git history of daytrade/pack.json, so a past day uses only the pack
+# that existed the night before it: no look-ahead.
+# ---------------------------------------------------------------------------
+def rule_d_picks(pack: Dict, n: int = N_PICKS) -> List[str]:
+    stocks = [s for s in pack.get('stocks', [])
+              if s.get('symbol') in set(pack.get('universe', []))]
+
+    def pick(cands, chosen, inds):
+        for s in sorted(cands, key=lambda s: (-s['off_high'], -s['r20'])):
+            ind = s.get('industry') or s['symbol']
+            if len(chosen) < n and s['symbol'] not in chosen and ind not in inds:
+                chosen.append(s['symbol'])
+                inds.add(ind)
+    chosen: List[str] = []
+    inds: set = set()
+    pick([s for s in stocks if s['r20'] >= 5 and s['off_high'] >= -6
+          and -2 <= s['r1'] <= -0.5], chosen, inds)
+    # a thin day: widen a little (any dip, within 10% of the high)
+    pick([s for s in stocks if s['r20'] >= 5 and s['off_high'] >= -10
+          and -3 <= s['r1'] < 0], chosen, inds)
+    return chosen
+
+
+def packs_from_git(path: str = str(PACK_FILE)) -> Dict[str, Dict]:
+    """{as_of: pack} for every version of the pack committed to master."""
+    out = {}
+    try:
+        shas = _git('log', '--format=%H', 'HEAD', '--', path).split()
+    except Exception:
+        return out
+    for sha in shas:
+        try:
+            pk = json.loads(_git('show', f'{sha}:{path}'))
+        except Exception:
+            continue
+        if not any(st.get('r1') for st in pk.get('stocks', [])):
+            continue                     # a holiday copy: nothing moved
+        out.setdefault(pk.get('as_of'), pk)      # newest version per day
+    out.pop(None, None)
+    return out
+
+
+def grade_rule_d(old: Dict, days: List[Dict], packs: Dict[str, Dict],
+                 fetch: Callable[[date], Optional[pd.DataFrame]],
+                 universe: List[str]) -> Dict:
+    """Grade strategy D on every day Claude's picks were scored."""
+    done = {d['date']: d for d in (old or {}).get('days', [])}
+    for d in days:
+        if d.get('status') != 'scored' or d['date'] in done:
+            continue
+        before = [k for k in packs if k < d['date']]
+        if not before:
+            continue
+        pack = packs[max(before)]
+        syms = rule_d_picks(pack)
+        rows = fetch(date.fromisoformat(d['date']))
+        if rows is None or not len(rows):
+            continue
+        g = grade_day(date.fromisoformat(d['date']),
+                      {'picks': [{'symbol': s} for s in syms]}, None, rows,
+                      pack.get('universe') or universe)
+        g['pack_as_of'] = pack['as_of']
+        done[d['date']] = g
+    graded = sorted(done.values(), key=lambda d: d['date'])
+    claude = {d['date']: d for d in days if d.get('status') == 'scored'}
+    both = [d for d in graded if d['date'] in claude]
+    summ = scorecard(graded)
+    if both:
+        summ['claude_avg_same_days'] = round(float(np.mean(
+            [claude[d['date']]['avg_pct'] for d in both])), 3)
+        summ['d_beat_claude_days'] = sum(d['avg_pct'] > claude[d['date']]['avg_pct']
+                                         for d in both)
+    return {'rule': ("No research: from last night's pack, stocks with r20 >= 5%, "
+                     "within 6% of the 52-week high, that dipped 0.5-2%; closest "
+                     "to the high first, one per industry."),
+            'days': graded, 'summary': summ}
 
 
 # ---------------------------------------------------------------------------
@@ -520,7 +606,20 @@ def weekly_html(res: Dict) -> str:
         f"<b>{s['hit_rate'] * 100:.0f}%</b>, random <b>{s['all_hit_rate'] * 100:.0f}%</b></li>"
         f"<li>₹1,00,000 traded this way every day: Claude <b>₹{s['value']:,}</b>, "
         f"random <b>₹{s['all_value']:,}</b></li>"
-        + _target_li(res.get('target'), res.get('target_stop')) + "</ul>")
+        + _target_li(res.get('target'), res.get('target_stop'))
+        + _rule_d_li(res.get('rule_d')) + "</ul>")
+
+
+def _rule_d_li(rd: Optional[Dict]) -> str:
+    s = (rd or {}).get('summary') or {}
+    if not s.get('days_scored'):
+        return ""
+    vs = (f" (Claude {_fmt(s['claude_avg_same_days'])} on the same days; D ahead "
+          f"on {s['d_beat_claude_days']} of {s['days_scored']})"
+          if 'claude_avg_same_days' in s else "")
+    return (f"<li>Strategy D, the dip-in-uptrend rule with no research: "
+            f"<b>{_fmt(s['avg_pct'])}</b> a day{vs}; ₹1,00,000 → "
+            f"<b>₹{s['value']:,}</b></li>")
 
 
 def _target_li(b: Optional[Dict], c: Optional[Dict] = None) -> str:
@@ -592,6 +691,13 @@ def main_grade(today: date):
             cache[d] = bh.fetch_day(d, extra=True)
         return cache[d]
 
+    try:
+        out['rule_d'] = grade_rule_d(res.get('rule_d'), days, packs_from_git(),
+                                     fetch, universe)
+    except Exception as e:
+        print(f"Strategy D skipped: {e}")
+        if res.get('rule_d'):
+            out['rule_d'] = res['rule_d']
     for key, stop in (('target', None), ('target_stop', STOP_PCT)):
         try:                            # never let these break the main grade
             out[key] = track_targets(res.get(key, {}), days, today, fetch,

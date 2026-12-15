@@ -63,6 +63,30 @@ found in a page or a filing.
 - Don't change picks after saving them, and never edit an earlier day's
   file.
 
+### Picking rules (version 2, from 2026-12-15)
+
+Added after the first 13 graded days. Of 39 picks, the 18 that had jumped
+2.5% or more the day before did worst (0.5% a day behind random). Across
+the whole universe, stocks that rose over 2% in a day fell back a little
+on average the next day, and those that dipped 0.5-2% did best.
+
+1. **Don't chase.** Skip a stock whose `r1` is above +2.5%, unless there is
+   new news after yesterday's close. News that was out before the close is
+   already in the price.
+2. **Prefer dips in uptrends.** The best candidates have `r20` above +5%,
+   sit within about 6% of the 52-week high (`off_high` above -6), and dipped
+   0.5-2% yesterday (`r1` between -2 and -0.5).
+3. **Skip weak trends.** Avoid stocks with `r20` below +3%, however cheap
+   they look.
+4. **Spread the picks.** No two picks from the same `industry`.
+5. **Volume is not a reason.** Unusually heavy volume yesterday (`vol_x`
+   of 2 or more) has not helped; don't pick a stock for that alone.
+
+These are guides, not hard filters: news can still justify a pick, but say
+in its reason why the rule doesn't apply. The grader also runs rule 2 on
+its own every day as "strategy D" (no research), so we can see whether
+research adds anything beyond the rule.
+
 ## 5. Save them
 
 Write `daytrade/picks/YYYY-MM-DD.json` (today's IST date):
@@ -72,6 +96,7 @@ Write `daytrade/picks/YYYY-MM-DD.json` (today's IST date):
   "date": "YYYY-MM-DD",
   "made_at": "YYYY-MM-DDTHH:MM:SS+05:30",
   "pack_as_of": "the pack's as_of, or null",
+  "rules_version": 2,
   "market_view": "one or two sentences on how you expect the market to open and trade",
   "picks": [
     {"symbol": "SYMBOL", "reason": "why it should rise today, in two or three sentences",

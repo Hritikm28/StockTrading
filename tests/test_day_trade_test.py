@@ -312,3 +312,49 @@ def test_weekly_email_compares_the_three_rules():
     html = dt.weekly_html(res)
     assert '<b>A</b>' in html and '<b>B</b>' in html and '<b>C</b>' in html
     assert '₹100,000 tied up' in html and '1 stopped out' in html and '₹-400' in html
+
+
+# --- strategy D: the picking rule on its own ----------------------------------
+def pack_of(as_of, stocks):
+    return {'as_of': as_of, 'universe': [s['symbol'] for s in stocks], 'stocks': stocks}
+
+
+def st(sym, r1, r20, oh, ind):
+    return {'symbol': sym, 'r1': r1, 'r20': r20, 'off_high': oh, 'industry': ind,
+            'r5': 0, 'vol_x': 1}
+
+
+def test_rule_d_picks_dips_in_uptrends_one_per_industry():
+    pk = pack_of('2026-11-24', [
+        st('AAA', -1.0, 12, -1.0, 'Pharma'),
+        st('BBB', -0.8, 8, -0.5, 'Pharma'),      # same industry, closer to high
+        st('CCC', 3.0, 20, 0.0, 'Banks'),        # jumped: not a dip
+        st('DDD', -1.5, 2, -1.0, 'IT'),          # weak trend
+        st('EEE', -1.2, 6, -4.0, 'Autos'),
+        st('FFF', -2.5, 9, -8.0, 'Metals'),      # only in the wider net
+    ])
+    assert dt.rule_d_picks(pk) == ['BBB', 'EEE', 'FFF']
+
+
+def test_rule_d_uses_the_pack_from_the_night_before_and_is_graded_like_claude():
+    packs = {'2026-11-24': pack_of('2026-11-24', [st('AAA', -1, 10, -1, 'X'),
+                                                 st('BBB', -1, 10, -2, 'Y'),
+                                                 st('CCC', -1, 10, -3, 'Z'),
+                                                 st('DDD', 1, 10, 0, 'W')]),
+             '2026-11-25': pack_of('2026-11-25', [st('DDD', -1, 10, 0, 'W')])}
+    days = [{'date': '2026-11-25', 'status': 'scored', 'avg_pct': 0.0}]
+    r = dt.grade_rule_d({}, days, packs, lambda d: TODAY, UNI)
+    g = r['days'][0]
+    assert g['pack_as_of'] == '2026-11-24'           # never the same day's pack
+    assert [p['symbol'] for p in g['picks']] == ['AAA', 'BBB', 'CCC']
+    assert g['avg_pct'] == pytest.approx((2.5 - 3 * dt.COST_PCT) / 3, abs=1e-3)
+    assert r['summary']['d_beat_claude_days'] == 1
+    # graded once: a second run keeps the stored day
+    r2 = dt.grade_rule_d(r, days, packs, lambda d: None, UNI)
+    assert r2['days'][0]['avg_pct'] == g['avg_pct']
+
+
+def test_rules_version_is_recorded():
+    d = doc('AAA', 'BBB', 'CCC')
+    d['rules_version'] = 2
+    assert dt.grade_day(DAY, d, None, TODAY, UNI)['rules_version'] == 2

@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15",
+  "made_at": "2026-12-15T07:42:17+05:30",
+  "pack_as_of": "2026-12-11",
+  "rules_version": 2,
+  "market_view": "Monday was flat (Nifty +0.04% at 25,932): pharma and realty rose while PSU banks fell 2.6% and IT and FMCG lagged. GIFT Nifty points to a flat-to-slightly-weak open with CPI inflation data due, so I expect a quiet, stock-specific day. Last night's pack wasn't rebuilt, so Monday's moves come from news reports; I avoided Monday's big gainers.",
+  "picks": [
+    {"symbol": "ACUTAAS", "reason": "Rule 2 fit as of Friday: 20-day uptrend (+6.4%), 2.3% below its 52-week high, after a small 0.6% dip on light volume. Pharma was Monday's leading sector, which supports the trend, and Acutaas wasn't among Monday's big movers, so this isn't a chase.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "NAVINFLUOR", "reason": "A strong uptrend (+14.4% over 20 days) closing within 1% of its 52-week high after a mild 0.4% dip, the closest-to-high name in the wider rule set. Speciality chemicals are a sector none of the other picks share.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "PNB", "reason": "PNB was in an uptrend (+6.5% over 20 days, 2.8% off its high on Friday) before PSU banks fell about 2.6% on Monday with no stock-specific news, which turns it into a dip in an uptrend. Earlier picks that bought a sector-wide dip in a trending stock recovered better than chases.", "confidence": 2, "expected_move_pct": 1.2}
+  ],
+  "sources": [
+    "https://blog.liquide.life/share-market-today-nifty-ends-flat-at-25-931-sensex-remains-unchanged-amid-mixed-sectoral-performance/",
+    "https://hdfcsky.com/news/market-close-report-today-december-14-2026-sensex-nifty-end-flat-after-volatile-session-as-inflation-data-looms",
+    "https://hdfcsky.com/news/gift-nifty-points-to-flat-to-slightly-weak-open-for-sensex-nifty-on-tuesday",
+    "https://www.equitymaster.com/indian-share-markets/12/14/2026/Sensex-Today-Trades-High--Nifty-Above-25900--Sun-Pharma--Cipla-Top-Gainer"
+  ]
+}

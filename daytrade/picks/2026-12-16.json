@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-16",
+  "made_at": "2026-12-16T07:42:12+05:30",
+  "pack_as_of": "2026-12-15",
+  "rules_version": 2,
+  "market_view": "GIFT Nifty was about 0.2% lower early on Wednesday after more selling on Wall Street and in Asia and firmer crude, though the reported India-US trade deal supports domestic sentiment. India VIX is a calm 14.2, so I expect a mildly soft open, then stock-specific trade. Picks follow rules v2: dips or pauses in uptrends near highs, three different industries, no chasing.",
+  "picks": [
+    {"symbol": "ANGELONE", "reason": "A clean rule-2 setup: 20-day uptrend of +15.5%, 1% below its 52-week high, after a 1.0% dip on light volume (0.6x). Retail-broking volumes have been strong, and the shallow pullback came without negative news.", "confidence": 2, "expected_move_pct": 1.2},
+    {"symbol": "DATAPATTNS", "reason": "Data Patterns is up 10.9% over 20 days on the AMCA consortium bid. It has cooled off to 5.8% below its high with a small 0.3% slip on very light volume (0.4x), so the jump has settled into a base instead of being sold. Defence electronics is a domestic, policy-backed theme.", "confidence": 2, "expected_move_pct": 1.2},
+    {"symbol": "MAXHEALTH", "reason": "Max Healthcare is in a steady uptrend (+8.6% over 20 days), 4.9% below its high and flat yesterday on light volume, a pause rather than a chase. Hospitals don't depend on trade or rates, and healthcare has been one of the steadier sectors.", "confidence": 2, "expected_move_pct": 1.0}
+  ],
+  "sources": [
+    "https://chanakyanipothi.com/nifty-bank-nifty-outlook/",
+    "https://www.businesstoday.in/markets/stocks/story/india-us-trade-deal-stocks-to-watch-as-gift-nifty-signals-gap-up-start-market-outlook-573256-2026-12-15"
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "total_signals": 203,
   "cost_model_pct": 0.4,
   "benchmark": "NIFTY50",
@@ -1268,18 +1268,18 @@
       }
     },
     "10d": {
-      "n_trades": 199,
-      "win_rate": 43.7,
-      "avg_ret": -1.21,
-      "median_ret": -1.05,
-      "avg_win": 3.22,
-      "avg_loss": -4.66,
-      "sharpe": -1.14,
+      "n_trades": 203,
+      "win_rate": 43.8,
+      "avg_ret": -1.19,
+      "median_ret": -1.02,
+      "avg_win": 3.2,
+      "avg_loss": -4.62,
+      "sharpe": -1.12,
       "best": 18.87,
       "worst": -25.0,
-      "avg_nifty": 1.25,
-      "avg_excess": -2.47,
-      "beat_nifty_rate": 32.7,
+      "avg_nifty": 1.22,
+      "avg_excess": -2.41,
+      "beat_nifty_rate": 33.5,
       "by_symbol": {
         "AARTIIND.NS": {
           "n": 4,
@@ -1452,9 +1452,9 @@
           "avg_ret": -0.32
         },
         "DIVISLAB.NS": {
-          "n": 8,
-          "win_rate": 62.5,
-          "avg_ret": 0.14
+          "n": 9,
+          "win_rate": 66.7,
+          "avg_ret": 0.21
         },
         "DMART.NS": {
           "n": 1,
@@ -1470,6 +1470,11 @@
           "n": 2,
           "win_rate": 100.0,
           "avg_ret": 4.55
+        },
+        "FEDERALBNK.NS": {
+          "n": 1,
+          "win_rate": 0.0,
+          "avg_ret": -4.24
         },
         "GRASIM.NS": {
           "n": 3,
@@ -1555,6 +1560,11 @@
           "n": 2,
           "win_rate": 50.0,
           "avg_ret": 3.15
+        },
+        "MOTHERSON.NS": {
+          "n": 1,
+          "win_rate": 0.0,
+          "avg_ret": -0.13
         },
         "NESTLEIND.NS": {
           "n": 1,
@@ -1670,6 +1680,11 @@
           "n": 2,
           "win_rate": 0.0,
           "avg_ret": -6.57
+        },
+        "ZYDUSLIFE.NS": {
+          "n": 1,
+          "win_rate": 100.0,
+          "avg_ret": 3.95
         }
       }
     }

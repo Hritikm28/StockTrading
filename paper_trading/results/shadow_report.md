@@ -1,47 +1,47 @@
 # Shadow Grade: untraded predictions vs reality
 
-_Generated 2026-12-16 by shadow_grader.py. Grades every evening ranking since 2026-07-01, whether or not the trend gate let it trade. Entry at next-day open, 20-day holds, 0.4% round-trip costs._
+_Generated 2026-12-17 by shadow_grader.py. Grades every evening ranking since 2026-07-01, whether or not the trend gate let it trade. Entry at next-day open, 20-day holds, 0.4% round-trip costs._
 
 ## Verdict: **NO_EDGE**
 
-Top-15 picks trailed NIFTY by 1.27% per 20-day hold after costs. The ranking is not adding value over simply holding the index.
+Top-15 picks trailed NIFTY by 1.20% per 20-day hold after costs. The ranking is not adding value over simply holding the index.
 
-- Signal days graded: 115 (2026-07-01 to 2026-12-15), prices through 2026-12-16, 246 stocks priced
-- Days the live trend gate allowed trading: 26
+- Signal days graded: 116 (2026-07-01 to 2026-12-16), prices through 2026-12-17, 246 stocks priced
+- Days the live trend gate allowed trading: 27
 
 ## If we had traded every pick (top-15, ignoring the gate)
 
 | | Return | Max drawdown |
 |---|---|---|
-| Shadow top picks (net) | 1.32% | -10.26% |
+| Shadow top picks (net) | 2.58% | -10.26% |
 | NIFTY, same timing | 5.96% | -9.95% |
-| NIFTY buy and hold | 6.92% | |
-| What the gated live system did | 2.15% | |
+| NIFTY buy and hold | 6.89% | |
+| What the gated live system did | 3.42% | |
 
-Excess of picks over NIFTY (same timing): **-4.64%**
+Excess of picks over NIFTY (same timing): **-3.38%**
 
 ## Per-cohort (20-day holds)
 
-- Matured cohorts: 96 (about 4 independent)
-- Average excess vs NIFTY after costs: -1.27%
-- Cohorts that beat NIFTY: 45.8%
-- t-stat (overlap-adjusted): -0.61
-- Top-15 minus bottom-15: 1.65% per hold, positive 68.1% of days (t=0.92)
+- Matured cohorts: 97 (about 4 independent)
+- Average excess vs NIFTY after costs: -1.2%
+- Cohorts that beat NIFTY: 46.4%
+- t-stat (overlap-adjusted): -0.58
+- Top-15 minus bottom-15: 1.67% per hold, positive 68.4% of days (t=0.94)
 
 ## Which signals actually predict? (rank IC vs NIFTY-relative forward return)
 
 | Signal | IC 5d | IC 20d | t 20d | days | coverage |
 |---|---|---|---|---|---|
-| mom_riskadj | 0.0673 | 0.1444 | — | 10 | 14.7% |
-| quality | 0.0526 | 0.1163 | — | 10 | 12.8% |
-| momentum | 0.0236 | 0.0453 | 0.59 | 94 | 60.0% |
-| mean_rev | 0.0395 | 0.0449 | 0.67 | 94 | 31.7% |
-| resid_mom | 0.0175 | 0.04 | — | 7 | 12.9% |
-| delivery_pct | 0.0412 | 0.0386 | 0.78 | 94 | 60.7% |
-| composite | 0.0335 | 0.0373 | 0.65 | 94 | — |
-| pead | 0.032 | 0.0239 | — | 10 | 11.6% |
-| hi52 | 0.0174 | 0.0232 | 0.32 | 94 | 46.4% |
-| sector_mom | -0.0629 | -0.1187 | -1.53 | 94 | 29.3% |
+| mom_riskadj | 0.0677 | 0.1396 | — | 11 | 15.1% |
+| quality | 0.0492 | 0.1158 | — | 11 | 13.2% |
+| resid_mom | 0.0227 | 0.0468 | — | 8 | 13.3% |
+| momentum | 0.0245 | 0.0455 | 0.6 | 95 | 60.0% |
+| mean_rev | 0.0414 | 0.0446 | 0.67 | 95 | 31.8% |
+| delivery_pct | 0.0413 | 0.0381 | 0.78 | 95 | 60.7% |
+| composite | 0.0345 | 0.0379 | 0.67 | 95 | — |
+| hi52 | 0.0193 | 0.0257 | 0.35 | 95 | 46.4% |
+| pead | 0.0347 | 0.0256 | — | 11 | 11.9% |
+| sector_mom | -0.0624 | -0.1189 | -1.55 | 95 | 29.4% |
 | bulk_deal | — | — | — | 0 | 0.6% |
 | corp_event | — | — | — | 0 | 0.0% |
 | fii_dii | — | — | — | 0 | 61.0% |

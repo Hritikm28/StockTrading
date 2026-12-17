@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-17",
+  "made_at": "2026-12-17T07:42:10+05:30",
+  "pack_as_of": "2026-12-16",
+  "rules_version": 2,
+  "market_view": "GIFT Nifty traded about 0.4% below Wednesday's close in the evening, pointing to a mildly weak open, while India VIX stays calm at 14.6. Many quality uptrends pulled back slightly yesterday, which is the setup the rules favour. I expect a soft start with dip-buying in trending large-caps.",
+  "picks": [
+    {"symbol": "SONACOMS", "reason": "Sona Comstar fits rule 2: a 20-day uptrend of +9.0%, 1.8% below its 52-week high, after a 1.8% dip on light volume (0.8x). Auto-component exporters are a key beneficiary of the reported India-US trade deal, so the pullback looks like a buying opportunity rather than a change in trend.", "confidence": 2, "expected_move_pct": 1.2},
+    {"symbol": "PERSISTENT", "reason": "Persistent is up 6.5% over 20 days and slipped 1.8% on very light volume (0.5x) to 4.1% below its high, a quiet pullback rather than real selling. It is the only IT pick today, which keeps the three picks in separate industries.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "AUROPHARMA", "reason": "Aurobindo dipped 1.8% to 1.8% below its 52-week high with a steady 20-day trend (+4.9%, just under the rule's 5%). Pharma has been one of the steadier sectors in this test, and the dip came on below-normal volume (0.7x) with no negative filing.", "confidence": 2, "expected_move_pct": 1.0}
+  ],
+  "sources": [
+    "https://www.niftytrader.in/gift-nifty-live",
+    "https://www.kotakneo.com/indices/global-indices/gift-nifty/",
+    "https://www.businesstoday.in/markets/stocks/story/india-us-trade-deal-stocks-to-watch-as-gift-nifty-signals-gap-up-start-market-outlook-573256-2026-12-15"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-18",
+  "made_at": "2026-12-18T07:42:24+05:30",
+  "pack_as_of": "2026-12-17",
+  "rules_version": 2,
+  "market_view": "The Nifty went flat on Thursday (25,660) after Wednesday's 0.9% fall, while mid- and small-caps rose and India VIX stayed calm at 14.2. With worries about higher rates and firmer oil capping the indices, I expect a range-bound Friday where trending large-caps that pulled back slightly do best.",
+  "picks": [
+    {"symbol": "HAL", "reason": "The strongest trend among today's rule-2 names: +16.1% over 20 days, 1.5% below its 52-week high, after a 1.1% dip on very light volume (0.4x). It held an analyst meet yesterday, and the quiet dip looks like a pause in the defence uptrend rather than selling.", "confidence": 2, "expected_move_pct": 1.1},
+    {"symbol": "INDIGO", "reason": "IndiGo slipped 1.6% to 1.9% below its 52-week high, with a positive 20-day trend (+3.8%). Brent is about 15% below its November peak, which keeps jet-fuel costs down, and the dip came with no company news.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "LT", "reason": "L&T is 2.9% below its 52-week high after a flat day on normal volume, in a mild uptrend (+3.2% over 20 days), and it is one of Motilal Oswal's December Nifty picks. As a construction and order-book stock, it adds an industry the other two picks don't share.", "confidence": 2, "expected_move_pct": 1.0}
+  ],
+  "sources": [
+    "https://www.business-standard.com/amp/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html",
+    "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-17-december-markets-eye-muted-opening-hindalco-jio-financial-and-patanjali-foods-in-focus-12916948",
+    "https://www.zeebiz.com/market-news/news-motilal-oswals-december-stock-picks-bharti-airtel-icici-bank-bel-titan-among-11-nifty-bets-full-list-406316"
+  ]
+}

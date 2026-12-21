@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-21",
+  "made_at": "2026-12-21T07:42:18+05:30",
+  "pack_as_of": "2026-12-18",
+  "rules_version": 2,
+  "market_view": "The Nifty ended last week steady with India VIX at a very calm 13.4, and the last GIFT Nifty reading was flat. With few overnight catalysts in a holiday-shortened week before Christmas, I expect a quiet session where trending stocks that dipped slightly on Friday recover.",
+  "picks": [
+    {"symbol": "ETERNAL", "reason": "Eternal is in a strong uptrend (+11.8% over 20 days), 0.5% below its 52-week high after a small 0.5% dip on Friday, the closest-to-high name among today's rule-2 candidates. A shallow pullback in a consumer-internet leader fits the dip-in-uptrend pattern, with no negative filing behind it.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "DIVISLAB", "reason": "Divi's is up 13.2% over 20 days and slipped 0.6% on below-normal volume to 2.1% below its high. Among the three healthcare names that fit rule 2, it is the steadiest large-cap, and only one pharma pick is allowed.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "BHEL", "reason": "BHEL sits 2.0% below its 52-week high after a flat Friday on light volume, with a positive 20-day trend (+4.5%). Power-equipment orders are a domestic capex story that adds a third industry to the picks.", "confidence": 2, "expected_move_pct": 1.0}
+  ],
+  "sources": [
+    "https://www.wittytrades.com/market-news/gift-nifty-today-stock-market-outlook/",
+    "https://www.businesstoday.in/markets/stocks/story/india-us-trade-deal-stocks-to-watch-as-gift-nifty-signals-gap-up-start-market-outlook-573256-2026-12-15"
+  ]
+}

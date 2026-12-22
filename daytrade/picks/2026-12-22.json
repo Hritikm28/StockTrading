@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-22",
+  "made_at": "2026-12-22T07:42:04+05:30",
+  "pack_as_of": "2026-12-21",
+  "rules_version": 2,
+  "market_view": "Breadth is soft (46% of NIFTY 500 stocks in uptrends) but India VIX is calm at 13.6 in a quiet pre-Christmas week. I expect a range-bound session that rewards strong uptrends after small dips. I skipped Zydus despite its rule-2 fit because its oncology-JV buyout comes with a flood-shut plant, which is unclear news.",
+  "picks": [
+    {"symbol": "SUNPHARMA", "reason": "A textbook rule-2 setup: +14.6% over 20 days, only 0.5% below its 52-week high, after a 0.5% dip on roughly normal volume. India's largest pharma company in a steady uptrend is the cleanest healthcare candidate today.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "MCX", "reason": "MCX is up 14.7% over 20 days and dipped 2.1% on light volume (0.8x) to 2.2% below its high, a pullback that profit-taking explains. Commodity-exchange volumes stay strong, and it is the only financial pick today.", "confidence": 2, "expected_move_pct": 1.2},
+    {"symbol": "NYKAA", "reason": "Nykaa is 0.4% below its 52-week high with a positive 20-day trend (+5.4%), after a slight 0.35% slip on normal volume. A consumer-retail name near highs during the festive and year-end shopping season adds a third industry.", "confidence": 2, "expected_move_pct": 1.0}
+  ],
+  "sources": [
+    "https://businessupturn.com/business/zydus-lifesciences-acquires-zydus-hospira-oncology-for-usd-1-terminates-joint-venture/",
+    "https://www.kotakneo.com/news/stocks/zydus-lifesciences-share-price-falls-0-69-percent-on-monday-company-to-acquire-50-percent-stake-in-oncology-jv-for-1/"
+  ]
+}

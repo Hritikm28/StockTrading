@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-23",
+  "made_at": "2026-12-23T07:42:04+05:30",
+  "pack_as_of": "2026-12-22",
+  "rules_version": 2,
+  "market_view": "The Nifty fell for a second day (-0.4% to about 25,465) as crude stayed above $90, with mid- and small-caps weaker and breadth slipping to 43% of NIFTY 500 stocks in uptrends. GIFT Nifty points to a cautious open with oil up again, so I expect a soft, defensive day and am keeping picks in steady uptrends across different sectors.",
+  "picks": [
+    {"symbol": "TORNTPHARM", "reason": "Torrent Pharma is up 7.2% over 20 days and eased 0.4% on light volume to 3.0% below its high. A domestic-led pharma company is a defensive holding when oil and a weak tape pressure the broader market.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "MEESHO", "reason": "Meesho fits rule 2 (+5.9% over 20 days, 2.4% below its high, a 0.9% dip) on extremely light volume (0.2x), so almost nobody was selling. Value e-commerce demand in the year-end sale season is a domestic story that oil prices barely touch.", "confidence": 2, "expected_move_pct": 1.2},
+    {"symbol": "ATHERENERG", "reason": "Ather is in a strong uptrend (+9.1% over 20 days) and pulled back 2.0% to 2.0% below its 52-week high. Electric two-wheelers gain relative appeal when petrol-price worries rise with crude, and it is the only auto pick today.", "confidence": 2, "expected_move_pct": 1.2}
+  ],
+  "sources": [
+    "https://hdfcsky.com/news/market-close-report-today-december-22-2026-sensex-nifty-decline-for-second-day-as-oil-remains-on-boil",
+    "https://univest.in/blogs/sensex-today-22-december-2026-sensex-nifty-close-lower-airtel-financials-drag",
+    "https://thereader.ai/news/market/live-gift-nifty-signals-cautious-start-as-oil-rallies-3-kospi-jumps-2-6b2b255807b7024231ea2dcb"
+  ]
+}

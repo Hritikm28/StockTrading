@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-24",
+  "made_at": "2026-12-24T07:42:14+05:30",
+  "pack_as_of": "2026-12-23",
+  "rules_version": 2,
+  "market_view": "This is the last session before the Christmas holiday, so I expect thin, range-bound trade with India VIX at a very calm 13.1 and breadth still soft (44% in uptrends). Quiet pre-holiday days tend to favour steady leaders that eased slightly, so all three picks are rule-2 fits in different industries.",
+  "picks": [
+    {"symbol": "DATAPATTNS", "reason": "The strongest trend in the pack (+26.2% over 20 days), 1.0% below its 52-week high after a 1.0% dip on half its normal volume. Its run since the AMCA consortium bid is still intact, and the dip looks like holiday profit-taking rather than selling.", "confidence": 2, "expected_move_pct": 1.2},
+    {"symbol": "AUROPHARMA", "reason": "Aurobindo closed its 70% buy of a US supplements company on 18 Dec, which reports say adds about Rs 2.8 to EPS from year one, and the stock is 1.2% below its high after a 1.2% dip. An accretive deal plus a shallow pullback in an uptrend (+5.2% over 20 days) is the rule-2 setup with a fundamental reason behind it.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "COFORGE", "reason": "Coforge is up 11.1% over 20 days and eased 0.9% on light volume to 1.8% below its high. A mid-cap IT name with steady deal momentum is a different industry from the other two and fits the dip-in-uptrend rule.", "confidence": 2, "expected_move_pct": 1.0}
+  ],
+  "sources": [
+    "https://www.businesstoday.in/latest/corporate/story/aurobindo-pharma-buys-70-stake-in-us-supplements-company-for-115-5-million-574810-2026-12-21",
+    "https://www.kotakneo.com/news/stocks/aurobindo-pharma-acquires-70-percent-stake-in-us-supplements-company-for-usd-115-5-million-expects-rs-2-8-eps-boost/"
+  ]
+}

@@ -1,10 +1,9 @@
 {
-"as_of": "2026-12-23",
+"as_of": "2026-12-24",
 "errors": [],
-"trend_vs_200dma": 6.29,
+"trend_vs_200dma": 5.26,
 "series_nifty": {
 "dates": [
-"2025-12-15",
 "2025-12-16",
 "2025-12-17",
 "2025-12-18",
@@ -255,10 +254,10 @@
 "2026-12-18",
 "2026-12-21",
 "2026-12-22",
-"2026-12-23"
+"2026-12-23",
+"2026-12-24"
 ],
 "values": [
-26027.3,
 25860.1,
 25818.6,
 25815.6,
@@ -509,12 +508,12 @@
 25728.5,
 25562.5,
 25465.2,
-25526.0
+25526.0,
+25280.4
 ]
 },
 "series_nifty_200dma": {
 "dates": [
-"2025-12-15",
 "2025-12-16",
 "2025-12-17",
 "2025-12-18",
@@ -765,10 +764,10 @@
 "2026-12-18",
 "2026-12-21",
 "2026-12-22",
-"2026-12-23"
+"2026-12-23",
+"2026-12-24"
 ],
 "values": [
-24736.2,
 24751.5,
 24767.9,
 24784.2,
@@ -1019,21 +1018,21 @@
 24012.7,
 24013.1,
 24012.9,
-24014.7
+24014.7,
+24016.7
 ]
 },
 "breadth": {
-"pct_above_200dma": 44.0,
-"pct_above_50dma": 46.0,
+"pct_above_200dma": 41.0,
+"pct_above_50dma": 42.0,
 "pct_above_200dma_month_ago": 49.0,
-"new_highs": 14,
-"new_lows": 22,
-"advancers": 290,
-"decliners": 204,
+"new_highs": 10,
+"new_lows": 30,
+"advancers": 124,
+"decliners": 374,
 "n_stocks": 500,
 "series": {
 "dates": [
-"2025-12-17",
 "2025-12-18",
 "2025-12-19",
 "2025-12-22",
@@ -1284,10 +1283,10 @@
 "2026-12-18",
 "2026-12-21",
 "2026-12-22",
-"2026-12-23"
+"2026-12-23",
+"2026-12-24"
 ],
 "values": [
-49.9,
 48.6,
 51.4,
 53.0,
@@ -1538,20 +1537,21 @@
 48.3,
 46.5,
 43.2,
-43.8
+43.8,
+40.8
 ]
 }
 },
 "valuation": {
 "NIFTY 50": {
-"pe": 20.79,
-"pe_percentile": 20.0,
+"pe": 20.59,
+"pe_percentile": 15.0,
 "pe_median": 22.07,
 "pe_low": 18.92,
 "pe_high": 33.61,
-"pb": 3.13,
-"div_yield": 1.34,
-"earnings_yield": 4.81,
+"pb": 3.1,
+"div_yield": 1.35,
+"earnings_yield": 4.86,
 "since": "2021-04-01"
 },
 "series": {
@@ -2157,39 +2157,38 @@
 20.93,
 21.11,
 20.96,
-20.79
+20.59
 ]
 },
 "Midcap 150": {
-"pe": 27.94,
-"pe_percentile": 38.0,
+"pe": 27.68,
+"pe_percentile": 37.0,
 "pe_median": 29.92,
 "pe_low": 21.59,
 "pe_high": 45.8,
-"pb": 3.95,
-"div_yield": 0.93,
-"earnings_yield": 3.58,
+"pb": 3.91,
+"div_yield": 0.94,
+"earnings_yield": 3.61,
 "since": "2021-04-01"
 },
 "Smallcap 250": {
-"pe": 32.44,
-"pe_percentile": 78.0,
+"pe": 32.27,
+"pe_percentile": 77.0,
 "pe_median": 29.04,
 "pe_low": 16.9,
 "pe_high": 48.15,
-"pb": 3.47,
+"pb": 3.45,
 "div_yield": 0.74,
-"earnings_yield": 3.08,
+"earnings_yield": 3.1,
 "since": "2021-04-01"
 }
 },
 "vix": {
-"level": 13.07,
-"percentile_1y": 36.0,
-"avg_1y": 14.76,
+"level": 12.66,
+"percentile_1y": 31.0,
+"avg_1y": 14.77,
 "series": {
 "dates": [
-"2025-12-15",
 "2025-12-16",
 "2025-12-17",
 "2025-12-18",
@@ -2440,10 +2439,10 @@
 "2026-12-18",
 "2026-12-21",
 "2026-12-22",
-"2026-12-23"
+"2026-12-23",
+"2026-12-24"
 ],
 "values": [
-10.25,
 10.06,
 9.84,
 9.71,
@@ -2694,7 +2693,8 @@
 13.39,
 13.62,
 13.38,
-13.07
+13.07,
+12.66
 ]
 }
 },
@@ -2702,223 +2702,222 @@
 {
 "name": "Defence",
 "group": "sector",
-"week": 1.56,
-"month": 12.17,
-"quarter": 5.3
+"week": 0.19,
+"month": 9.6,
+"quarter": 3.25
 },
 {
 "name": "Pharma",
 "group": "sector",
-"week": 2.73,
-"month": 11.88,
-"quarter": 17.13
+"week": 0.79,
+"month": 8.68,
+"quarter": 16.97
 },
 {
 "name": "Healthcare",
 "group": "sector",
-"week": 2.25,
-"month": 10.19,
-"quarter": 14.36
+"week": 0.32,
+"month": 7.2,
+"quarter": 14.15
 },
 {
 "name": "Momentum",
 "group": "style",
-"week": 1.09,
-"month": 3.76,
-"quarter": 1.99
-},
-{
-"name": "Quality",
-"group": "style",
-"week": -0.26,
-"month": 3.41,
-"quarter": 7.47
+"week": -0.3,
+"month": 3.89,
+"quarter": 2.05
 },
 {
 "name": "Alpha",
 "group": "style",
-"week": 0.12,
-"month": 3.05,
-"quarter": -2.18
-},
-{
-"name": "Private banks",
-"group": "sector",
-"week": -1.02,
-"month": 2.05,
-"quarter": 14.32
+"week": -0.81,
+"month": 3.51,
+"quarter": -1.82
 },
 {
 "name": "Smallcap 250",
 "group": "size",
-"week": 0.19,
-"month": 1.74,
-"quarter": -1.69
+"week": -0.95,
+"month": 1.38,
+"quarter": -2.11
 },
 {
-"name": "IT",
+"name": "Private banks",
 "group": "sector",
-"week": -1.81,
-"month": 1.58,
-"quarter": 12.22
-},
-{
-"name": "Low volatility",
-"group": "style",
-"week": -0.65,
-"month": 0.81,
-"quarter": 5.08
-},
-{
-"name": "Financials",
-"group": "sector",
-"week": -0.67,
-"month": 0.8,
-"quarter": 11.18
-},
-{
-"name": "NIFTY 50",
-"group": "size",
-"week": -0.55,
-"month": 0.7,
-"quarter": 9.02
-},
-{
-"name": "Banks",
-"group": "sector",
-"week": -0.41,
-"month": 0.65,
-"quarter": 11.55
-},
-{
-"name": "Consumer staples",
-"group": "sector",
-"week": -0.25,
-"month": 0.57,
-"quarter": 5.86
-},
-{
-"name": "NIFTY 500",
-"group": "size",
-"week": -0.51,
-"month": 0.55,
-"quarter": 4.45
-},
-{
-"name": "Consumption",
-"group": "sector",
-"week": -0.52,
-"month": 0.47,
-"quarter": 7.04
-},
-{
-"name": "Value",
-"group": "style",
-"week": -0.63,
-"month": 0.05,
-"quarter": 7.94
-},
-{
-"name": "Next 50",
-"group": "size",
-"week": -0.67,
-"month": 0.01,
-"quarter": 0.23
-},
-{
-"name": "Midcap 150",
-"group": "size",
-"week": -0.7,
-"month": -0.18,
-"quarter": -1.38
-},
-{
-"name": "Auto",
-"group": "sector",
-"week": -0.55,
-"month": -0.38,
-"quarter": 4.54
+"week": -1.54,
+"month": -0.25,
+"quarter": 14.57
 },
 {
 "name": "Microcap 250",
 "group": "size",
-"week": -0.5,
-"month": -0.76,
-"quarter": -6.27
+"week": -1.26,
+"month": -0.38,
+"quarter": -6.91
 },
 {
-"name": "High dividend",
+"name": "Quality",
 "group": "style",
-"week": -0.58,
-"month": -0.84,
-"quarter": 2.87
+"week": -1.6,
+"month": -0.6,
+"quarter": 5.89
 },
 {
-"name": "Real estate",
+"name": "Banks",
 "group": "sector",
-"week": -1.66,
-"month": -0.84,
-"quarter": 9.38
+"week": -0.95,
+"month": -1.14,
+"quarter": 12.03
 },
 {
-"name": "Energy",
-"group": "sector",
-"week": 0.11,
-"month": -1.22,
-"quarter": -4.26
-},
-{
-"name": "Oil & gas",
-"group": "sector",
-"week": 0.84,
-"month": -2.77,
-"quarter": -0.11
-},
-{
-"name": "Infrastructure",
-"group": "sector",
-"week": -0.93,
-"month": -3.16,
-"quarter": 1.89
-},
-{
-"name": "Govt banks",
-"group": "sector",
-"week": 0.18,
-"month": -3.26,
-"quarter": 11.25
+"name": "Midcap 150",
+"group": "size",
+"week": -1.89,
+"month": -1.31,
+"quarter": -2.16
 },
 {
 "name": "Metals",
 "group": "sector",
-"week": -1.83,
-"month": -3.27,
-"quarter": -11.87
+"week": -1.55,
+"month": -1.45,
+"quarter": -12.16
+},
+{
+"name": "NIFTY 500",
+"group": "size",
+"week": -1.52,
+"month": -1.5,
+"quarter": 3.82
+},
+{
+"name": "Next 50",
+"group": "size",
+"week": -1.62,
+"month": -1.61,
+"quarter": -0.26
+},
+{
+"name": "Energy",
+"group": "sector",
+"week": -1.08,
+"month": -1.67,
+"quarter": -4.43
+},
+{
+"name": "Financials",
+"group": "sector",
+"week": -0.98,
+"month": -1.71,
+"quarter": 11.23
+},
+{
+"name": "IT",
+"group": "sector",
+"week": -2.09,
+"month": -1.94,
+"quarter": 10.5
+},
+{
+"name": "NIFTY 50",
+"group": "size",
+"week": -1.48,
+"month": -2.09,
+"quarter": 8.36
+},
+{
+"name": "Low volatility",
+"group": "style",
+"week": -1.74,
+"month": -2.25,
+"quarter": 4.37
+},
+{
+"name": "Value",
+"group": "style",
+"week": -1.3,
+"month": -2.48,
+"quarter": 7.62
+},
+{
+"name": "Real estate",
+"group": "sector",
+"week": -3.3,
+"month": -2.79,
+"quarter": 6.3
+},
+{
+"name": "Consumption",
+"group": "sector",
+"week": -2.17,
+"month": -2.81,
+"quarter": 5.67
+},
+{
+"name": "Auto",
+"group": "sector",
+"week": -1.81,
+"month": -3.12,
+"quarter": 3.08
+},
+{
+"name": "High dividend",
+"group": "style",
+"week": -1.24,
+"month": -3.32,
+"quarter": 2.01
+},
+{
+"name": "Govt banks",
+"group": "sector",
+"week": -0.61,
+"month": -3.83,
+"quarter": 11.56
+},
+{
+"name": "Oil & gas",
+"group": "sector",
+"week": 0.13,
+"month": -4.08,
+"quarter": -0.06
 },
 {
 "name": "High beta",
 "group": "style",
-"week": -1.52,
-"month": -3.47,
-"quarter": -2.85
+"week": -2.12,
+"month": -4.44,
+"quarter": -3.48
+},
+{
+"name": "Infrastructure",
+"group": "sector",
+"week": -2.24,
+"month": -4.91,
+"quarter": 1.18
 },
 {
 "name": "Media",
 "group": "sector",
-"week": -2.13,
-"month": -8.76,
-"quarter": 2.57
+"week": -2.93,
+"month": -4.97,
+"quarter": 0.88
+},
+{
+"name": "Consumer staples",
+"group": "sector",
+"week": -2.68,
+"month": -5.12,
+"quarter": 4.2
 }
 ],
 "flows": {
-"as_of": "2026-12-23",
-"fii_5d": -6351.0,
-"fii_20d": 14848.0,
-"dii_5d": 12346.0,
-"dii_20d": 42859.0,
+"as_of": "2026-12-24",
+"fii_5d": -9679.0,
+"fii_20d": 8514.0,
+"dii_5d": 13207.0,
+"dii_20d": 41052.0,
 "series_fii": {
 "dates": [
-"2026-07-24",
 "2026-07-27",
 "2026-07-28",
 "2026-07-29",
@@ -3017,114 +3016,114 @@
 "2026-12-18",
 "2026-12-21",
 "2026-12-22",
-"2026-12-23"
+"2026-12-23",
+"2026-12-24"
 ],
 "values": [
--3893.0,
--5581.0,
--4826.0,
--1844.0,
-1780.0,
-2057.0,
-2979.0,
-5426.0,
-4483.0,
-4963.0,
-6938.0,
-7196.0,
-6194.0,
-5683.0,
-6191.0,
-3656.0,
-5307.0,
-5715.0,
-5132.0,
-4589.0,
-5771.0,
-7365.0,
-7867.0,
-7569.0,
-2529.0,
--5457.0,
--4313.0,
-2375.0,
-29.0,
--3083.0,
--2803.0,
--2926.0,
--3509.0,
--3947.0,
--4878.0,
--7856.0,
--9889.0,
--13097.0,
--12498.0,
--13074.0,
--16884.0,
--15266.0,
--20294.0,
--23988.0,
--29341.0,
--39321.0,
--49470.0,
--58954.0,
--63653.0,
--66614.0,
--72736.0,
--85679.0,
--87388.0,
--88693.0,
--90550.0,
--95836.0,
--94670.0,
--95818.0,
--94796.0,
--98255.0,
--97367.0,
--98830.0,
--94589.0,
--93717.0,
--94661.0,
--91062.0,
--87948.0,
--81111.0,
--66136.0,
--52386.0,
--45174.0,
--32611.0,
--24780.0,
--19044.0,
--14179.0,
--9984.0,
--4117.0,
-3295.0,
-13603.0,
-19276.0,
-23755.0,
-29598.0,
-31233.0,
-37538.0,
-38826.0,
-37730.0,
-37274.0,
-37958.0,
-27727.0,
-31140.0,
-36125.0,
-35681.0,
-37423.0,
-38491.0,
-40475.0,
-41948.0,
-46074.0,
-36644.0,
-34110.0,
-34124.0
+-1688.0,
+-933.0,
+2049.0,
+5672.0,
+5950.0,
+6872.0,
+9319.0,
+8375.0,
+8856.0,
+10830.0,
+11089.0,
+10086.0,
+9576.0,
+10084.0,
+7549.0,
+9200.0,
+9608.0,
+9025.0,
+8482.0,
+9664.0,
+11257.0,
+11760.0,
+11462.0,
+6422.0,
+-1564.0,
+-421.0,
+6268.0,
+3922.0,
+810.0,
+1090.0,
+967.0,
+384.0,
+-54.0,
+-985.0,
+-3963.0,
+-5996.0,
+-9204.0,
+-8605.0,
+-9181.0,
+-12991.0,
+-11374.0,
+-16401.0,
+-20095.0,
+-25448.0,
+-35428.0,
+-45577.0,
+-55061.0,
+-59760.0,
+-62722.0,
+-68843.0,
+-81786.0,
+-83495.0,
+-84800.0,
+-86658.0,
+-91943.0,
+-90777.0,
+-91926.0,
+-90903.0,
+-94362.0,
+-93474.0,
+-94937.0,
+-90696.0,
+-89825.0,
+-90768.0,
+-87170.0,
+-84055.0,
+-77218.0,
+-62243.0,
+-48494.0,
+-41281.0,
+-28718.0,
+-20888.0,
+-15151.0,
+-10286.0,
+-6091.0,
+-224.0,
+7187.0,
+17496.0,
+23169.0,
+27648.0,
+33491.0,
+35125.0,
+41431.0,
+42719.0,
+41623.0,
+41167.0,
+41850.0,
+31620.0,
+35032.0,
+40018.0,
+39573.0,
+41315.0,
+42384.0,
+44368.0,
+45841.0,
+49967.0,
+40537.0,
+38003.0,
+38017.0,
+36162.0
 ]
 },
 "series_dii": {
 "dates": [
-"2026-07-24",
 "2026-07-27",
 "2026-07-28",
 "2026-07-29",
@@ -3223,119 +3222,119 @@
 "2026-12-18",
 "2026-12-21",
 "2026-12-22",
-"2026-12-23"
+"2026-12-23",
+"2026-12-24"
 ],
 "values": [
-5454.0,
-7783.0,
-9447.0,
-10445.0,
-8581.0,
-10841.0,
-12412.0,
-11476.0,
-14359.0,
-14595.0,
-13305.0,
-13329.0,
-19171.0,
-23524.0,
-23881.0,
-28982.0,
-31561.0,
-35535.0,
-39073.0,
-41197.0,
-43690.0,
-43921.0,
-50346.0,
-55323.0,
-60507.0,
-65096.0,
-66943.0,
-69756.0,
-74733.0,
-83663.0,
-84230.0,
-85580.0,
-87089.0,
-88115.0,
-90083.0,
-92769.0,
-96677.0,
-100295.0,
-101314.0,
-104112.0,
-108232.0,
-110573.0,
-114874.0,
-117713.0,
-122902.0,
-129854.0,
-141126.0,
-151168.0,
-156350.0,
-161438.0,
-166035.0,
-176738.0,
-179783.0,
-182222.0,
-184893.0,
-188212.0,
-184551.0,
-187752.0,
-189366.0,
-192258.0,
-195493.0,
-198103.0,
-196853.0,
-197496.0,
-199420.0,
-198603.0,
-198211.0,
-194532.0,
-184087.0,
-178119.0,
-170946.0,
-162512.0,
-156180.0,
-153927.0,
-150408.0,
-150605.0,
-147445.0,
-146088.0,
-141228.0,
-138468.0,
-142487.0,
-148118.0,
-147561.0,
-145256.0,
-147524.0,
-147542.0,
-148285.0,
-151630.0,
-166509.0,
-165855.0,
-169799.0,
-171071.0,
-171884.0,
-169408.0,
-168981.0,
-170332.0,
-170181.0,
-177836.0,
-181167.0,
-181328.0
+2329.0,
+3993.0,
+4991.0,
+3127.0,
+5388.0,
+6959.0,
+6023.0,
+8906.0,
+9141.0,
+7851.0,
+7876.0,
+13718.0,
+18071.0,
+18427.0,
+23529.0,
+26108.0,
+30082.0,
+33619.0,
+35743.0,
+38237.0,
+38467.0,
+44892.0,
+49869.0,
+55053.0,
+59642.0,
+61489.0,
+64302.0,
+69280.0,
+78210.0,
+78776.0,
+80126.0,
+81635.0,
+82661.0,
+84629.0,
+87315.0,
+91223.0,
+94841.0,
+95861.0,
+98658.0,
+102778.0,
+105120.0,
+109421.0,
+112259.0,
+117448.0,
+124401.0,
+135672.0,
+145714.0,
+150896.0,
+155985.0,
+160581.0,
+171285.0,
+174330.0,
+176769.0,
+179439.0,
+182759.0,
+179097.0,
+182299.0,
+183913.0,
+186804.0,
+190040.0,
+192649.0,
+191399.0,
+192042.0,
+193967.0,
+193149.0,
+192757.0,
+189078.0,
+178634.0,
+172665.0,
+165493.0,
+157058.0,
+150727.0,
+148473.0,
+144954.0,
+145151.0,
+141991.0,
+140635.0,
+135775.0,
+133015.0,
+137033.0,
+142664.0,
+142108.0,
+139802.0,
+142070.0,
+142088.0,
+142831.0,
+146176.0,
+161055.0,
+160401.0,
+164345.0,
+165618.0,
+166430.0,
+163954.0,
+163528.0,
+164878.0,
+164727.0,
+172382.0,
+175714.0,
+175874.0,
+178085.0
 ]
 }
 },
 "positioning": {
-"fii_long_pct": 26.0,
-"fii_long_pct_month_ago": 20.0,
-"fii_percentile_1y": 94.0,
+"fii_long_pct": 23.0,
+"fii_long_pct_month_ago": 24.0,
+"fii_percentile_1y": 88.0,
 "series_fii_long_pct": {
 "dates": [
-"2025-12-15",
 "2025-12-16",
 "2025-12-17",
 "2025-12-18",
@@ -3586,10 +3585,10 @@
 "2026-12-18",
 "2026-12-21",
 "2026-12-22",
-"2026-12-23"
+"2026-12-23",
+"2026-12-24"
 ],
 "values": [
-10.6,
 9.1,
 8.2,
 8.2,
@@ -3840,125 +3839,126 @@
 24.7,
 23.7,
 23.4,
-25.6
+25.6,
+23.4
 ]
 },
 "retail_long_pct": 74.0,
-"retail_long_pct_month_ago": 70.0,
-"pcr": 0.89,
-"pcr_avg_20d": 0.92,
-"futures_premium_pct": -0.09
+"retail_long_pct_month_ago": 66.0,
+"pcr": 0.74,
+"pcr_avg_20d": 0.9,
+"futures_premium_pct": 0.12
 },
 "global": {
 "rows": [
 {
 "symbol": "^GSPC",
 "name": "US shares (S&P 500)",
-"last": 7361.42,
-"week": 6.79,
-"month": 6.53,
+"last": 7430.93,
+"week": 3.26,
+"month": 3.19,
 "points": false,
-"as_of": "2026-12-23"
+"as_of": "2026-12-24"
 },
 {
 "symbol": "^IXIC",
 "name": "US tech shares (Nasdaq)",
-"last": 24962.76,
-"week": 8.03,
-"month": 10.37,
+"last": 25187.15,
+"week": 3.14,
+"month": 6.12,
 "points": false,
-"as_of": "2026-12-23"
+"as_of": "2026-12-24"
 },
 {
 "symbol": "^VIX",
 "name": "US fear gauge (VIX)",
-"last": 15.87,
-"week": -9.53,
-"month": -10.75,
+"last": 14.82,
+"week": -5.56,
+"month": -13.47,
 "points": true,
-"as_of": "2026-12-23"
+"as_of": "2026-12-24"
 },
 {
 "symbol": "^TNX",
 "name": "US 10-year interest rate",
 "last": 5.03,
-"week": 0.19,
+"week": 0.06,
 "month": 0.12,
 "points": true,
-"as_of": "2026-12-23"
+"as_of": "2026-12-24"
 },
 {
 "symbol": "DX-Y.NYB",
 "name": "US dollar index",
-"last": 106.36,
-"week": 0.61,
-"month": 2.46,
+"last": 106.06,
+"week": 0.01,
+"month": 2.17,
 "points": false,
-"as_of": "2026-12-23"
+"as_of": "2026-12-24"
 },
 {
 "symbol": "INR=X",
 "name": "Rupees per US dollar",
 "last": 92.83,
-"week": 0.9,
-"month": -0.09,
+"week": 0.79,
+"month": 0.02,
 "points": false,
-"as_of": "2026-12-23"
+"as_of": "2026-12-24"
 },
 {
 "symbol": "BZ=F",
 "name": "Crude oil (Brent)",
-"last": 88.45,
-"week": 2.63,
-"month": -1.03,
+"last": 88.22,
+"week": -1.61,
+"month": -3.48,
 "points": false,
-"as_of": "2026-12-23"
+"as_of": "2026-12-24"
 },
 {
 "symbol": "GC=F",
 "name": "Gold",
-"last": 3626.4,
-"week": -0.34,
-"month": -0.68,
+"last": 3646.7,
+"week": -2.35,
+"month": 2.38,
 "points": false,
-"as_of": "2026-12-23"
+"as_of": "2026-12-24"
 },
 {
 "symbol": "^N225",
 "name": "Japan shares (Nikkei)",
-"last": 61438.76,
-"week": 4.7,
-"month": 3.36,
+"last": 60196.63,
+"week": 3.73,
+"month": 2.65,
 "points": false,
-"as_of": "2026-12-21"
+"as_of": "2026-12-23"
 },
 {
 "symbol": "^HSI",
 "name": "Hong Kong shares (Hang Seng)",
-"last": 22214.8,
-"week": -0.53,
-"month": -0.87,
+"last": 22593.49,
+"week": 2.9,
+"month": 1.68,
 "points": false,
-"as_of": "2026-12-21"
+"as_of": "2026-12-23"
 }
 ],
-"us_vs_200dma_pct": -0.32,
-"us_vix": 15.87
+"us_vs_200dma_pct": 0.54,
+"us_vix": 14.82
 },
 "risk": {
-"nav": 1053474.0,
+"nav": 1045666.0,
 "invested_pct": 100.0,
 "beta": 0.83,
 "corr_nifty": 0.55,
 "vol_pct": 22.0,
 "nifty_vol_pct": 14.8,
-"var95_pct": 2.08,
-"var95_rupees": 21951.0,
+"var95_pct": 2.07,
+"var95_rupees": 21663.0,
 "bad_day_avg_pct": 2.84,
 "worst_day_pct": -3.71,
 "worst_day": "2026-03-13",
 "avg_correlation": 0.25,
-"top_weight_pct": 7.8,
+"top_weight_pct": 8.0,
 "sectors": [
 {
 "name": "Capital Goods",
@@ -3981,90 +3981,90 @@
 "pct": 8.0
 }
 ],
-"if_nifty_falls_10_pct": -8.27,
+"if_nifty_falls_10_pct": -8.28,
 "replay_worst_week": {
 "from": "2026-03-09",
 "to": "2026-03-13",
 "nifty_pct": -5.31,
-"portfolio_pct": -4.17
+"portfolio_pct": -4.15
 },
-"volatility_percentile": 72.0,
+"volatility_percentile": 71.0,
 "momentum_percentile": 95.0,
 "contributors": [
 {
 "symbol": "LAURUSLABS",
-"rupees": 15325.0,
-"pct_of_start": 1.53
-},
-{
-"symbol": "CUPID",
-"rupees": 12634.0,
-"pct_of_start": 1.26
+"rupees": 16316.0,
+"pct_of_start": 1.63
 },
 {
 "symbol": "ATHERENERG",
-"rupees": 12324.0,
+"rupees": 12349.0,
 "pct_of_start": 1.23
 },
 {
+"symbol": "CUPID",
+"rupees": 12071.0,
+"pct_of_start": 1.21
+},
+{
 "symbol": "MCX",
-"rupees": 10466.0,
-"pct_of_start": 1.05
+"rupees": 9379.0,
+"pct_of_start": 0.94
 },
 {
 "symbol": "SYRMA",
-"rupees": 7428.0,
-"pct_of_start": 0.74
+"rupees": 6790.0,
+"pct_of_start": 0.68
 },
 {
 "symbol": "ZYDUSLIFE",
-"rupees": 6989.0,
-"pct_of_start": 0.7
+"rupees": 5825.0,
+"pct_of_start": 0.58
 },
 {
 "symbol": "AZAD",
-"rupees": 6443.0,
-"pct_of_start": 0.64
+"rupees": 5048.0,
+"pct_of_start": 0.5
 },
 {
 "symbol": "SONACOMS",
-"rupees": 5341.0,
-"pct_of_start": 0.53
+"rupees": 4983.0,
+"pct_of_start": 0.5
 },
 {
 "symbol": "BHEL",
-"rupees": 4252.0,
-"pct_of_start": 0.43
+"rupees": 4112.0,
+"pct_of_start": 0.41
 },
 {
 "symbol": "DIVISLAB",
-"rupees": 2084.0,
-"pct_of_start": 0.21
-},
-{
-"symbol": "APARINDS",
-"rupees": -886.0,
-"pct_of_start": -0.09
+"rupees": 2306.0,
+"pct_of_start": 0.23
 },
 {
 "symbol": "MOTHERSON",
-"rupees": -1050.0,
-"pct_of_start": -0.11
+"rupees": -1676.0,
+"pct_of_start": -0.17
+},
+{
+"symbol": "APARINDS",
+"rupees": -1869.0,
+"pct_of_start": -0.19
 },
 {
 "symbol": "WELCORP",
-"rupees": -1135.0,
-"pct_of_start": -0.11
+"rupees": -1959.0,
+"pct_of_start": -0.2
 },
 {
 "symbol": "FEDERALBNK",
-"rupees": -3213.0,
-"pct_of_start": -0.32
+"rupees": -3286.0,
+"pct_of_start": -0.33
 },
 {
 "symbol": "TDPOWERSYS",
-"rupees": -3221.0,
-"pct_of_start": -0.32
+"rupees": -4417.0,
+"pct_of_start": -0.44
 }
 ],
 "realised_rupees": -20308.0,
@@ -4073,6 +4073,12 @@
 },
 "filings": {
 "news": [
+{
+"date": "2026-12-24",
+"symbol": "ZYDUSLIFE",
+"text": "General Updates",
+"link": ""
+},
 {
 "date": "2026-12-22",
 "symbol": "WELCORP",
@@ -4141,12 +4147,6 @@
 },
 {
 "date": "2026-12-21",
-"symbol": "ZYDUSLIFE",
-"text": "Outcome of Board Meeting",
-"link": ""
-},
-{
-"date": "2026-12-21",
 "symbol": "AZAD",
 "text": "Bagging/Receiving of orders/contracts",
 "link": ""
@@ -4174,24 +4174,6 @@
 "symbol": "WELCORP",
 "text": "Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
 "link": ""
-},
-{
-"date": "2026-12-16",
-"symbol": "APARINDS",
-"text": "Acquisition (including agreement to acquire)-XBRL",
-"link": ""
-},
-{
-"date": "2026-12-16",
-"symbol": "APARINDS",
-"text": "Acquisition",
-"link": ""
-},
-{
-"date": "2026-12-16",
-"symbol": "MOTHERSON",
-"text": "Acquisition (including agreement to acquire)-XBRL",
-"link": ""
 }
 ],
 "upcoming": []
@@ -4200,37 +4182,37 @@
 {
 "name": "Trend",
 "status": "green",
-"text": "NIFTY is 6.3% above its 200-day average."
+"text": "NIFTY is 5.3% above its 200-day average."
 },
 {
 "name": "Breadth",
 "status": "amber",
-"text": "44% of NIFTY 500 stocks are in an uptrend (mixed)."
+"text": "41% of NIFTY 500 stocks are in an uptrend (mixed)."
 },
 {
 "name": "Price tag",
 "status": "green",
-"text": "NIFTY costs 20.8 times its yearly profits, pricier than on 20% of days since 2021 (cheaper than usual)."
+"text": "NIFTY costs 20.6 times its yearly profits, pricier than on 15% of days since 2021 (cheaper than usual)."
 },
 {
 "name": "Fear",
 "status": "green",
-"text": "The fear gauge (India VIX) is 13.1: calm."
+"text": "The fear gauge (India VIX) is 12.7: calm."
 },
 {
 "name": "Foreign money",
 "status": "green",
-"text": "Foreign investors bought a net \u20b914,848 crore of shares over the last 20 trading days."
+"text": "Foreign investors bought a net \u20b98,514 crore of shares over the last 20 trading days."
 },
 {
 "name": "Foreign bets",
 "status": "red",
-"text": "26% of foreign investors' index-futures bets are on the market rising (it was 20% a month ago)."
+"text": "23% of foreign investors' index-futures bets are on the market rising (it was 24% a month ago)."
 },
 {
 "name": "World",
-"status": "amber",
-"text": "US shares are 0.3% below their 200-day average; the US fear gauge is 15.9."
+"status": "green",
+"text": "US shares are 0.5% above their 200-day average; the US fear gauge is 14.8."
 }
 ]
 }

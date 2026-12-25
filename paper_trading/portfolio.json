@@ -391,6 +391,14 @@
    "n_holdings": 15,
    "nifty": 25280.4,
    "momfund": 55376.25
+  },
+  {
+   "date": "2026-12-25",
+   "nav": 1045666.08,
+   "cash": 314.15,
+   "n_holdings": 15,
+   "nifty": 25280.4,
+   "momfund": 55376.25
   }
  ],
  "trades": [
@@ -755,7 +763,7 @@
  ],
  "exposure": 1.0,
  "day_open": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "exposure": 1.0,
   "last_rebalance": "2026-12"
  },

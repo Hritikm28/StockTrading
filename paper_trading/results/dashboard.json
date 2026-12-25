@@ -1,5 +1,5 @@
 {
-"as_of": "2026-12-24",
+"as_of": "2026-12-25",
 "errors": [],
 "trend_vs_200dma": 5.26,
 "series_nifty": {
@@ -1028,8 +1028,8 @@
 "pct_above_200dma_month_ago": 49.0,
 "new_highs": 10,
 "new_lows": 30,
-"advancers": 124,
-"decliners": 374,
+"advancers": 125,
+"decliners": 375,
 "n_stocks": 500,
 "series": {
 "dates": [
@@ -3899,18 +3899,18 @@
 {
 "symbol": "INR=X",
 "name": "Rupees per US dollar",
-"last": 92.83,
-"week": 0.79,
-"month": 0.02,
+"last": 92.93,
+"week": 0.69,
+"month": 0.75,
 "points": false,
-"as_of": "2026-12-24"
+"as_of": "2026-12-25"
 },
 {
 "symbol": "BZ=F",
 "name": "Crude oil (Brent)",
-"last": 88.22,
-"week": -1.61,
-"month": -3.48,
+"last": 90.8,
+"week": 1.27,
+"month": -0.66,
 "points": false,
 "as_of": "2026-12-24"
 },
@@ -3926,20 +3926,20 @@
 {
 "symbol": "^N225",
 "name": "Japan shares (Nikkei)",
-"last": 60196.63,
-"week": 3.73,
-"month": 2.65,
+"last": 60615.39,
+"week": 1.42,
+"month": 6.32,
 "points": false,
-"as_of": "2026-12-23"
+"as_of": "2026-12-24"
 },
 {
 "symbol": "^HSI",
 "name": "Hong Kong shares (Hang Seng)",
-"last": 22593.49,
-"week": 2.9,
-"month": 1.68,
+"last": 22697.41,
+"week": 3.77,
+"month": 3.33,
 "points": false,
-"as_of": "2026-12-23"
+"as_of": "2026-12-24"
 }
 ],
 "us_vs_200dma_pct": 0.54,
@@ -4074,6 +4074,18 @@
 "filings": {
 "news": [
 {
+"date": "2026-12-25",
+"symbol": "MOTHERSON",
+"text": "Sale or disposal-XBRL",
+"link": ""
+},
+{
+"date": "2026-12-25",
+"symbol": "MOTHERSON",
+"text": "General Updates",
+"link": ""
+},
+{
 "date": "2026-12-24",
 "symbol": "ZYDUSLIFE",
 "text": "General Updates",
@@ -4167,12 +4179,6 @@
 "date": "2026-12-18",
 "symbol": "APARINDS",
 "text": "Updates",
-"link": ""
-},
-{
-"date": "2026-12-17",
-"symbol": "WELCORP",
-"text": "Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
 "link": ""
 }
 ],

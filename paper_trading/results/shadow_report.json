@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "since": "2026-07-01",
   "hold_days": 20,
   "top_n": 15,
   "cost_pct": 0.4,
   "window": {
     "first_signal": "2026-07-01",
-    "last_signal": "2026-12-23",
-    "signal_days": 121,
-    "gate_open_days": 32,
+    "last_signal": "2026-12-24",
+    "signal_days": 122,
+    "gate_open_days": 33,
     "last_price_date": "2026-12-24",
     "stocks_with_prices": 248
   },
@@ -182,7 +182,7 @@
         "n_dates": 17,
         "pct_positive": 100.0
       },
-      "coverage_pct": 16.9
+      "coverage_pct": 17.2
     },
     "momentum": {
       "5d": {
@@ -212,7 +212,7 @@
         "n_dates": 17,
         "pct_positive": 88.2
       },
-      "coverage_pct": 13.0
+      "coverage_pct": 13.2
     },
     "pledge": {
       "5d": {
@@ -242,7 +242,7 @@
         "n_dates": 17,
         "pct_positive": 100.0
       },
-      "coverage_pct": 15.0
+      "coverage_pct": 15.4
     },
     "resid_mom": {
       "5d": {
@@ -257,7 +257,7 @@
         "n_dates": 14,
         "pct_positive": 92.9
       },
-      "coverage_pct": 15.1
+      "coverage_pct": 15.5
     },
     "sector_mom": {
       "5d": {

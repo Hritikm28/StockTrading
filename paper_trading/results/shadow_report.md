@@ -1,13 +1,13 @@
 # Shadow Grade: untraded predictions vs reality
 
-_Generated 2026-12-24 by shadow_grader.py. Grades every evening ranking since 2026-07-01, whether or not the trend gate let it trade. Entry at next-day open, 20-day holds, 0.4% round-trip costs._
+_Generated 2026-12-25 by shadow_grader.py. Grades every evening ranking since 2026-07-01, whether or not the trend gate let it trade. Entry at next-day open, 20-day holds, 0.4% round-trip costs._
 
 ## Verdict: **NO_EDGE**
 
 Top-15 picks trailed NIFTY by 0.77% per 20-day hold after costs. The ranking is not adding value over simply holding the index.
 
-- Signal days graded: 121 (2026-07-01 to 2026-12-23), prices through 2026-12-24, 248 stocks priced
-- Days the live trend gate allowed trading: 32
+- Signal days graded: 122 (2026-07-01 to 2026-12-24), prices through 2026-12-24, 248 stocks priced
+- Days the live trend gate allowed trading: 33
 
 ## If we had traded every pick (top-15, ignoring the gate)
 
@@ -32,10 +32,10 @@ Excess of picks over NIFTY (same timing): **-2.31%**
 
 | Signal | IC 5d | IC 20d | t 20d | days | coverage |
 |---|---|---|---|---|---|
-| mom_riskadj | 0.0835 | 0.1632 | — | 17 | 16.9% |
-| quality | 0.054 | 0.119 | — | 17 | 15.0% |
-| resid_mom | 0.0458 | 0.1037 | — | 14 | 15.1% |
-| pead | 0.0512 | 0.0578 | — | 17 | 13.0% |
+| mom_riskadj | 0.0835 | 0.1632 | — | 17 | 17.2% |
+| quality | 0.054 | 0.119 | — | 17 | 15.4% |
+| resid_mom | 0.0458 | 0.1037 | — | 14 | 15.5% |
+| pead | 0.0512 | 0.0578 | — | 17 | 13.2% |
 | momentum | 0.0306 | 0.0556 | 0.75 | 101 | 59.5% |
 | composite | 0.0395 | 0.0459 | 0.83 | 101 | — |
 | delivery_pct | 0.043 | 0.037 | 0.8 | 101 | 60.2% |

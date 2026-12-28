@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-28",
+  "made_at": "2026-12-28T07:42:30+05:30",
+  "pack_as_of": "2026-12-25",
+  "rules_version": 2,
+  "market_view": "GIFT Nifty futures point to a higher open after the long weekend, and India VIX is very low at 12.7. Breadth is weak though (41% of NIFTY 500 stocks in uptrends) and foreign buying has nearly dried up, so an early gap-up may fade. I skipped Data Patterns, whose AMCA award was confirmed over the break and is likely to be priced in at the open, and Eternal, which disclosed a Rs 98.5 crore GST demand.",
+  "picks": [
+    {"symbol": "FORCEMOT", "reason": "The strongest trend among today's rule-2 stocks: up 30.3% over 20 days and 0.7% below its high after a 0.7% dip on light volume (0.7x). November sales rose 21.5% on the year, and I found no negative news over the break. The run is already steep, which is the main risk.", "confidence": 2, "expected_move_pct": 1.2},
+    {"symbol": "GLENMARK", "reason": "Up 20.2% over 20 days and 1.1% below its high after a 1.1% dip on only 0.3 times normal volume, so there was little selling pressure. It is the closest to its high of the four healthcare stocks that fit rule 2.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "GROWW", "reason": "Up 9.0% over 20 days and 2.6% below its high after a 1.2% dip on 0.3 times normal volume. It fits rule 2 and gives a third industry, and a higher market open would help a retail broker.", "confidence": 2, "expected_move_pct": 1.1}
+  ],
+  "sources": [
+    "https://upstox.com/news/market-news/stocks/strong-start-for-indian-stocks-today-gift-nifty-futures-signal-gap-up-open-on-dec-28-key-things-to-track/article-205648/",
+    "https://www.business-standard.com/markets/news/force-motors-zooms-35-in-one-month-stock-hits-new-high-in-tepid-market-126122300318_1.html",
+    "https://www.tribuneindia.com/news/defence/bharat-forge-led-consortium-selected-for-amca-fighter-jet-project",
+    "https://www.nationpress.com/business/eternal-slapped-with-indian-rupee9851-crore-gst-demand"
+  ]
+}

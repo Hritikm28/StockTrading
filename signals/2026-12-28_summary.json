@@ -1,0 +1,1337 @@
+{
+  "date": "2026-12-28",
+  "regime": "BULL",
+  "vix": 12.95,
+  "alpha_coverage": {
+    "bulk_deal": 0.0,
+    "corp_event": 0.0,
+    "delivery_pct": 99.3,
+    "fii_dii": 100.0,
+    "fo_ban": 1.3,
+    "hi52": 78.7,
+    "insider": 2.0,
+    "mean_rev": 52.0,
+    "mom_riskadj": 99.3,
+    "momentum": 99.3,
+    "option_chain": 0.0,
+    "pead": 37.3,
+    "pledge": 0.7,
+    "quality": 100.0,
+    "resid_mom": 99.3,
+    "sast": 0.0,
+    "sector_mom": 40.0,
+    "shp_delta": 0.0
+  },
+  "trend_gate_open": true,
+  "nifty_vs_200dma": 5.7,
+  "breaker_tripped": false,
+  "total_signals": 0,
+  "total_capital": 1000000,
+  "approved_signals": [],
+  "rejected_count": 0,
+  "portfolio": {
+    "inception": "2026-11-04",
+    "action": "HOLD",
+    "status": "INVESTED",
+    "nav": 1032127.09,
+    "return_pct": 3.21,
+    "nifty_return_pct": 5.97,
+    "excess_pct": -2.76,
+    "momfund_name": "Nifty500 Momentum 50",
+    "momfund_return_pct": 3.33,
+    "data_check": {
+      "prices_as_of": "2026-12-28",
+      "stale_stocks": [],
+      "stale_benchmarks": [],
+      "ok": true
+    },
+    "if_sold_today": {
+      "after_costs": 1029787.14,
+      "tax": 5957.43,
+      "after_tax": 1023829.71,
+      "fy_gain": 29787.14
+    },
+    "copy": {
+      "capital": 100000.0,
+      "holdings": [
+        {
+          "symbol": "APARINDS.NS",
+          "price": 14884.0,
+          "shares": 0,
+          "cost": 0.0
+        },
+        {
+          "symbol": "ATHERENERG.NS",
+          "price": 2160.0,
+          "shares": 3,
+          "cost": 6480.0
+        },
+        {
+          "symbol": "AZAD.NS",
+          "price": 2671.4,
+          "shares": 2,
+          "cost": 5342.8
+        },
+        {
+          "symbol": "BHEL.NS",
+          "price": 453.4,
+          "shares": 15,
+          "cost": 6801.0
+        },
+        {
+          "symbol": "CUPID.NS",
+          "price": 373.65,
+          "shares": 18,
+          "cost": 6725.7
+        },
+        {
+          "symbol": "DIVISLAB.NS",
+          "price": 12954.0,
+          "shares": 0,
+          "cost": 0.0
+        },
+        {
+          "symbol": "FEDERALBNK.NS",
+          "price": 342.0,
+          "shares": 17,
+          "cost": 5814.0
+        },
+        {
+          "symbol": "LAURUSLABS.NS",
+          "price": 2840.0,
+          "shares": 2,
+          "cost": 5680.0
+        },
+        {
+          "symbol": "MCX.NS",
+          "price": 3827.8,
+          "shares": 1,
+          "cost": 3827.8
+        },
+        {
+          "symbol": "MOTHERSON.NS",
+          "price": 166.12,
+          "shares": 37,
+          "cost": 6146.44
+        },
+        {
+          "symbol": "SONACOMS.NS",
+          "price": 1005.0,
+          "shares": 7,
+          "cost": 7035.0
+        },
+        {
+          "symbol": "SYRMA.NS",
+          "price": 1623.9,
+          "shares": 4,
+          "cost": 6495.6
+        },
+        {
+          "symbol": "TDPOWERSYS.NS",
+          "price": 613.65,
+          "shares": 8,
+          "cost": 4909.2
+        },
+        {
+          "symbol": "WELCORP.NS",
+          "price": 2294.2,
+          "shares": 2,
+          "cost": 4588.4
+        },
+        {
+          "symbol": "ZYDUSLIFE.NS",
+          "price": 1300.7,
+          "shares": 5,
+          "cost": 6503.5
+        }
+      ],
+      "orders": [],
+      "invested": 76349.44,
+      "min_capital": 254000.0
+    },
+    "watch_list_held": [],
+    "cash_pct": 0.0,
+    "n_holdings": 15,
+    "target_holdings": 15,
+    "exposure_pct": 100,
+    "holdings": [
+      {
+        "symbol": "APARINDS.NS",
+        "entry_date": "2026-11-05",
+        "entry_price": 16150.0,
+        "last_price": 14884.0,
+        "pnl_pct": -3.7,
+        "weight_pct": 5.9
+      },
+      {
+        "symbol": "ATHERENERG.NS",
+        "entry_date": "2026-11-05",
+        "entry_price": 1818.0,
+        "last_price": 2160.0,
+        "pnl_pct": 18.17,
+        "weight_pct": 7.7
+      },
+      {
+        "symbol": "AZAD.NS",
+        "entry_date": "2026-11-05",
+        "entry_price": 2649.0,
+        "last_price": 2671.4,
+        "pnl_pct": 3.26,
+        "weight_pct": 6.4
+      },
+      {
+        "symbol": "BHEL.NS",
+        "entry_date": "2026-11-05",
+        "entry_price": 428.0,
+        "last_price": 453.4,
+        "pnl_pct": 6.4,
+        "weight_pct": 6.8
+      },
+      {
+        "symbol": "CUPID.NS",
+        "entry_date": "2026-11-05",
+        "entry_price": 341.0,
+        "last_price": 373.65,
+        "pnl_pct": 8.64,
+        "weight_pct": 7.0
+      },
+      {
+        "symbol": "DIVISLAB.NS",
+        "entry_date": "2026-12-03",
+        "entry_price": 12464.0,
+        "last_price": 12954.0,
+        "pnl_pct": 3.47,
+        "weight_pct": 6.6
+      },
+      {
+        "symbol": "FEDERALBNK.NS",
+        "entry_date": "2026-12-03",
+        "entry_price": 358.25,
+        "last_price": 342.0,
+        "pnl_pct": -4.96,
+        "weight_pct": 6.1
+      },
+      {
+        "symbol": "LAURUSLABS.NS",
+        "entry_date": "2026-11-05",
+        "entry_price": 2328.3,
+        "last_price": 2840.0,
+        "pnl_pct": 20.85,
+        "weight_pct": 7.9
+      },
+      {
+        "symbol": "MCX.NS",
+        "entry_date": "2026-11-05",
+        "entry_price": 3360.0,
+        "last_price": 3827.8,
+        "pnl_pct": 10.21,
+        "weight_pct": 7.3
+      },
+      {
+        "symbol": "MOTHERSON.NS",
+        "entry_date": "2026-12-03",
+        "entry_price": 167.92,
+        "last_price": 166.12,
+        "pnl_pct": -1.51,
+        "weight_pct": 6.3
+      },
+      {
+        "symbol": "SONACOMS.NS",
+        "entry_date": "2026-11-05",
+        "entry_price": 900.0,
+        "last_price": 1005.0,
+        "pnl_pct": 10.64,
+        "weight_pct": 7.2
+      },
+      {
+        "symbol": "SYRMA.NS",
+        "entry_date": "2026-11-05",
+        "entry_price": 1550.0,
+        "last_price": 1623.9,
+        "pnl_pct": 6.35,
+        "weight_pct": 6.7
+      },
+      {
+        "symbol": "TDPOWERSYS.NS",
+        "entry_date": "2026-11-05",
+        "entry_price": 732.2,
+        "last_price": 613.65,
+        "pnl_pct": -8.81,
+        "weight_pct": 5.3
+      },
+      {
+        "symbol": "WELCORP.NS",
+        "entry_date": "2026-11-05",
+        "entry_price": 2462.0,
+        "last_price": 2294.2,
+        "pnl_pct": -3.0,
+        "weight_pct": 6.0
+      },
+      {
+        "symbol": "ZYDUSLIFE.NS",
+        "entry_date": "2026-12-03",
+        "entry_price": 1201.0,
+        "last_price": 1300.7,
+        "pnl_pct": 7.82,
+        "weight_pct": 6.9
+      }
+    ],
+    "orders": [],
+    "fills": [],
+    "corporate_actions": [],
+    "last_rebalance": "2026-12",
+    "results_soon": []
+  },
+  "full_ranking": [
+    {
+      "symbol": "LAURUSLABS.NS",
+      "signal": "HOLD",
+      "composite_score": 0.998,
+      "composite_confidence": 77.5,
+      "cs_label": "TOP_BUY"
+    },
+    {
+      "symbol": "STLTECH.NS",
+      "signal": "HOLD",
+      "composite_score": 0.994,
+      "composite_confidence": 77.5,
+      "cs_label": "TOP_BUY"
+    },
+    {
+      "symbol": "CUPID.NS",
+      "signal": "HOLD",
+      "composite_score": 0.986,
+      "composite_confidence": 77.5,
+      "cs_label": "TOP_BUY"
+    },
+    {
+      "symbol": "DIVISLAB.NS",
+      "signal": "HOLD",
+      "composite_score": 0.97,
+      "composite_confidence": 73.4,
+      "cs_label": "TOP_BUY"
+    },
+    {
+      "symbol": "ATHERENERG.NS",
+      "signal": "HOLD",
+      "composite_score": 0.966,
+      "composite_confidence": 77.5,
+      "cs_label": "TOP_BUY"
+    },
+    {
+      "symbol": "WELCORP.NS",
+      "signal": "HOLD",
+      "composite_score": 0.958,
+      "composite_confidence": 66.8,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "SONACOMS.NS",
+      "signal": "HOLD",
+      "composite_score": 0.95,
+      "composite_confidence": 76.3,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "ACUTAAS.NS",
+      "signal": "HOLD",
+      "composite_score": 0.942,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "LENSKART.NS",
+      "signal": "HOLD",
+      "composite_score": 0.934,
+      "composite_confidence": 70.0,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "HFCL.NS",
+      "signal": "HOLD",
+      "composite_score": 0.93,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "SYRMA.NS",
+      "signal": "HOLD",
+      "composite_score": 0.926,
+      "composite_confidence": 75.1,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "AUROPHARMA.NS",
+      "signal": "HOLD",
+      "composite_score": 0.918,
+      "composite_confidence": 71.7,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "MCX.NS",
+      "signal": "HOLD",
+      "composite_score": 0.914,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "MAHABANK.NS",
+      "signal": "HOLD",
+      "composite_score": 0.902,
+      "composite_confidence": 63.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "NAVINFLUOR.NS",
+      "signal": "HOLD",
+      "composite_score": 0.898,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "NYKAA.NS",
+      "signal": "HOLD",
+      "composite_score": 0.882,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "MTARTECH.NS",
+      "signal": "HOLD",
+      "composite_score": 0.874,
+      "composite_confidence": 60.6,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "APOLLOHOSP.NS",
+      "signal": "HOLD",
+      "composite_score": 0.866,
+      "composite_confidence": 67.6,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "MARICO.NS",
+      "signal": "HOLD",
+      "composite_score": 0.862,
+      "composite_confidence": 70.1,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "TORNTPHARM.NS",
+      "signal": "HOLD",
+      "composite_score": 0.854,
+      "composite_confidence": 55.6,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "FEDERALBNK.NS",
+      "signal": "HOLD",
+      "composite_score": 0.85,
+      "composite_confidence": 60.2,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "GLENMARK.NS",
+      "signal": "HOLD",
+      "composite_score": 0.842,
+      "composite_confidence": 73.0,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "ADANIPOWER.NS",
+      "signal": "HOLD",
+      "composite_score": 0.834,
+      "composite_confidence": 56.8,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "BSE.NS",
+      "signal": "HOLD",
+      "composite_score": 0.83,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "RADICO.NS",
+      "signal": "HOLD",
+      "composite_score": 0.826,
+      "composite_confidence": 62.2,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "SOLARINDS.NS",
+      "signal": "HOLD",
+      "composite_score": 0.81,
+      "composite_confidence": 76.3,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "BHEL.NS",
+      "signal": "HOLD",
+      "composite_score": 0.806,
+      "composite_confidence": 73.8,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "WOCKPHARMA.NS",
+      "signal": "HOLD",
+      "composite_score": 0.786,
+      "composite_confidence": 70.1,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "GROWW.NS",
+      "signal": "HOLD",
+      "composite_score": 0.782,
+      "composite_confidence": 70.0,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "ZYDUSLIFE.NS",
+      "signal": "HOLD",
+      "composite_score": 0.778,
+      "composite_confidence": 74.2,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "INDHOTEL.NS",
+      "signal": "HOLD",
+      "composite_score": 0.77,
+      "composite_confidence": 57.3,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "UNIONBANK.NS",
+      "signal": "HOLD",
+      "composite_score": 0.766,
+      "composite_confidence": 60.6,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "MOTHERSON.NS",
+      "signal": "HOLD",
+      "composite_score": 0.762,
+      "composite_confidence": 72.6,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "ICICIBANK.NS",
+      "signal": "HOLD",
+      "composite_score": 0.758,
+      "composite_confidence": 53.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "BOSCHLTD.NS",
+      "signal": "HOLD",
+      "composite_score": 0.754,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "POWERINDIA.NS",
+      "signal": "HOLD",
+      "composite_score": 0.75,
+      "composite_confidence": 69.3,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "TDPOWERSYS.NS",
+      "signal": "HOLD",
+      "composite_score": 0.743,
+      "composite_confidence": 71.3,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "PNB.NS",
+      "signal": "HOLD",
+      "composite_score": 0.731,
+      "composite_confidence": 73.8,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "TVSMOTOR.NS",
+      "signal": "HOLD",
+      "composite_score": 0.723,
+      "composite_confidence": 56.0,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "APARINDS.NS",
+      "signal": "HOLD",
+      "composite_score": 0.719,
+      "composite_confidence": 68.4,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "ADANIPORTS.NS",
+      "signal": "HOLD",
+      "composite_score": 0.711,
+      "composite_confidence": 72.2,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "DATAPATTNS.NS",
+      "signal": "HOLD",
+      "composite_score": 0.703,
+      "composite_confidence": 76.7,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "ANGELONE.NS",
+      "signal": "HOLD",
+      "composite_score": 0.695,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "ABB.NS",
+      "signal": "HOLD",
+      "composite_score": 0.691,
+      "composite_confidence": 72.2,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "ETERNAL.NS",
+      "signal": "HOLD",
+      "composite_score": 0.679,
+      "composite_confidence": 62.6,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "TITAN.NS",
+      "signal": "HOLD",
+      "composite_score": 0.663,
+      "composite_confidence": 55.2,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "RBLBANK.NS",
+      "signal": "HOLD",
+      "composite_score": 0.659,
+      "composite_confidence": 65.9,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "KOTAKBANK.NS",
+      "signal": "HOLD",
+      "composite_score": 0.643,
+      "composite_confidence": 57.7,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "ADANIENSOL.NS",
+      "signal": "HOLD",
+      "composite_score": 0.639,
+      "composite_confidence": 58.9,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "PAYTM.NS",
+      "signal": "HOLD",
+      "composite_score": 0.635,
+      "composite_confidence": 58.1,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "BAJAJ-AUTO.NS",
+      "signal": "HOLD",
+      "composite_score": 0.619,
+      "composite_confidence": 52.7,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "JSWSTEEL.NS",
+      "signal": "HOLD",
+      "composite_score": 0.611,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "BHARATFORG.NS",
+      "signal": "HOLD",
+      "composite_score": 0.607,
+      "composite_confidence": 59.3,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "SBIN.NS",
+      "signal": "HOLD",
+      "composite_score": 0.603,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "CHENNPETRO.NS",
+      "signal": "HOLD",
+      "composite_score": 0.579,
+      "composite_confidence": 77.1,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "ADANIGREEN.NS",
+      "signal": "HOLD",
+      "composite_score": 0.555,
+      "composite_confidence": 75.9,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "CGCL.NS",
+      "signal": "HOLD",
+      "composite_score": 0.547,
+      "composite_confidence": 73.4,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "GVT&D.NS",
+      "signal": "HOLD",
+      "composite_score": 0.531,
+      "composite_confidence": 63.9,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "GRASIM.NS",
+      "signal": "HOLD",
+      "composite_score": 0.527,
+      "composite_confidence": 58.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "DLF.NS",
+      "signal": "HOLD",
+      "composite_score": 0.515,
+      "composite_confidence": 61.8,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "MEESHO.NS",
+      "signal": "HOLD",
+      "composite_score": 0.503,
+      "composite_confidence": 70.0,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "ULTRACEMCO.NS",
+      "signal": "HOLD",
+      "composite_score": 0.499,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "SAIL.NS",
+      "signal": "HOLD",
+      "composite_score": 0.495,
+      "composite_confidence": 70.9,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "KALYANKJIL.NS",
+      "signal": "HOLD",
+      "composite_score": 0.491,
+      "composite_confidence": 75.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "TRENT.NS",
+      "signal": "HOLD",
+      "composite_score": 0.487,
+      "composite_confidence": 54.4,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "INDUSINDBK.NS",
+      "signal": "HOLD",
+      "composite_score": 0.479,
+      "composite_confidence": 55.2,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "TECHM.NS",
+      "signal": "HOLD",
+      "composite_score": 0.463,
+      "composite_confidence": 59.3,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "EICHERMOT.NS",
+      "signal": "HOLD",
+      "composite_score": 0.451,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "HAL.NS",
+      "signal": "HOLD",
+      "composite_score": 0.439,
+      "composite_confidence": 56.4,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "AXISBANK.NS",
+      "signal": "HOLD",
+      "composite_score": 0.431,
+      "composite_confidence": 53.9,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "ADANIENT.NS",
+      "signal": "HOLD",
+      "composite_score": 0.419,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "OFSS.NS",
+      "signal": "HOLD",
+      "composite_score": 0.415,
+      "composite_confidence": 59.7,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "INDIGO.NS",
+      "signal": "HOLD",
+      "composite_score": 0.411,
+      "composite_confidence": 58.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "GAIL.NS",
+      "signal": "HOLD",
+      "composite_score": 0.399,
+      "composite_confidence": 75.1,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "LODHA.NS",
+      "signal": "HOLD",
+      "composite_score": 0.391,
+      "composite_confidence": 56.4,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "BANKINDIA.NS",
+      "signal": "HOLD",
+      "composite_score": 0.379,
+      "composite_confidence": 65.1,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "SHRIRAMFIN.NS",
+      "signal": "HOLD",
+      "composite_score": 0.375,
+      "composite_confidence": 68.0,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "CGPOWER.NS",
+      "signal": "HOLD",
+      "composite_score": 0.371,
+      "composite_confidence": 62.6,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "FORCEMOT.NS",
+      "signal": "HOLD",
+      "composite_score": 0.343,
+      "composite_confidence": 66.4,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "NETWEB.NS",
+      "signal": "HOLD",
+      "composite_score": 0.335,
+      "composite_confidence": 69.3,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "BAJFINANCE.NS",
+      "signal": "HOLD",
+      "composite_score": 0.323,
+      "composite_confidence": 74.6,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "NESTLEIND.NS",
+      "signal": "HOLD",
+      "composite_score": 0.299,
+      "composite_confidence": 68.4,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "TMCV.NS",
+      "signal": "HOLD",
+      "composite_score": 0.295,
+      "composite_confidence": 70.0,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "DRREDDY.NS",
+      "signal": "HOLD",
+      "composite_score": 0.287,
+      "composite_confidence": 53.1,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "HINDALCO.NS",
+      "signal": "HOLD",
+      "composite_score": 0.263,
+      "composite_confidence": 68.0,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "SUNPHARMA.NS",
+      "signal": "HOLD",
+      "composite_score": 0.259,
+      "composite_confidence": 61.0,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "CHOLAFIN.NS",
+      "signal": "HOLD",
+      "composite_score": 0.255,
+      "composite_confidence": 58.9,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "HINDCOPPER.NS",
+      "signal": "HOLD",
+      "composite_score": 0.216,
+      "composite_confidence": 67.2,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "BEL.NS",
+      "signal": "HOLD",
+      "composite_score": 0.212,
+      "composite_confidence": 73.0,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "LT.NS",
+      "signal": "HOLD",
+      "composite_score": 0.2,
+      "composite_confidence": 65.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "COFORGE.NS",
+      "signal": "HOLD",
+      "composite_score": 0.188,
+      "composite_confidence": 54.4,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "NATIONALUM.NS",
+      "signal": "HOLD",
+      "composite_score": 0.176,
+      "composite_confidence": 68.8,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "IDFCFIRSTB.NS",
+      "signal": "HOLD",
+      "composite_score": 0.168,
+      "composite_confidence": 53.1,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "BHARTIARTL.NS",
+      "signal": "HOLD",
+      "composite_score": 0.16,
+      "composite_confidence": 53.9,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "IIFL.NS",
+      "signal": "HOLD",
+      "composite_score": 0.156,
+      "composite_confidence": 74.6,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "HDFCAMC.NS",
+      "signal": "HOLD",
+      "composite_score": 0.132,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "IDEA.NS",
+      "signal": "HOLD",
+      "composite_score": 0.12,
+      "composite_confidence": 70.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "COALINDIA.NS",
+      "signal": "HOLD",
+      "composite_score": 0.104,
+      "composite_confidence": 58.1,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "POWERGRID.NS",
+      "signal": "HOLD",
+      "composite_score": 0.096,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "AUBANK.NS",
+      "signal": "HOLD",
+      "composite_score": 0.092,
+      "composite_confidence": 65.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "MAXHEALTH.NS",
+      "signal": "HOLD",
+      "composite_score": 0.088,
+      "composite_confidence": 75.9,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "POLYCAB.NS",
+      "signal": "HOLD",
+      "composite_score": 0.068,
+      "composite_confidence": 69.7,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "PERSISTENT.NS",
+      "signal": "HOLD",
+      "composite_score": 0.048,
+      "composite_confidence": 52.7,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "NTPC.NS",
+      "signal": "HOLD",
+      "composite_score": 0.044,
+      "composite_confidence": 72.6,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "TATASTEEL.NS",
+      "signal": "HOLD",
+      "composite_score": 0.024,
+      "composite_confidence": 54.8,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "ASHOKLEY.NS",
+      "signal": "HOLD",
+      "composite_score": 0.008,
+      "composite_confidence": 54.8,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "VAML.NS",
+      "signal": "HOLD",
+      "composite_score": 0.0,
+      "composite_confidence": 0.0,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "HEROMOTOCO.NS",
+      "signal": "HOLD",
+      "composite_score": -0.02,
+      "composite_confidence": 64.3,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "PFC.NS",
+      "signal": "HOLD",
+      "composite_score": -0.024,
+      "composite_confidence": 61.4,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "BANKBARODA.NS",
+      "signal": "HOLD",
+      "composite_score": -0.028,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "OLAELEC.NS",
+      "signal": "HOLD",
+      "composite_score": -0.04,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "CDSL.NS",
+      "signal": "HOLD",
+      "composite_score": -0.092,
+      "composite_confidence": 64.7,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "LICI.NS",
+      "signal": "HOLD",
+      "composite_score": -0.112,
+      "composite_confidence": 70.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "DIXON.NS",
+      "signal": "HOLD",
+      "composite_score": -0.132,
+      "composite_confidence": 63.9,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "HINDZINC.NS",
+      "signal": "HOLD",
+      "composite_score": -0.144,
+      "composite_confidence": 57.7,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "CIPLA.NS",
+      "signal": "HOLD",
+      "composite_score": -0.156,
+      "composite_confidence": 55.6,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "M&M.NS",
+      "signal": "HOLD",
+      "composite_score": -0.18,
+      "composite_confidence": 59.7,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "ONGC.NS",
+      "signal": "HOLD",
+      "composite_score": -0.192,
+      "composite_confidence": 56.0,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "CUMMINSIND.NS",
+      "signal": "HOLD",
+      "composite_score": -0.204,
+      "composite_confidence": 61.8,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "KEI.NS",
+      "signal": "HOLD",
+      "composite_score": -0.299,
+      "composite_confidence": 53.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "HINDUNILVR.NS",
+      "signal": "HOLD",
+      "composite_score": -0.311,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "APLAPOLLO.NS",
+      "signal": "HOLD",
+      "composite_score": -0.319,
+      "composite_confidence": 62.2,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "VBL.NS",
+      "signal": "HOLD",
+      "composite_score": -0.331,
+      "composite_confidence": 75.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "HCLTECH.NS",
+      "signal": "HOLD",
+      "composite_score": -0.339,
+      "composite_confidence": 71.3,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "CANBK.NS",
+      "signal": "HOLD",
+      "composite_score": -0.355,
+      "composite_confidence": 77.1,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "MPHASIS.NS",
+      "signal": "HOLD",
+      "composite_score": -0.371,
+      "composite_confidence": 61.4,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "SBILIFE.NS",
+      "signal": "HOLD",
+      "composite_score": -0.387,
+      "composite_confidence": 64.7,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "ASIANPAINT.NS",
+      "signal": "HOLD",
+      "composite_score": -0.395,
+      "composite_confidence": 65.9,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "BAJAJFINSV.NS",
+      "signal": "HOLD",
+      "composite_score": -0.399,
+      "composite_confidence": 67.6,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "RELIANCE.NS",
+      "signal": "HOLD",
+      "composite_score": -0.423,
+      "composite_confidence": 66.4,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "TCS.NS",
+      "signal": "HOLD",
+      "composite_score": -0.551,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "HINDPETRO.NS",
+      "signal": "HOLD",
+      "composite_score": -0.555,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "YESBANK.NS",
+      "signal": "HOLD",
+      "composite_score": -0.563,
+      "composite_confidence": 68.8,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "IOC.NS",
+      "signal": "HOLD",
+      "composite_score": -0.591,
+      "composite_confidence": 71.7,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "MARUTI.NS",
+      "signal": "HOLD",
+      "composite_score": -0.595,
+      "composite_confidence": 65.1,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "POLICYBZR.NS",
+      "signal": "HOLD",
+      "composite_score": -0.623,
+      "composite_confidence": 76.7,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "TATAPOWER.NS",
+      "signal": "HOLD",
+      "composite_score": -0.627,
+      "composite_confidence": 63.1,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "VEDL.NS",
+      "signal": "HOLD",
+      "composite_score": -0.635,
+      "composite_confidence": 63.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "HDFCBANK.NS",
+      "signal": "HOLD",
+      "composite_score": -0.723,
+      "composite_confidence": 66.8,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "KAYNES.NS",
+      "signal": "HOLD",
+      "composite_score": -0.727,
+      "composite_confidence": 63.1,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "INFY.NS",
+      "signal": "HOLD",
+      "composite_score": -0.754,
+      "composite_confidence": 74.2,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "PATANJALI.NS",
+      "signal": "HOLD",
+      "composite_score": -0.762,
+      "composite_confidence": 67.2,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "TMPV.NS",
+      "signal": "HOLD",
+      "composite_score": -0.798,
+      "composite_confidence": 61.0,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "WIPRO.NS",
+      "signal": "HOLD",
+      "composite_score": -0.814,
+      "composite_confidence": 77.5,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "LTM.NS",
+      "signal": "HOLD",
+      "composite_score": -0.822,
+      "composite_confidence": 70.9,
+      "cs_label": "NEUTRAL"
+    },
+    {
+      "symbol": "MUTHOOTFIN.NS",
+      "signal": "HOLD",
+      "composite_score": -0.87,
+      "composite_confidence": 56.8,
+      "cs_label": "AVOID"
+    },
+    {
+      "symbol": "SUZLON.NS",
+      "signal": "HOLD",
+      "composite_score": -0.882,
+      "composite_confidence": 64.3,
+      "cs_label": "AVOID"
+    },
+    {
+      "symbol": "ITC.NS",
+      "signal": "HOLD",
+      "composite_score": -0.89,
+      "composite_confidence": 69.7,
+      "cs_label": "AVOID"
+    },
+    {
+      "symbol": "JIOFIN.NS",
+      "signal": "HOLD",
+      "composite_score": -0.898,
+      "composite_confidence": 57.3,
+      "cs_label": "AVOID"
+    },
+    {
+      "symbol": "SWIGGY.NS",
+      "signal": "HOLD",
+      "composite_score": -0.974,
+      "composite_confidence": 60.2,
+      "cs_label": "AVOID"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-29",
+  "made_at": "2026-12-29T07:42:10+05:30",
+  "pack_as_of": "2026-12-28",
+  "rules_version": 2,
+  "market_view": "GIFT Nifty points to a roughly flat open after Monday's 0.4% gain to 25,391, led by banks and realty. Reports of US-Cuba strikes and firmer crude are risks, and today's Nifty weekly and Bank Nifty monthly expiries could make trading choppy. I expect a range-bound day, so all three picks are rule-2 dips in different industries.",
+  "picks": [
+    {"symbol": "NAVINFLUOR", "reason": "Up 13.9% over 20 days and 1.5% below its high after a 0.8% dip on half its normal volume. The board approved a stock split on 11 December and UBS raised its target to Rs 13,500, so the trend has support, and the search turned up no bad news behind the dip.", "confidence": 2, "expected_move_pct": 1.1},
+    {"symbol": "DATAPATTNS", "reason": "Up 19.7% over 20 days and 1.5% below its high after a 0.6% dip on half its normal volume. It has a 20% share in the consortium formally chosen for the AMCA prototypes, and it slipped rather than jumped on that news, so it isn't a chase. The risk is that the good news was already priced in.", "confidence": 2, "expected_move_pct": 1.2},
+    {"symbol": "RBLBANK", "reason": "Up 5.5% over 20 days and 3.8% below its high after a 1.0% dip on light volume (0.7x), on a day when private banks led the market. That makes it a mild laggard in a strong sector, and I found no negative news on it.", "confidence": 2, "expected_move_pct": 1.0}
+  ],
+  "sources": [
+    "https://upstox.com/news/market-news/stocks/cautious-cues-for-indian-stocks-gift-nifty-futures-hint-positive-open-on-dec-29-us-cuba-strikes-crude-oil-in-focus/article-205716/",
+    "https://www.zeebiz.com/market-news/news-closing-bell-sensex-jumps-340-points-nifty-reclaims-25390-bank-nifty-it-stocks-lead-rally-what-next-407753",
+    "https://univest.in/blogs/stock-market-prediction-for-tomorrow-29-december-2026",
+    "https://www.kotakneo.com/news/stocks/navin-fluorine-stock-split-board-approves-1-2-share-split-as-stock-hits-52-week-high-of-11860-check-details/",
+    "https://www.tribuneindia.com/news/defence/bharat-forge-led-consortium-selected-for-amca-fighter-jet-project",
+    "https://www.kotakneo.com/stocks/rbl-bank-share-price/"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-30",
+  "made_at": "2026-12-30T07:42:58+05:30",
+  "pack_as_of": "2026-12-29",
+  "rules_version": 2,
+  "market_view": "Nifty fell 0.46% to 25,274.85 on 29 Dec with 14 of 16 sectors down; only pharma rose. GIFT Nifty near 25,459 points to a higher open, but breadth is weak (about 40% of the NIFTY 500 in uptrends) and oil tension remains, so I prefer stocks near their highs over the weak banks and IT.",
+  "picks": [
+    {
+      "symbol": "NAVINFLUOR",
+      "reason": "The only stock in the pack that fits all of rule 2: up 12.9% in 20 days, 3.0% below its high, and a 1.49% dip yesterday on light volume (0.6x). The 29 Dec filing is reported to be a GST demand of about Rs 6 crore, which looks small for the company; I saw this in one secondary report, not the filing itself.",
+      "confidence": 0.54,
+      "expected_move_pct": 0.5
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "reason": "Up 10.0% in 20 days and 0.2% below its high, in the only sector that rose yesterday. Deviates from rule 2 because it gained 0.86% instead of dipping, but that is well under the 2.5% chase limit. No fresh company news found.",
+      "confidence": 0.52,
+      "expected_move_pct": 0.3
+    },
+    {
+      "symbol": "SONACOMS",
+      "reason": "Up 9.9% in 20 days and closed at its high in a falling market, after a capacity addition filing on 28 Dec. Deviates from rule 2 because it gained 0.5% instead of dipping. That filing came before yesterday's session, so it may already be in the price.",
+      "confidence": 0.52,
+      "expected_move_pct": 0.4
+    }
+  ],
+  "sources": [
+    "https://upstox.com/news/market-news/stocks/strong-day-ahead-for-indian-stocks-gift-nifty-futures-signal-positive-opening-on-dec-30-5-things-to-know-today/article-205787/",
+    "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh",
+    "https://www.kotakneo.com/news/market-news/closing-bell-29-december-2026-sensex-falls-337-points-nifty-ends-lower-as-selling-hits-banking-and-it-stocks/",
+    "https://blacklitt.com/insights/navin-fluorine-international-gets-6-crore-gst-demand-order-from-surat"
+  ]
+}

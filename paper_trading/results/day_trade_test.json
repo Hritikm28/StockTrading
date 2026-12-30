@@ -782,23 +782,56 @@
    "avg_pct": -1.265,
    "hits": 0,
    "excess_pct": -0.809
+  },
+  {
+   "date": "2026-12-30",
+   "made_at": "2026-12-30T02:12:58Z",
+   "cost_pct": 0.182,
+   "universe_n": 149,
+   "all_avg_pct": -1.442,
+   "all_hit_rate": 0.201,
+   "rules_version": 2,
+   "status": "scored",
+   "picks": [
+    {
+     "symbol": "NAVINFLUOR",
+     "net_pct": 0.205,
+     "open": 11620.0,
+     "close": 11665.0
+    },
+    {
+     "symbol": "SUNPHARMA",
+     "net_pct": 1.345,
+     "open": 2173.0,
+     "close": 2206.2
+    },
+    {
+     "symbol": "SONACOMS",
+     "net_pct": 2.601,
+     "open": 1006.0,
+     "close": 1034.0
+    }
+   ],
+   "avg_pct": 1.384,
+   "hits": 2,
+   "excess_pct": 2.826
   }
  ],
  "summary": {
-  "days_scored": 24,
+  "days_scored": 25,
   "days_missed": 0,
   "since": "2026-11-24",
   "hit_pct": 1.0,
   "cost_pct": 0.182,
-  "avg_pct": -0.262,
-  "all_avg_pct": -0.268,
-  "excess_pct": 0.006,
-  "t_stat": 0.03,
-  "hit_rate": 0.194,
-  "all_hit_rate": 0.186,
-  "beat_days": 10,
-  "value": 93722,
-  "all_value": 93739,
+  "avg_pct": -0.196,
+  "all_avg_pct": -0.315,
+  "excess_pct": 0.119,
+  "t_stat": 0.47,
+  "hit_rate": 0.213,
+  "all_hit_rate": 0.187,
+  "beat_days": 11,
+  "value": 95019,
+  "all_value": 92388,
   "verdict": "NO_DIFFERENCE",
   "verdict_text": "No clear difference from random picks yet."
  },
@@ -1596,26 +1629,59 @@
     "hits": 0,
     "excess_pct": -1.091,
     "pack_as_of": "2026-12-28"
+   },
+   {
+    "date": "2026-12-30",
+    "made_at": null,
+    "cost_pct": 0.182,
+    "universe_n": 149,
+    "all_avg_pct": -1.442,
+    "all_hit_rate": 0.201,
+    "status": "scored",
+    "picks": [
+     {
+      "symbol": "NAVINFLUOR",
+      "net_pct": 0.205,
+      "open": 11620.0,
+      "close": 11665.0
+     },
+     {
+      "symbol": "ACUTAAS",
+      "net_pct": -6.43,
+      "open": 4479.9,
+      "close": 4200.0
+     },
+     {
+      "symbol": "DATAPATTNS",
+      "net_pct": -1.078,
+      "open": 5089.0,
+      "close": 5043.4
+     }
+    ],
+    "avg_pct": -2.434,
+    "hits": 0,
+    "excess_pct": -0.992,
+    "pack_as_of": "2026-12-29"
    }
   ],
   "summary": {
-   "days_scored": 24,
+   "days_scored": 25,
    "days_missed": 0,
    "since": "2026-11-25",
    "hit_pct": 1.0,
    "cost_pct": 0.182,
-   "avg_pct": 0.035,
-   "all_avg_pct": -0.268,
-   "excess_pct": 0.303,
-   "t_stat": 1.22,
-   "hit_rate": 0.292,
-   "all_hit_rate": 0.186,
+   "avg_pct": -0.064,
+   "all_avg_pct": -0.315,
+   "excess_pct": 0.251,
+   "t_stat": 1.03,
+   "hit_rate": 0.28,
+   "all_hit_rate": 0.187,
    "beat_days": 13,
-   "value": 100637,
-   "all_value": 93739,
+   "value": 98188,
+   "all_value": 92388,
    "verdict": "NO_DIFFERENCE",
    "verdict_text": "No clear difference from random picks yet.",
-   "claude_avg_same_days": -0.262,
+   "claude_avg_same_days": -0.196,
    "d_beat_claude_days": 12
   }
  },
@@ -1684,10 +1750,10 @@
     "entry": 1922.0,
     "target": 1941.22,
     "status": "open",
-    "checked_to": "2026-12-29",
-    "last_close": 1813.9,
-    "net_pct": -6.063,
-    "days_held": 23
+    "checked_to": "2026-12-30",
+    "last_close": 1819.7,
+    "net_pct": -5.761,
+    "days_held": 24
    },
    {
     "symbol": "TRENT",
@@ -1765,10 +1831,10 @@
     "entry": 224.3,
     "target": 226.543,
     "status": "open",
-    "checked_to": "2026-12-29",
-    "last_close": 216.0,
-    "net_pct": -4.139,
-    "days_held": 21
+    "checked_to": "2026-12-30",
+    "last_close": 219.55,
+    "net_pct": -2.556,
+    "days_held": 22
    },
    {
     "symbol": "ICICIBANK",
@@ -1862,10 +1928,10 @@
     "entry": 269.8,
     "target": 272.498,
     "status": "open",
-    "checked_to": "2026-12-29",
-    "last_close": 247.3,
-    "net_pct": -8.778,
-    "days_held": 19
+    "checked_to": "2026-12-30",
+    "last_close": 249.45,
+    "net_pct": -7.981,
+    "days_held": 20
    },
    {
     "symbol": "TRENT",
@@ -1873,10 +1939,10 @@
     "entry": 3451.0,
     "target": 3485.51,
     "status": "open",
-    "checked_to": "2026-12-29",
-    "last_close": 3264.0,
-    "net_pct": -5.857,
-    "days_held": 18
+    "checked_to": "2026-12-30",
+    "last_close": 3309.5,
+    "net_pct": -4.538,
+    "days_held": 19
    },
    {
     "symbol": "DIVISLAB",
@@ -2038,10 +2104,10 @@
     "target": 2070.5,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-29",
-    "last_close": 1954.0,
-    "net_pct": -5.121,
-    "days_held": 15
+    "checked_to": "2026-12-30",
+    "last_close": 1957.0,
+    "net_pct": -4.975,
+    "days_held": 16
    },
    {
     "symbol": "TITAN",
@@ -2066,10 +2132,10 @@
     "target": 5619.64,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-29",
-    "last_close": 5261.0,
-    "net_pct": -5.884,
-    "days_held": 14
+    "checked_to": "2026-12-30",
+    "last_close": 5208.0,
+    "net_pct": -6.836,
+    "days_held": 15
    },
    {
     "symbol": "POLYCAB",
@@ -2078,10 +2144,10 @@
     "target": 7676.0,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-29",
-    "last_close": 7112.5,
-    "net_pct": -6.853,
-    "days_held": 14
+    "checked_to": "2026-12-30",
+    "last_close": 6749.5,
+    "net_pct": -11.629,
+    "days_held": 15
    },
    {
     "symbol": "HCLTECH",
@@ -2090,10 +2156,10 @@
     "target": 1612.97,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-29",
-    "last_close": 1399.9,
-    "net_pct": -12.78,
-    "days_held": 13
+    "checked_to": "2026-12-30",
+    "last_close": 1397.0,
+    "net_pct": -12.962,
+    "days_held": 14
    },
    {
     "symbol": "POWERGRID",
@@ -2102,10 +2168,10 @@
     "target": 273.71,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-29",
-    "last_close": 266.7,
-    "net_pct": -2.025,
-    "days_held": 13
+    "checked_to": "2026-12-30",
+    "last_close": 273.7,
+    "net_pct": 0.558,
+    "days_held": 14
    },
    {
     "symbol": "UNIONBANK",
@@ -2194,10 +2260,10 @@
     "target": 471.266,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-29",
-    "last_close": 379.3,
-    "net_pct": -19.148,
-    "days_held": 11
+    "checked_to": "2026-12-30",
+    "last_close": 292.05,
+    "net_pct": -37.847,
+    "days_held": 12
    },
    {
     "symbol": "ABB",
@@ -2398,10 +2464,10 @@
     "target": 4373.3,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-29",
-    "last_close": 4187.0,
-    "net_pct": -3.741,
-    "days_held": 7
+    "checked_to": "2026-12-30",
+    "last_close": 4187.5,
+    "net_pct": -3.729,
+    "days_held": 8
    },
    {
     "symbol": "ETERNAL",
@@ -2457,11 +2523,15 @@
     "entry": 2160.0,
     "target": 2181.6,
     "stop": null,
-    "status": "open",
-    "checked_to": "2026-12-29",
+    "status": "closed",
+    "checked_to": "2026-12-30",
     "last_close": 2167.5,
-    "net_pct": -0.091,
-    "days_held": 5
+    "net_pct": 0.562,
+    "days_held": 6,
+    "exit_date": "2026-12-30",
+    "exit": 2181.6,
+    "same_day": false,
+    "exit_reason": "target"
    },
    {
     "symbol": "MCX",
@@ -2470,10 +2540,10 @@
     "target": 4100.6,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-29",
-    "last_close": 3869.0,
-    "net_pct": -5.143,
-    "days_held": 5
+    "checked_to": "2026-12-30",
+    "last_close": 3809.8,
+    "net_pct": -6.601,
+    "days_held": 6
    },
    {
     "symbol": "NYKAA",
@@ -2482,10 +2552,10 @@
     "target": 385.618,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-29",
-    "last_close": 374.0,
-    "net_pct": -2.481,
-    "days_held": 5
+    "checked_to": "2026-12-30",
+    "last_close": 383.8,
+    "net_pct": 0.086,
+    "days_held": 6
    },
    {
     "symbol": "TORNTPHARM",
@@ -2558,10 +2628,10 @@
     "target": 1958.1879999999999,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-29",
-    "last_close": 1950.1,
-    "net_pct": 0.145,
-    "days_held": 3
+    "checked_to": "2026-12-30",
+    "last_close": 1948.0,
+    "net_pct": 0.036,
+    "days_held": 4
    },
    {
     "symbol": "COFORGE",
@@ -2569,11 +2639,15 @@
     "entry": 2282.6,
     "target": 2305.426,
     "stop": null,
-    "status": "open",
-    "checked_to": "2026-12-29",
+    "status": "closed",
+    "checked_to": "2026-12-30",
     "last_close": 2248.0,
-    "net_pct": -1.954,
-    "days_held": 3
+    "net_pct": 0.562,
+    "days_held": 4,
+    "exit_date": "2026-12-30",
+    "exit": 2305.426,
+    "same_day": false,
+    "exit_reason": "target"
    },
    {
     "symbol": "FORCEMOT",
@@ -2630,10 +2704,10 @@
     "target": 11985.67,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-29",
-    "last_close": 11730.0,
-    "net_pct": -1.593,
-    "days_held": 0
+    "checked_to": "2026-12-30",
+    "last_close": 11665.0,
+    "net_pct": -2.14,
+    "days_held": 1
    },
    {
     "symbol": "DATAPATTNS",
@@ -2642,10 +2716,10 @@
     "target": 5243.92,
     "stop": null,
     "status": "open",
-    "checked_to": "2026-12-29",
-    "last_close": 5074.4,
-    "net_pct": -2.703,
-    "days_held": 0
+    "checked_to": "2026-12-30",
+    "last_close": 5043.4,
+    "net_pct": -3.3,
+    "days_held": 1
    },
    {
     "symbol": "RBLBANK",
@@ -2653,26 +2727,78 @@
     "entry": 411.8,
     "target": 415.918,
     "stop": null,
-    "status": "open",
-    "checked_to": "2026-12-29",
+    "status": "closed",
+    "checked_to": "2026-12-30",
     "last_close": 412.5,
-    "net_pct": -0.268,
+    "net_pct": 0.562,
+    "days_held": 1,
+    "exit_date": "2026-12-30",
+    "exit": 415.918,
+    "same_day": false,
+    "exit_reason": "target"
+   },
+   {
+    "symbol": "NAVINFLUOR",
+    "entry_date": "2026-12-30",
+    "entry": 11620.0,
+    "target": 11736.2,
+    "stop": null,
+    "status": "closed",
+    "checked_to": "2026-12-30",
+    "last_close": null,
+    "exit_date": "2026-12-30",
+    "exit": 11736.2,
+    "same_day": true,
+    "exit_reason": "target",
+    "net_pct": 0.818,
+    "days_held": 0
+   },
+   {
+    "symbol": "SUNPHARMA",
+    "entry_date": "2026-12-30",
+    "entry": 2173.0,
+    "target": 2194.73,
+    "stop": null,
+    "status": "closed",
+    "checked_to": "2026-12-30",
+    "last_close": null,
+    "exit_date": "2026-12-30",
+    "exit": 2194.73,
+    "same_day": true,
+    "exit_reason": "target",
+    "net_pct": 0.818,
+    "days_held": 0
+   },
+   {
+    "symbol": "SONACOMS",
+    "entry_date": "2026-12-30",
+    "entry": 1006.0,
+    "target": 1016.0600000000001,
+    "stop": null,
+    "status": "closed",
+    "checked_to": "2026-12-30",
+    "last_close": null,
+    "exit_date": "2026-12-30",
+    "exit": 1016.0600000000001,
+    "same_day": true,
+    "exit_reason": "target",
+    "net_pct": 0.818,
     "days_held": 0
    }
   ],
   "summary": {
-   "picks": 72,
-   "sold_at_target": 53,
+   "picks": 75,
+   "sold_at_target": 59,
    "stopped_out": 0,
-   "sold_same_day": 31,
-   "avg_days_to_target": 1.1,
-   "still_open": 19,
-   "open_avg_pct": -4.97,
-   "open_worst_pct": -19.148,
-   "pnl_rupees": -56238,
-   "pnl_booked_rupees": 38239,
-   "same_day_rule_pnl_rupees": -18828,
-   "capital_stuck_rupees": 1900000
+   "sold_same_day": 34,
+   "avg_days_to_target": 1.2,
+   "still_open": 16,
+   "open_avg_pct": -6.89,
+   "open_worst_pct": -37.847,
+   "pnl_rupees": -67796,
+   "pnl_booked_rupees": 42379,
+   "same_day_rule_pnl_rupees": -14677,
+   "capital_stuck_rupees": 1600000
   }
  },
  "target_stop": {
@@ -3596,11 +3722,15 @@
     "entry": 2160.0,
     "target": 2181.6,
     "stop": 2095.2,
-    "status": "open",
-    "checked_to": "2026-12-29",
+    "status": "closed",
+    "checked_to": "2026-12-30",
     "last_close": 2167.5,
-    "net_pct": -0.091,
-    "days_held": 5
+    "net_pct": 0.562,
+    "days_held": 6,
+    "exit_date": "2026-12-30",
+    "exit": 2181.6,
+    "same_day": false,
+    "exit_reason": "target"
    },
    {
     "symbol": "MCX",
@@ -3705,10 +3835,10 @@
     "target": 1958.1879999999999,
     "stop": 1880.636,
     "status": "open",
-    "checked_to": "2026-12-29",
-    "last_close": 1950.1,
-    "net_pct": 0.145,
-    "days_held": 3
+    "checked_to": "2026-12-30",
+    "last_close": 1948.0,
+    "net_pct": 0.036,
+    "days_held": 4
    },
    {
     "symbol": "COFORGE",
@@ -3780,11 +3910,15 @@
     "entry": 11867.0,
     "target": 11985.67,
     "stop": 11510.99,
-    "status": "open",
-    "checked_to": "2026-12-29",
+    "status": "closed",
+    "checked_to": "2026-12-30",
     "last_close": 11730.0,
-    "net_pct": -1.593,
-    "days_held": 0
+    "net_pct": -3.438,
+    "days_held": 1,
+    "exit_date": "2026-12-30",
+    "exit": 11510.99,
+    "same_day": false,
+    "exit_reason": "stop"
    },
    {
     "symbol": "DATAPATTNS",
@@ -3792,11 +3926,15 @@
     "entry": 5192.0,
     "target": 5243.92,
     "stop": 5036.24,
-    "status": "open",
-    "checked_to": "2026-12-29",
+    "status": "closed",
+    "checked_to": "2026-12-30",
     "last_close": 5074.4,
-    "net_pct": -2.703,
-    "days_held": 0
+    "net_pct": -3.438,
+    "days_held": 1,
+    "exit_date": "2026-12-30",
+    "exit": 5036.24,
+    "same_day": false,
+    "exit_reason": "stop"
    },
    {
     "symbol": "RBLBANK",
@@ -3804,26 +3942,78 @@
     "entry": 411.8,
     "target": 415.918,
     "stop": 399.446,
-    "status": "open",
-    "checked_to": "2026-12-29",
+    "status": "closed",
+    "checked_to": "2026-12-30",
     "last_close": 412.5,
-    "net_pct": -0.268,
+    "net_pct": 0.562,
+    "days_held": 1,
+    "exit_date": "2026-12-30",
+    "exit": 415.918,
+    "same_day": false,
+    "exit_reason": "target"
+   },
+   {
+    "symbol": "NAVINFLUOR",
+    "entry_date": "2026-12-30",
+    "entry": 11620.0,
+    "target": 11736.2,
+    "stop": 11271.4,
+    "status": "closed",
+    "checked_to": "2026-12-30",
+    "last_close": null,
+    "exit_date": "2026-12-30",
+    "exit": 11736.2,
+    "same_day": true,
+    "exit_reason": "target",
+    "net_pct": 0.818,
+    "days_held": 0
+   },
+   {
+    "symbol": "SUNPHARMA",
+    "entry_date": "2026-12-30",
+    "entry": 2173.0,
+    "target": 2194.73,
+    "stop": 2107.81,
+    "status": "closed",
+    "checked_to": "2026-12-30",
+    "last_close": null,
+    "exit_date": "2026-12-30",
+    "exit": 2194.73,
+    "same_day": true,
+    "exit_reason": "target",
+    "net_pct": 0.818,
+    "days_held": 0
+   },
+   {
+    "symbol": "SONACOMS",
+    "entry_date": "2026-12-30",
+    "entry": 1006.0,
+    "target": 1016.0600000000001,
+    "stop": 975.8199999999999,
+    "status": "closed",
+    "checked_to": "2026-12-30",
+    "last_close": null,
+    "exit_date": "2026-12-30",
+    "exit": 1016.0600000000001,
+    "same_day": true,
+    "exit_reason": "target",
+    "net_pct": 0.818,
     "days_held": 0
    }
   ],
   "summary": {
-   "picks": 72,
-   "sold_at_target": 50,
-   "stopped_out": 17,
-   "sold_same_day": 35,
+   "picks": 75,
+   "sold_at_target": 55,
+   "stopped_out": 19,
+   "sold_same_day": 38,
    "avg_days_to_target": 0.8,
-   "still_open": 5,
-   "open_avg_pct": -0.9,
-   "open_worst_pct": -2.703,
-   "pnl_rupees": -25448,
-   "pnl_booked_rupees": -20938,
-   "same_day_rule_pnl_rupees": -18828,
-   "capital_stuck_rupees": 500000
+   "still_open": 1,
+   "open_avg_pct": 0.04,
+   "open_worst_pct": 0.036,
+   "pnl_rupees": -24200,
+   "pnl_booked_rupees": -24236,
+   "same_day_rule_pnl_rupees": -14677,
+   "capital_stuck_rupees": 100000
   }
  }
 }

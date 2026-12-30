@@ -1,26 +1,26 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "since": "2026-07-01",
   "hold_days": 20,
   "top_n": 15,
   "cost_pct": 0.4,
   "window": {
     "first_signal": "2026-07-01",
-    "last_signal": "2026-12-28",
-    "signal_days": 124,
-    "gate_open_days": 35,
-    "last_price_date": "2026-12-29",
+    "last_signal": "2026-12-29",
+    "signal_days": 125,
+    "gate_open_days": 36,
+    "last_price_date": "2026-12-30",
     "stocks_with_prices": 249
   },
   "shadow_portfolio": {
-    "top_picks_net_pct": 2.06,
-    "nifty_same_timing_pct": 4.53,
-    "excess_vs_nifty_pct": -2.47,
-    "nifty_buy_and_hold_pct": 5.29,
-    "live_gated_pct": 2.9,
+    "top_picks_net_pct": 0.48,
+    "nifty_same_timing_pct": 3.79,
+    "excess_vs_nifty_pct": -3.31,
+    "nifty_buy_and_hold_pct": 4.47,
+    "live_gated_pct": 1.31,
     "max_drawdown_pct": -10.26,
     "nifty_max_drawdown_pct": -9.95,
-    "avg_exposure_pct": 87.8
+    "avg_exposure_pct": 87.9
   },
   "cohorts": {
     "n_matured": 105,
@@ -37,10 +37,10 @@
   "rank_ic": {
     "composite": {
       "5d": {
-        "ic": 0.0417,
-        "t_stat": 1.4,
-        "n_dates": 116,
-        "pct_positive": 58.6
+        "ic": 0.043,
+        "t_stat": 1.45,
+        "n_dates": 117,
+        "pct_positive": 59.0
       },
       "20d": {
         "ic": 0.0489,
@@ -81,10 +81,10 @@
     },
     "delivery_pct": {
       "5d": {
-        "ic": 0.0455,
-        "t_stat": 1.75,
-        "n_dates": 116,
-        "pct_positive": 66.4
+        "ic": 0.0463,
+        "t_stat": 1.79,
+        "n_dates": 117,
+        "pct_positive": 66.7
       },
       "20d": {
         "ic": 0.0383,
@@ -126,10 +126,10 @@
     },
     "hi52": {
       "5d": {
-        "ic": 0.0303,
-        "t_stat": 0.89,
-        "n_dates": 116,
-        "pct_positive": 61.2
+        "ic": 0.0316,
+        "t_stat": 0.94,
+        "n_dates": 117,
+        "pct_positive": 61.5
       },
       "20d": {
         "ic": 0.0419,
@@ -156,10 +156,10 @@
     },
     "mean_rev": {
       "5d": {
-        "ic": 0.0364,
-        "t_stat": 1.37,
-        "n_dates": 116,
-        "pct_positive": 59.5
+        "ic": 0.0365,
+        "t_stat": 1.39,
+        "n_dates": 117,
+        "pct_positive": 59.8
       },
       "20d": {
         "ic": 0.0268,
@@ -171,10 +171,10 @@
     },
     "mom_riskadj": {
       "5d": {
-        "ic": 0.088,
-        "t_stat": 1.73,
-        "n_dates": 32,
-        "pct_positive": 78.1
+        "ic": 0.0941,
+        "t_stat": 1.84,
+        "n_dates": 33,
+        "pct_positive": 78.8
       },
       "20d": {
         "ic": 0.1667,
@@ -182,14 +182,14 @@
         "n_dates": 19,
         "pct_positive": 100.0
       },
-      "coverage_pct": 17.8
+      "coverage_pct": 18.2
     },
     "momentum": {
       "5d": {
-        "ic": 0.0318,
-        "t_stat": 0.91,
-        "n_dates": 116,
-        "pct_positive": 56.0
+        "ic": 0.0328,
+        "t_stat": 0.95,
+        "n_dates": 117,
+        "pct_positive": 56.4
       },
       "20d": {
         "ic": 0.0578,
@@ -201,10 +201,10 @@
     },
     "pead": {
       "5d": {
-        "ic": 0.052,
-        "t_stat": 1.65,
-        "n_dates": 32,
-        "pct_positive": 78.1
+        "ic": 0.0509,
+        "t_stat": 1.66,
+        "n_dates": 33,
+        "pct_positive": 78.8
       },
       "20d": {
         "ic": 0.0686,
@@ -231,10 +231,10 @@
     },
     "quality": {
       "5d": {
-        "ic": 0.0418,
-        "t_stat": 0.71,
-        "n_dates": 32,
-        "pct_positive": 56.2
+        "ic": 0.0337,
+        "t_stat": 0.56,
+        "n_dates": 33,
+        "pct_positive": 54.5
       },
       "20d": {
         "ic": 0.1091,
@@ -242,14 +242,14 @@
         "n_dates": 19,
         "pct_positive": 100.0
       },
-      "coverage_pct": 16.1
+      "coverage_pct": 16.4
     },
     "resid_mom": {
       "5d": {
-        "ic": 0.0541,
-        "t_stat": 0.89,
-        "n_dates": 29,
-        "pct_positive": 65.5
+        "ic": 0.059,
+        "t_stat": 0.99,
+        "n_dates": 30,
+        "pct_positive": 66.7
       },
       "20d": {
         "ic": 0.1161,
@@ -257,14 +257,14 @@
         "n_dates": 16,
         "pct_positive": 93.8
       },
-      "coverage_pct": 16.1
+      "coverage_pct": 16.5
     },
     "sector_mom": {
       "5d": {
-        "ic": -0.0514,
-        "t_stat": -1.29,
-        "n_dates": 116,
-        "pct_positive": 41.4
+        "ic": -0.0525,
+        "t_stat": -1.32,
+        "n_dates": 117,
+        "pct_positive": 41.0
       },
       "20d": {
         "ic": -0.114,

@@ -1,24 +1,24 @@
 # Shadow Grade: untraded predictions vs reality
 
-_Generated 2026-12-29 by shadow_grader.py. Grades every evening ranking since 2026-07-01, whether or not the trend gate let it trade. Entry at next-day open, 20-day holds, 0.4% round-trip costs._
+_Generated 2026-12-30 by shadow_grader.py. Grades every evening ranking since 2026-07-01, whether or not the trend gate let it trade. Entry at next-day open, 20-day holds, 0.4% round-trip costs._
 
 ## Verdict: **NO_EDGE**
 
 Top-15 picks trailed NIFTY by 0.70% per 20-day hold after costs. The ranking is not adding value over simply holding the index.
 
-- Signal days graded: 124 (2026-07-01 to 2026-12-28), prices through 2026-12-29, 249 stocks priced
-- Days the live trend gate allowed trading: 35
+- Signal days graded: 125 (2026-07-01 to 2026-12-29), prices through 2026-12-30, 249 stocks priced
+- Days the live trend gate allowed trading: 36
 
 ## If we had traded every pick (top-15, ignoring the gate)
 
 | | Return | Max drawdown |
 |---|---|---|
-| Shadow top picks (net) | 2.06% | -10.26% |
-| NIFTY, same timing | 4.53% | -9.95% |
-| NIFTY buy and hold | 5.29% | |
-| What the gated live system did | 2.9% | |
+| Shadow top picks (net) | 0.48% | -10.26% |
+| NIFTY, same timing | 3.79% | -9.95% |
+| NIFTY buy and hold | 4.47% | |
+| What the gated live system did | 1.31% | |
 
-Excess of picks over NIFTY (same timing): **-2.47%**
+Excess of picks over NIFTY (same timing): **-3.31%**
 
 ## Per-cohort (20-day holds)
 
@@ -32,16 +32,16 @@ Excess of picks over NIFTY (same timing): **-2.47%**
 
 | Signal | IC 5d | IC 20d | t 20d | days | coverage |
 |---|---|---|---|---|---|
-| mom_riskadj | 0.088 | 0.1667 | — | 19 | 17.8% |
-| resid_mom | 0.0541 | 0.1161 | — | 16 | 16.1% |
-| quality | 0.0418 | 0.1091 | — | 19 | 16.1% |
-| pead | 0.052 | 0.0686 | — | 19 | 13.4% |
-| momentum | 0.0318 | 0.0578 | 0.8 | 103 | 59.3% |
-| composite | 0.0417 | 0.0489 | 0.89 | 103 | — |
-| hi52 | 0.0303 | 0.0419 | 0.58 | 103 | 46.0% |
-| delivery_pct | 0.0455 | 0.0383 | 0.84 | 103 | 59.9% |
-| mean_rev | 0.0364 | 0.0268 | 0.39 | 103 | 31.2% |
-| sector_mom | -0.0514 | -0.114 | -1.55 | 103 | 29.0% |
+| mom_riskadj | 0.0941 | 0.1667 | — | 19 | 18.2% |
+| resid_mom | 0.059 | 0.1161 | — | 16 | 16.5% |
+| quality | 0.0337 | 0.1091 | — | 19 | 16.4% |
+| pead | 0.0509 | 0.0686 | — | 19 | 13.4% |
+| momentum | 0.0328 | 0.0578 | 0.8 | 103 | 59.3% |
+| composite | 0.043 | 0.0489 | 0.89 | 103 | — |
+| hi52 | 0.0316 | 0.0419 | 0.58 | 103 | 46.0% |
+| delivery_pct | 0.0463 | 0.0383 | 0.84 | 103 | 59.9% |
+| mean_rev | 0.0365 | 0.0268 | 0.39 | 103 | 31.2% |
+| sector_mom | -0.0525 | -0.114 | -1.55 | 103 | 29.0% |
 | bulk_deal | — | — | — | 0 | 0.6% |
 | corp_event | — | — | — | 0 | 0.0% |
 | fii_dii | — | — | — | 0 | 60.2% |

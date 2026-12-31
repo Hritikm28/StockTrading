@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-31",
+  "made_at": "2026-12-31T07:42:04+05:30",
+  "pack_as_of": "2026-12-30",
+  "rules_version": 2,
+  "market_view": "Nifty fell 0.78% to 25,078.65 on 30 Dec. GIFT Nifty near 25,200 and a 4.4% drop in crude point to a higher open, but breadth is weak (40% of the NIFTY 500 in uptrends) and the Sensex weekly expiry could make trading choppy. All three picks are rule-2 dips in different industries.",
+  "picks": [
+    {"symbol": "FORCEMOT", "reason": "Up 23.0% over 20 days and 1.3% below its high after a 1.3% dip on light volume (0.4x). November sales rose 21% on the year, monthly sales figures are normally due in the next few days, and I found no bad news behind the dip. The risk is profit-taking after a very fast two-month rally.", "confidence": 2, "expected_move_pct": 1.1},
+    {"symbol": "MAXHEALTH", "reason": "Up 6.5% over 20 days and 4.4% below its high after a 0.6% dip, slightly less than the Nifty's fall. Its recently reported target of 14,000 beds by FY32 supports the trend, though that is not new. I found no news from yesterday explaining the dip.", "confidence": 2, "expected_move_pct": 0.8},
+    {"symbol": "NAVINFLUOR", "reason": "Up 10.0% over 20 days and 3.5% below its high after a 0.55% dip, smaller than the Nifty's fall. It held up after a reported GST demand of about Rs 6 crore, which looks small for the company. Volume was heavy (1.9x), which I don't count in its favour.", "confidence": 2, "expected_move_pct": 0.8}
+  ],
+  "sources": [
+    "https://upstox.com/news/market-news/stocks/gift-nifty-futures-signal-positive-open-for-final-day-of-2026-on-dec-31-amid-a-4-4-pullback-in-crude-oil-prices/article-205850/",
+    "https://www.business-standard.com/markets/force-motors-ltd-share-price-53.html",
+    "https://www.business-standard.com/markets/news/force-motors-zooms-35-in-one-month-stock-hits-new-high-in-tepid-market-126122300318_1.html",
+    "https://www.screener.in/company/FORCEMOT/consolidated/",
+    "https://www.msn.com/en-in/money/stockdetails/maxhealth-in-stock/fi-bvirr7?id=bvirr7",
+    "https://blacklitt.com/insights/navin-fluorine-international-gets-6-crore-gst-demand-order-from-surat"
+  ]
+}

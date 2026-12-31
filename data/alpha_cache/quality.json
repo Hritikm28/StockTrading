@@ -1159,6 +1159,14 @@
   "roe": -0.0014599999,
   "sector": "Consumer Cyclical"
  },
+ "DHOOTTRANS.NS": {
+  "de": 9.217,
+  "fetched": "2026-12-31",
+  "pm": 0.07596,
+  "roa": null,
+  "roe": null,
+  "sector": "Consumer Cyclical"
+ },
  "DIVISLAB.NS": {
   "de": 0.033,
   "fetched": "2026-12-08",

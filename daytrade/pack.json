@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "about": "Facts up to the close of as_of. r1/r5/r20: % change over 1, 5 and 20 trading days; off_high: % below the 52-week high; vol_x: last day's volume over its 20-day average; news: NSE filings of the last few days; results_on: a board meeting for results is due.",
  "universe": [
   "HDFCBANK",
@@ -10,17 +10,17 @@
   "BSE",
   "SBIN",
   "TCS",
-  "AXISBANK",
-  "BAJFINANCE",
   "KOTAKBANK",
-  "ETERNAL",
+  "BAJFINANCE",
+  "AXISBANK",
   "MCX",
-  "LT",
+  "ETERNAL",
   "DIVISLAB",
+  "LT",
   "M&M",
   "SHRIRAMFIN",
-  "KALYANKJIL",
   "CUPID",
+  "KALYANKJIL",
   "MARUTI",
   "PAYTM",
   "LAURUSLABS",
@@ -32,72 +32,72 @@
   "COFORGE",
   "TITAN",
   "INDIGO",
-  "BHEL",
   "HAL",
   "ADANIPORTS",
-  "BEL",
+  "BHEL",
   "TATASTEEL",
-  "APOLLOHOSP",
+  "BEL",
   "DIXON",
-  "ADANIPOWER",
+  "APOLLOHOSP",
   "IDEA",
+  "ADANIPOWER",
   "SUNPHARMA",
   "BAJAJ-AUTO",
-  "ADANIENT",
   "POWERINDIA",
-  "NETWEB",
-  "ATHERENERG",
-  "PNB",
   "SWIGGY",
+  "ADANIENT",
+  "NETWEB",
+  "PNB",
+  "ATHERENERG",
   "INDHOTEL",
   "CANBK",
   "MEESHO",
   "EICHERMOT",
   "TVSMOTOR",
   "POLICYBZR",
-  "ULTRACEMCO",
   "HEROMOTOCO",
+  "ULTRACEMCO",
   "BANKBARODA",
-  "TMCV",
   "NTPC",
-  "HINDUNILVR",
+  "TMCV",
   "UNIONBANK",
   "PERSISTENT",
   "GVT&D",
+  "HINDUNILVR",
   "COALINDIA",
   "POLYCAB",
   "ASHOKLEY",
   "VEDL",
-  "ADANIGREEN",
   "DRREDDY",
   "TRENT",
+  "ADANIGREEN",
   "CHOLAFIN",
-  "JIOFIN",
   "POWERGRID",
   "MAXHEALTH",
   "LENSKART",
+  "JIOFIN",
   "LICI",
   "APLAPOLLO",
-  "ANGELONE",
   "VAML",
-  "WIPRO",
-  "CUMMINSIND",
+  "ANGELONE",
   "JSWSTEEL",
-  "TDPOWERSYS",
   "ADANIENSOL",
   "MOTHERSON",
   "INDUSINDBK",
-  "SAIL",
+  "CUMMINSIND",
   "APARINDS",
+  "SAIL",
   "TMPV",
+  "WIPRO",
+  "TDPOWERSYS",
   "PFC",
-  "CGPOWER",
-  "SOLARINDS",
   "YESBANK",
   "FEDERALBNK",
-  "ONGC",
-  "WELCORP",
+  "SOLARINDS",
   "DATAPATTNS",
+  "ONGC",
+  "CGPOWER",
+  "WELCORP",
   "KAYNES",
   "CIPLA",
   "SUZLON",
@@ -107,60 +107,60 @@
   "OLAELEC",
   "BHARATFORG",
   "AUBANK",
-  "VBL",
   "FORCEMOT",
-  "MAHABANK",
   "CGCL",
+  "VBL",
+  "MAHABANK",
   "ASIANPAINT",
   "NAVINFLUOR",
-  "BAJAJFINSV",
   "BANKINDIA",
-  "DLF",
-  "HFCL",
   "GAIL",
-  "ABB",
-  "HDFCAMC",
-  "NESTLEIND",
   "MPHASIS",
   "HINDCOPPER",
+  "BAJAJFINSV",
+  "HFCL",
+  "DLF",
   "HINDZINC",
+  "HDFCAMC",
   "ACUTAAS",
+  "ABB",
   "GRASIM",
   "IIFL",
-  "NATIONALUM",
-  "OFSS",
+  "NESTLEIND",
   "SONACOMS",
-  "TATAPOWER",
-  "RADICO",
   "SYRMA",
+  "TATAPOWER",
+  "NATIONALUM",
   "SBILIFE",
   "HINDPETRO",
+  "BOSCHLTD",
   "CDSL",
+  "RADICO",
+  "OFSS",
   "NYKAA",
-  "KEI",
+  "WAAREEENER",
   "MARICO",
   "PATANJALI",
-  "IDFCFIRSTB",
-  "WAAREEENER",
-  "BOSCHLTD",
-  "LODHA",
-  "ZYDUSLIFE",
   "IOC",
+  "KEI",
   "TORNTPHARM",
   "LTM",
+  "MANAPPURAM",
   "MTARTECH",
-  "WOCKPHARMA",
-  "MANAPPURAM"
+  "IDFCFIRSTB",
+  "ZYDUSLIFE",
+  "LODHA",
+  "RBLBANK"
  ],
  "market": {
   "lights": [
    {
     "name": "Trend",
-    "text": "NIFTY is 5.3% above its 200-day average."
+    "text": "NIFTY is 5.2% above its 200-day average."
    },
    {
     "name": "Breadth",
-    "text": "41% of NIFTY 500 stocks are in an uptrend (mixed)."
+    "text": "40% of NIFTY 500 stocks are in an uptrend (mixed)."
    },
    {
     "name": "Price tag",
@@ -168,25 +168,25 @@
    },
    {
     "name": "Fear",
-    "text": "The fear gauge (India VIX) is 13.4: calm."
+    "text": "The fear gauge (India VIX) is 13.3: calm."
    },
    {
     "name": "Foreign money",
-    "text": "Foreign investors bought a net \u20b9595 crore of shares over the last 20 trading days."
+    "text": "Foreign investors bought a net \u20b91,008 crore of shares over the last 20 trading days."
    },
    {
     "name": "Foreign bets",
-    "text": "21% of foreign investors' index-futures bets are on the market rising (it was 24% a month ago)."
+    "text": "21% of foreign investors' index-futures bets are on the market rising (it was 23% a month ago)."
    },
    {
     "name": "World",
-    "text": "US shares are 1.9% below their 200-day average; the US fear gauge is 17.9."
+    "text": "US shares are 1.9% below their 200-day average; the US fear gauge is 17.7."
    }
   ],
   "global": [
    {
     "name": "US shares (S&P 500)",
-    "last": 7265.43,
+    "last": 7265.61,
     "week_pct": -1.53,
     "as_of": "2026-12-31"
    },
@@ -198,8 +198,8 @@
    },
    {
     "name": "US fear gauge (VIX)",
-    "last": 17.91,
-    "week_pct": 2.23,
+    "last": 17.69,
+    "week_pct": 2.01,
     "as_of": "2026-12-31"
    },
    {
@@ -210,26 +210,26 @@
    },
    {
     "name": "US dollar index",
-    "last": 107.46,
-    "week_pct": 1.02,
+    "last": 107.44,
+    "week_pct": 1.01,
     "as_of": "2026-12-31"
    },
    {
     "name": "Rupees per US dollar",
-    "last": 93.58,
-    "week_pct": 0.9,
-    "as_of": "2026-12-31"
+    "last": 93.56,
+    "week_pct": 0.76,
+    "as_of": "2027-01-01"
    },
    {
     "name": "Crude oil (Brent)",
-    "last": 90.16,
-    "week_pct": -0.54,
+    "last": 90.33,
+    "week_pct": -0.35,
     "as_of": "2026-12-31"
    },
    {
     "name": "Gold",
-    "last": 3587.8,
-    "week_pct": -0.85,
+    "last": 3596.7,
+    "week_pct": -0.61,
     "as_of": "2026-12-31"
    },
    {
@@ -240,9 +240,9 @@
    },
    {
     "name": "Hong Kong shares (Hang Seng)",
-    "last": 22723.81,
-    "week_pct": 2.22,
-    "as_of": "2026-12-30"
+    "last": 22773.48,
+    "week_pct": 0.8,
+    "as_of": "2026-12-31"
    }
   ]
  },
@@ -250,12 +250,12 @@
   {
    "symbol": "HDFCBANK",
    "industry": "Financial Services",
-   "close": 847.9,
-   "r1": 1.94,
-   "r5": -1.98,
-   "r20": -1.19,
-   "off_high": -15.3,
-   "vol_x": 0.7,
+   "close": 842.5,
+   "r1": -0.64,
+   "r5": -2.01,
+   "r20": -2.26,
+   "off_high": -15.9,
+   "vol_x": 0.3,
    "news": [
     "2026-12-31: news: Change in Management",
     "2026-12-31: news: Change in Directors/KMP/SMP/Auditor/RTA",
@@ -266,12 +266,12 @@
   {
    "symbol": "RELIANCE",
    "industry": "Oil Gas & Consumable Fuels",
-   "close": 1231.0,
-   "r1": 0.84,
-   "r5": -0.32,
-   "r20": -8.75,
+   "close": 1230.7,
+   "r1": -0.02,
+   "r5": 0.15,
+   "r20": -7.86,
    "off_high": -22.7,
-   "vol_x": 0.5,
+   "vol_x": 0.4,
    "news": [
     "2026-12-29: news: Copy of Newspaper Publication",
     "2026-12-31: news: Trading Window",
@@ -281,12 +281,12 @@
   {
    "symbol": "ICICIBANK",
    "industry": "Financial Services",
-   "close": 1623.8,
-   "r1": 0.73,
-   "r5": -0.51,
-   "r20": -1.59,
-   "off_high": -3.6,
-   "vol_x": 1.0,
+   "close": 1627.4,
+   "r1": 0.22,
+   "r5": -0.16,
+   "r20": -0.95,
+   "off_high": -3.4,
+   "vol_x": 0.5,
    "news": [
     "2026-12-30: news: Updates",
     "2026-12-31: news: Pendency of any litigation(s) or dispute(s)-(Sub-para 8-Para B)"
@@ -295,12 +295,12 @@
   {
    "symbol": "BHARTIARTL",
    "industry": "Telecommunication",
-   "close": 1962.0,
-   "r1": 0.26,
-   "r5": -1.41,
-   "r20": -4.29,
+   "close": 1963.1,
+   "r1": 0.06,
+   "r5": 1.19,
+   "r20": -4.42,
    "off_high": -9.2,
-   "vol_x": 0.5,
+   "vol_x": 0.3,
    "news": [
     "2026-12-31: news: Action(s) taken or orders passed",
     "2026-12-31: news: Actions initiated/taken or orders passed-XBRL"
@@ -309,12 +309,12 @@
   {
    "symbol": "INFY",
    "industry": "Information Technology",
-   "close": 1086.4,
-   "r1": -0.15,
-   "r5": -1.77,
-   "r20": -6.02,
-   "off_high": -35.7,
-   "vol_x": 0.7,
+   "close": 1074.0,
+   "r1": -1.14,
+   "r5": -0.88,
+   "r20": -6.75,
+   "off_high": -36.4,
+   "vol_x": 0.4,
    "news": [
     "2026-12-29: news: Copy of Newspaper Publication"
    ]
@@ -322,62 +322,63 @@
   {
    "symbol": "BSE",
    "industry": "Financial Services",
-   "close": 4149.9,
-   "r1": 4.64,
-   "r5": -3.76,
-   "r20": 4.53,
-   "off_high": -5.8,
-   "vol_x": 0.8
+   "close": 4170.0,
+   "r1": 0.48,
+   "r5": -1.91,
+   "r20": 2.24,
+   "off_high": -5.3,
+   "vol_x": 0.6
   },
   {
    "symbol": "SBIN",
    "industry": "Financial Services",
-   "close": 1083.0,
-   "r1": 1.05,
-   "r5": -0.81,
-   "r20": -4.46,
-   "off_high": -11.8,
+   "close": 1070.0,
+   "r1": -1.2,
+   "r5": -2.01,
+   "r20": -4.12,
+   "off_high": -12.9,
    "vol_x": 0.6,
    "news": [
     "2026-12-29: news: Trading Window",
-    "2026-12-29: news: Trading Window-XBRL"
+    "2026-12-29: news: Trading Window-XBRL",
+    "2027-01-01: news: Action(s) initiated or orders passed"
    ]
   },
   {
    "symbol": "TCS",
    "industry": "Information Technology",
-   "close": 2518.9,
-   "r1": 3.56,
-   "r5": 0.76,
-   "r20": -0.13,
-   "off_high": -23.6,
-   "vol_x": 0.6
+   "close": 2506.0,
+   "r1": -0.51,
+   "r5": 1.26,
+   "r20": 0.24,
+   "off_high": -24.0,
+   "vol_x": 0.4
   },
   {
-   "symbol": "AXISBANK",
+   "symbol": "KOTAKBANK",
    "industry": "Financial Services",
-   "close": 1401.7,
-   "r1": 0.44,
-   "r5": 0.04,
-   "r20": -0.5,
-   "off_high": -4.5,
+   "close": 519.1,
+   "r1": -0.5,
+   "r5": 1.78,
+   "r20": 0.34,
+   "off_high": -2.0,
    "vol_x": 0.5,
    "news": [
-    "2026-12-29: news: ESOP/ESOS/ESPS",
-    "2026-12-29: news: Alteration Of Capital and Fund Raising-XBRL",
-    "2026-12-29: news: Alteration Of Capital and Fund Raising-XBRL",
-    "2026-12-31: news: General Updates"
+    "2027-01-01: news: General Updates",
+    "2027-01-01: news: General Updates",
+    "2027-01-01: news: Updates",
+    "2027-01-01: news: Updates"
    ]
   },
   {
    "symbol": "BAJFINANCE",
    "industry": "Financial Services",
-   "close": 1104.1,
-   "r1": -1.01,
-   "r5": 1.57,
-   "r20": 1.78,
-   "off_high": -4.7,
-   "vol_x": 0.8,
+   "close": 1102.0,
+   "r1": -0.19,
+   "r5": 2.51,
+   "r20": 1.0,
+   "off_high": -4.9,
+   "vol_x": 0.4,
    "news": [
     "2026-12-29: news: Trading Window",
     "2026-12-29: news: Trading Window-XBRL",
@@ -386,139 +387,152 @@
    ]
   },
   {
-   "symbol": "KOTAKBANK",
+   "symbol": "AXISBANK",
    "industry": "Financial Services",
-   "close": 521.7,
-   "r1": 3.04,
-   "r5": 2.17,
-   "r20": 0.45,
-   "off_high": -1.6,
-   "vol_x": 1.1
-  },
-  {
-   "symbol": "ETERNAL",
-   "industry": "Consumer Services",
-   "close": 417.0,
-   "r1": 0.85,
-   "r5": 1.58,
-   "r20": 11.62,
-   "off_high": 0.0,
+   "close": 1423.2,
+   "r1": 1.53,
+   "r5": 2.15,
+   "r20": 1.12,
+   "off_high": -3.0,
    "vol_x": 0.6,
    "news": [
-    "2026-12-31: news: Actions initiated/taken or orders passed-XBRL",
-    "2026-12-31: news: Actions initiated/taken or orders passed-XBRL",
+    "2026-12-29: news: Alteration Of Capital and Fund Raising-XBRL",
+    "2026-12-29: news: Alteration Of Capital and Fund Raising-XBRL",
     "2026-12-31: news: General Updates",
-    "2026-12-31: news: Actions initiated/taken or orders passed-XBRL"
+    "2027-01-01: news: Record Date Updates"
    ]
   },
   {
    "symbol": "MCX",
    "industry": "Financial Services",
-   "close": 3908.5,
-   "r1": 2.59,
-   "r5": -2.17,
-   "r20": -0.55,
-   "off_high": -5.7,
-   "vol_x": 0.5
+   "close": 4023.0,
+   "r1": 2.93,
+   "r5": 2.11,
+   "r20": -1.15,
+   "off_high": -3.0,
+   "vol_x": 1.2
   },
   {
-   "symbol": "LT",
-   "industry": "Construction",
-   "close": 4200.0,
-   "r1": 0.3,
-   "r5": -1.99,
-   "r20": 2.19,
-   "off_high": -4.9,
-   "vol_x": 0.4,
+   "symbol": "ETERNAL",
+   "industry": "Consumer Services",
+   "close": 417.95,
+   "r1": 0.23,
+   "r5": 2.65,
+   "r20": 11.17,
+   "off_high": 0.0,
+   "vol_x": 0.6,
    "news": [
-    "2026-12-28: news: Press Release",
-    "2026-12-31: news: General Updates"
+    "2026-12-31: news: General Updates",
+    "2026-12-31: news: Actions initiated/taken or orders passed-XBRL",
+    "2027-01-01: news: ESOP/ESOS/ESPS",
+    "2027-01-01: news: Options to purchase securities ESOPS (Sub-para 10-Para B)"
    ]
   },
   {
    "symbol": "DIVISLAB",
    "industry": "Healthcare",
-   "close": 13080.0,
-   "r1": -1.58,
-   "r5": 1.5,
-   "r20": 5.06,
-   "off_high": -1.6,
-   "vol_x": 1.0,
+   "close": 13097.0,
+   "r1": 0.13,
+   "r5": 1.3,
+   "r20": 3.28,
+   "off_high": -1.5,
+   "vol_x": 0.4,
    "news": [
     "2026-12-31: news: Trading Window-XBRL",
     "2026-12-31: news: Trading Window"
    ]
   },
   {
+   "symbol": "LT",
+   "industry": "Construction",
+   "close": 4193.5,
+   "r1": -0.15,
+   "r5": -0.63,
+   "r20": 1.54,
+   "off_high": -5.1,
+   "vol_x": 0.4,
+   "news": [
+    "2026-12-31: news: General Updates"
+   ]
+  },
+  {
    "symbol": "M&M",
    "industry": "Automobile and Auto Components",
-   "close": 3480.3,
-   "r1": 2.27,
-   "r5": -0.69,
-   "r20": 1.52,
-   "off_high": -8.5,
-   "vol_x": 0.9
+   "close": 3467.3,
+   "r1": -0.37,
+   "r5": 0.74,
+   "r20": 2.25,
+   "off_high": -8.8,
+   "vol_x": 0.8,
+   "news": [
+    "2027-01-01: news: Monthly Business Updates"
+   ]
   },
   {
    "symbol": "SHRIRAMFIN",
    "industry": "Financial Services",
-   "close": 841.8,
-   "r1": 2.91,
-   "r5": -3.72,
-   "r20": -8.59,
-   "off_high": -26.2,
-   "vol_x": 0.5,
+   "close": 845.0,
+   "r1": 0.38,
+   "r5": -3.13,
+   "r20": -7.79,
+   "off_high": -25.9,
+   "vol_x": 0.2,
    "news": [
-    "2026-12-29: news: Trading Window",
-    "2026-12-29: news: Trading Window",
     "2026-12-29: news: Trading Window-XBRL",
-    "2026-12-29: news: Confirmation of Redemption/Payment of Interest and Principal"
+    "2026-12-29: news: Confirmation of Redemption/Payment of Interest and Principal",
+    "2027-01-01: news: Confirmation of Redemption/Payment of Interest and Principal",
+    "2027-01-01: news: Confirmation of Redemption/Payment of Interest and Principal"
+   ]
+  },
+  {
+   "symbol": "CUPID",
+   "industry": "Fast Moving Consumer Goods",
+   "close": 210.21,
+   "r1": 6.09,
+   "r5": -48.14,
+   "r20": -51.02,
+   "off_high": -55.3,
+   "vol_x": 10.0,
+   "news": [
+    "2026-12-31: news: Trading Window-XBRL",
+    "2026-12-31: news: Press Release",
+    "2027-01-01: news: General Updates",
+    "2027-01-01: news: Copy of Newspaper Publication"
    ]
   },
   {
    "symbol": "KALYANKJIL",
    "industry": "Consumer Durables",
-   "close": 694.75,
-   "r1": -2.83,
-   "r5": -2.95,
-   "r20": -2.28,
+   "close": 695.0,
+   "r1": 0.04,
+   "r5": -3.11,
+   "r20": 0.72,
    "off_high": -4.3,
-   "vol_x": 1.5
-  },
-  {
-   "symbol": "CUPID",
-   "industry": "Fast Moving Consumer Goods",
-   "close": 198.15,
-   "r1": -32.15,
-   "r5": -51.46,
-   "r20": -54.04,
-   "off_high": -57.8,
-   "vol_x": 0.8,
-   "news": [
-    "2026-12-31: news: Trading Window",
-    "2026-12-31: news: Trading Window-XBRL",
-    "2026-12-31: news: Press Release"
-   ]
+   "vol_x": 0.4
   },
   {
    "symbol": "MARUTI",
    "industry": "Automobile and Auto Components",
-   "close": 12878.0,
-   "r1": 0.59,
-   "r5": -4.25,
-   "r20": -5.59,
-   "off_high": -25.5,
-   "vol_x": 0.5
+   "close": 13000.0,
+   "r1": 0.95,
+   "r5": -1.75,
+   "r20": -4.34,
+   "off_high": -24.8,
+   "vol_x": 1.4,
+   "news": [
+    "2027-01-01: news: Press Release",
+    "2027-01-01: news: General Updates"
+   ]
   },
   {
    "symbol": "PAYTM",
    "industry": "Financial Services",
-   "close": 1695.8,
-   "r1": -0.25,
-   "r5": 1.15,
-   "r20": -2.93,
-   "off_high": -12.6,
-   "vol_x": 0.6,
+   "close": 1708.0,
+   "r1": 0.72,
+   "r5": 6.02,
+   "r20": -3.06,
+   "off_high": -12.0,
+   "vol_x": 0.4,
    "news": [
     "2026-12-29: news: Trading Window",
     "2026-12-29: news: Trading Window-XBRL"
@@ -527,12 +541,12 @@
   {
    "symbol": "LAURUSLABS",
    "industry": "Healthcare",
-   "close": 2687.0,
-   "r1": 2.12,
-   "r5": -6.74,
-   "r20": 4.5,
-   "off_high": -7.9,
-   "vol_x": 0.7,
+   "close": 2701.9,
+   "r1": 0.55,
+   "r5": -7.34,
+   "r20": 5.83,
+   "off_high": -7.3,
+   "vol_x": 0.4,
    "news": [
     "2026-12-30: news: Trading Window"
    ]
@@ -540,41 +554,41 @@
   {
    "symbol": "GROWW",
    "industry": "Financial Services",
-   "close": 249.0,
-   "r1": -1.92,
-   "r5": 2.6,
-   "r20": 10.12,
+   "close": 248.95,
+   "r1": -0.02,
+   "r5": 3.81,
+   "r20": 8.44,
    "off_high": -1.9,
-   "vol_x": 0.7
+   "vol_x": 0.6
   },
   {
    "symbol": "HINDALCO",
    "industry": "Metals & Mining",
-   "close": 908.95,
-   "r1": 3.87,
-   "r5": -0.96,
-   "r20": -1.35,
-   "off_high": -20.9,
-   "vol_x": 1.5
+   "close": 906.0,
+   "r1": -0.32,
+   "r5": -1.47,
+   "r20": -0.9,
+   "off_high": -21.2,
+   "vol_x": 0.4
   },
   {
    "symbol": "ITC",
    "industry": "Fast Moving Consumer Goods",
-   "close": 296.3,
-   "r1": 1.09,
-   "r5": -2.5,
-   "r20": -2.37,
-   "off_high": -26.5,
-   "vol_x": 0.4
+   "close": 297.25,
+   "r1": 0.32,
+   "r5": 0.25,
+   "r20": -0.59,
+   "off_high": -26.2,
+   "vol_x": 0.5
   },
   {
    "symbol": "TECHM",
    "industry": "Information Technology",
-   "close": 918.0,
-   "r1": 1.29,
-   "r5": -0.66,
-   "r20": 1.27,
-   "off_high": -50.5,
+   "close": 914.5,
+   "r1": -0.38,
+   "r5": 2.67,
+   "r20": 2.06,
+   "off_high": -50.7,
    "vol_x": 0.4,
    "news": [
     "2026-12-31: news: Trading Window-XBRL",
@@ -586,22 +600,22 @@
   {
    "symbol": "HCLTECH",
    "industry": "Information Technology",
-   "close": 1434.5,
-   "r1": 2.68,
-   "r5": 0.67,
-   "r20": 2.83,
-   "off_high": -17.1,
-   "vol_x": 0.6
+   "close": 1418.0,
+   "r1": -1.15,
+   "r5": 1.72,
+   "r20": 2.87,
+   "off_high": -18.0,
+   "vol_x": 0.4
   },
   {
    "symbol": "COFORGE",
    "industry": "Information Technology",
-   "close": 2290.0,
-   "r1": -0.04,
-   "r5": 0.09,
-   "r20": 11.0,
-   "off_high": -1.7,
-   "vol_x": 0.6,
+   "close": 2271.2,
+   "r1": -0.82,
+   "r5": 4.18,
+   "r20": 9.99,
+   "off_high": -2.5,
+   "vol_x": 0.3,
    "news": [
     "2026-12-29: news: Press Release",
     "2026-12-30: news: Press Release"
@@ -610,22 +624,26 @@
   {
    "symbol": "TITAN",
    "industry": "Consumer Durables",
-   "close": 4721.0,
-   "r1": -1.55,
-   "r5": -2.56,
-   "r20": 2.61,
-   "off_high": -8.7,
-   "vol_x": 0.5
+   "close": 4750.0,
+   "r1": 0.61,
+   "r5": -0.54,
+   "r20": 2.98,
+   "off_high": -8.1,
+   "vol_x": 0.3,
+   "news": [
+    "2027-01-01: news: Change in Directors/KMP/SMP/Auditor/RTA",
+    "2027-01-01: news: Change in Management"
+   ]
   },
   {
    "symbol": "INDIGO",
    "industry": "Services",
-   "close": 5385.0,
-   "r1": 0.41,
-   "r5": -0.51,
-   "r20": -1.55,
-   "off_high": -7.5,
-   "vol_x": 0.5,
+   "close": 5300.0,
+   "r1": -1.58,
+   "r5": 0.0,
+   "r20": -3.62,
+   "off_high": -8.9,
+   "vol_x": 0.4,
    "news": [
     "2026-12-29: news: Action(s) taken or orders passed",
     "2026-12-29: news: Actions initiated/taken or orders passed-XBRL",
@@ -634,29 +652,14 @@
    ]
   },
   {
-   "symbol": "BHEL",
-   "industry": "Capital Goods",
-   "close": 443.25,
-   "r1": 4.05,
-   "r5": -2.04,
-   "r20": -0.73,
-   "off_high": -4.5,
-   "vol_x": 1.2,
-   "news": [
-    "2026-12-29: news: Trading Window",
-    "2026-12-29: news: Trading Window-XBRL",
-    "2026-12-30: news: Bagging/Receiving of orders/contracts"
-   ]
-  },
-  {
    "symbol": "HAL",
    "industry": "Capital Goods",
-   "close": 5433.0,
-   "r1": 3.54,
-   "r5": -5.13,
-   "r20": -0.49,
-   "off_high": -5.7,
-   "vol_x": 1.0,
+   "close": 5380.5,
+   "r1": -0.97,
+   "r5": -5.24,
+   "r20": -1.64,
+   "off_high": -6.6,
+   "vol_x": 0.4,
    "news": [
     "2026-12-29: news: Change in Directors/KMP/SMP/Auditor/RTA",
     "2026-12-29: news: Trading Window",
@@ -667,60 +670,69 @@
   {
    "symbol": "ADANIPORTS",
    "industry": "Services",
-   "close": 1858.0,
-   "r1": 1.2,
-   "r5": 1.87,
-   "r20": -2.42,
-   "off_high": -4.4,
-   "vol_x": 0.6
+   "close": 1817.9,
+   "r1": -2.16,
+   "r5": 1.15,
+   "r20": -5.41,
+   "off_high": -6.4,
+   "vol_x": 0.5,
+   "news": [
+    "2027-01-01: news: Monthly Business Updates"
+   ]
   },
   {
-   "symbol": "BEL",
+   "symbol": "BHEL",
    "industry": "Capital Goods",
-   "close": 406.3,
-   "r1": 1.27,
-   "r5": -4.16,
-   "r20": -2.68,
-   "off_high": -13.3,
-   "vol_x": 0.6,
+   "close": 430.0,
+   "r1": -2.99,
+   "r5": -4.78,
+   "r20": -3.54,
+   "off_high": -7.3,
+   "vol_x": 0.9,
    "news": [
-    "2026-12-30: news: Trading Window",
-    "2026-12-30: news: Trading Window-XBRL",
-    "2026-12-30: news: Trading Window-XBRL"
+    "2026-12-29: news: Trading Window",
+    "2026-12-29: news: Trading Window-XBRL",
+    "2026-12-30: news: Bagging/Receiving of orders/contracts"
    ]
   },
   {
    "symbol": "TATASTEEL",
    "industry": "Metals & Mining",
-   "close": 156.8,
-   "r1": 1.12,
-   "r5": -1.58,
-   "r20": -2.85,
-   "off_high": -29.1,
-   "vol_x": 0.8,
+   "close": 155.2,
+   "r1": -1.02,
+   "r5": -2.03,
+   "r20": -3.6,
+   "off_high": -29.8,
+   "vol_x": 0.4,
    "news": [
     "2026-12-30: news: Confirmation of Redemption/Payment of Interest and Principal"
    ]
   },
   {
-   "symbol": "APOLLOHOSP",
-   "industry": "Healthcare",
-   "close": 9618.0,
-   "r1": 2.61,
-   "r5": 1.41,
-   "r20": 5.6,
-   "off_high": -0.1,
-   "vol_x": 0.6
+   "symbol": "BEL",
+   "industry": "Capital Goods",
+   "close": 404.75,
+   "r1": -0.38,
+   "r5": -1.85,
+   "r20": -4.59,
+   "off_high": -13.6,
+   "vol_x": 0.3,
+   "news": [
+    "2026-12-30: news: Trading Window-XBRL",
+    "2027-01-01: news: Change in Director(s)",
+    "2027-01-01: news: Change in Directors/KMP/SMP/Auditor/RTA",
+    "2027-01-01: news: Change in Directors/KMP/SMP/Auditor/RTA"
+   ]
   },
   {
    "symbol": "DIXON",
    "industry": "Consumer Durables",
-   "close": 11699.0,
-   "r1": 2.62,
-   "r5": -5.81,
-   "r20": -11.28,
-   "off_high": -22.0,
-   "vol_x": 1.1,
+   "close": 11670.0,
+   "r1": -0.25,
+   "r5": -5.77,
+   "r20": -11.59,
+   "off_high": -22.1,
+   "vol_x": 0.3,
    "news": [
     "2026-12-30: news: Analysts/Institutional Investor Meet/Con. Call Updates",
     "2026-12-30: news: Analyst/Investor Meet Para A-XBRL",
@@ -729,14 +741,40 @@
    ]
   },
   {
+   "symbol": "APOLLOHOSP",
+   "industry": "Healthcare",
+   "close": 9628.5,
+   "r1": 0.11,
+   "r5": 1.81,
+   "r20": 2.61,
+   "off_high": 0.0,
+   "vol_x": 0.2
+  },
+  {
+   "symbol": "IDEA",
+   "industry": "Telecommunication",
+   "close": 10.03,
+   "r1": -1.57,
+   "r5": -7.39,
+   "r20": -15.71,
+   "off_high": -35.7,
+   "vol_x": 0.6,
+   "news": [
+    "2026-12-31: news: Actions initiated/taken or orders passed-XBRL",
+    "2026-12-31: news: Action(s) taken or orders passed",
+    "2026-12-31: news: Actions initiated/taken or orders passed-XBRL",
+    "2026-12-31: news: General Updates"
+   ]
+  },
+  {
    "symbol": "ADANIPOWER",
    "industry": "Power",
-   "close": 186.65,
-   "r1": 3.06,
-   "r5": -1.38,
-   "r20": -5.96,
-   "off_high": -25.0,
-   "vol_x": 0.3,
+   "close": 187.09,
+   "r1": 0.24,
+   "r5": -2.05,
+   "r20": -6.46,
+   "off_high": -24.8,
+   "vol_x": 0.1,
    "news": [
     "2026-12-29: news: Board Meeting Intimation",
     "2026-12-29: meeting: Board Meeting Intimation",
@@ -745,144 +783,130 @@
    ]
   },
   {
-   "symbol": "IDEA",
-   "industry": "Telecommunication",
-   "close": 10.19,
-   "r1": 2.21,
-   "r5": -6.17,
-   "r20": -12.46,
-   "off_high": -34.7,
-   "vol_x": 1.3,
-   "news": [
-    "2026-12-31: news: Actions initiated/taken or orders passed-XBRL",
-    "2026-12-31: news: Action(s) taken or orders passed",
-    "2026-12-31: news: Actions initiated/taken or orders passed-XBRL",
-    "2026-12-31: news: General Updates"
-   ]
-  },
-  {
    "symbol": "SUNPHARMA",
    "industry": "Healthcare",
-   "close": 2136.0,
-   "r1": -3.18,
-   "r5": -0.84,
-   "r20": 12.69,
-   "off_high": -3.2,
-   "vol_x": 0.9
+   "close": 2139.0,
+   "r1": 0.14,
+   "r5": 0.4,
+   "r20": 12.55,
+   "off_high": -3.0,
+   "vol_x": 0.5
   },
   {
    "symbol": "BAJAJ-AUTO",
    "industry": "Automobile and Auto Components",
-   "close": 10840.0,
-   "r1": 4.23,
-   "r5": 4.73,
-   "r20": 5.31,
+   "close": 10845.0,
+   "r1": 0.05,
+   "r5": 4.43,
+   "r20": 6.64,
    "off_high": -12.3,
-   "vol_x": 1.6
+   "vol_x": 0.8
+  },
+  {
+   "symbol": "POWERINDIA",
+   "industry": "Capital Goods",
+   "close": 30220.0,
+   "r1": -0.59,
+   "r5": -1.56,
+   "r20": -7.58,
+   "off_high": -21.4,
+   "vol_x": 0.4
+  },
+  {
+   "symbol": "SWIGGY",
+   "industry": "Consumer Services",
+   "close": 188.13,
+   "r1": -6.87,
+   "r5": -8.64,
+   "r20": 3.5,
+   "off_high": -52.4,
+   "vol_x": 1.0
   },
   {
    "symbol": "ADANIENT",
    "industry": "Metals & Mining",
-   "close": 2248.5,
-   "r1": -0.35,
-   "r5": -0.51,
-   "r20": -13.85,
-   "off_high": -30.0,
+   "close": 2237.0,
+   "r1": -0.51,
+   "r5": -2.18,
+   "r20": -13.99,
+   "off_high": -30.4,
    "vol_x": 0.2,
    "news": [
     "2026-12-31: news: Press Release"
    ]
   },
   {
-   "symbol": "POWERINDIA",
-   "industry": "Capital Goods",
-   "close": 30400.0,
-   "r1": 5.15,
-   "r5": -1.43,
-   "r20": -5.79,
-   "off_high": -20.9,
-   "vol_x": 1.2
-  },
-  {
    "symbol": "NETWEB",
    "industry": "Information Technology",
-   "close": 3983.9,
+   "close": 4027.7,
    "r1": 1.1,
-   "r5": -8.82,
-   "r20": -5.11,
-   "off_high": -28.9,
-   "vol_x": 0.6
+   "r5": -5.8,
+   "r20": -10.06,
+   "off_high": -28.1,
+   "vol_x": 0.5
+  },
+  {
+   "symbol": "PNB",
+   "industry": "Financial Services",
+   "close": 141.2,
+   "r1": -1.64,
+   "r5": -0.91,
+   "r20": -3.09,
+   "off_high": -9.1,
+   "vol_x": 0.4,
+   "news": [
+    "2026-12-31: news: General Updates",
+    "2027-01-01: news: General Updates"
+   ]
   },
   {
    "symbol": "ATHERENERG",
    "industry": "Automobile and Auto Components",
-   "close": 2097.7,
-   "r1": -0.11,
-   "r5": -2.88,
-   "r20": 7.57,
-   "off_high": -4.9,
-   "vol_x": 1.0,
+   "close": 2104.0,
+   "r1": 0.3,
+   "r5": -2.62,
+   "r20": 6.37,
+   "off_high": -4.6,
+   "vol_x": 0.6,
    "news": [
     "2026-12-30: news: Updates"
    ]
   },
   {
-   "symbol": "PNB",
-   "industry": "Financial Services",
-   "close": 143.55,
-   "r1": -0.52,
-   "r5": 0.65,
-   "r20": -4.19,
-   "off_high": -7.6,
-   "vol_x": 0.6,
-   "news": [
-    "2026-12-31: news: General Updates"
-   ]
-  },
-  {
-   "symbol": "SWIGGY",
-   "industry": "Consumer Services",
-   "close": 202.0,
-   "r1": -0.23,
-   "r5": -2.27,
-   "r20": 4.65,
-   "off_high": -49.5,
-   "vol_x": 0.6
-  },
-  {
    "symbol": "INDHOTEL",
    "industry": "Consumer Services",
-   "close": 925.3,
-   "r1": 2.02,
-   "r5": 4.55,
-   "r20": 0.47,
-   "off_high": 0.0,
-   "vol_x": 1.1
+   "close": 911.0,
+   "r1": -1.55,
+   "r5": 3.52,
+   "r20": 1.01,
+   "off_high": -1.5,
+   "vol_x": 0.3
   },
   {
    "symbol": "CANBK",
    "industry": "Financial Services",
-   "close": 120.47,
-   "r1": -0.84,
-   "r5": -2.85,
-   "r20": -7.93,
+   "close": 120.53,
+   "r1": 0.05,
+   "r5": -2.59,
+   "r20": -6.11,
    "off_high": -24.2,
-   "vol_x": 0.5,
+   "vol_x": 0.3,
    "news": [
     "2026-12-29: news: Trading Window",
     "2026-12-29: news: Trading Window-XBRL",
-    "2026-12-29: news: Trading Window-XBRL"
+    "2026-12-29: news: Trading Window-XBRL",
+    "2027-01-01: news: Updates"
    ]
   },
   {
    "symbol": "MEESHO",
    "industry": "Consumer Services",
-   "close": 277.95,
-   "r1": 1.31,
-   "r5": 3.54,
-   "r20": 7.44,
+   "close": 289.15,
+   "r1": 4.03,
+   "r5": 8.5,
+   "r20": 9.2,
    "off_high": 0.0,
-   "vol_x": 0.9,
+   "vol_x": 2.7,
    "news": [
     "2026-12-30: news: ESOP/ESOS/ESPS",
     "2026-12-30: news: ESOP/ESOS/ESPS"
@@ -891,39 +915,41 @@
   {
    "symbol": "EICHERMOT",
    "industry": "Automobile and Auto Components",
-   "close": 8485.5,
-   "r1": 1.47,
-   "r5": 0.97,
-   "r20": 4.76,
+   "close": 8846.0,
+   "r1": 4.25,
+   "r5": 6.13,
+   "r20": 8.25,
    "off_high": 0.0,
-   "vol_x": 1.1,
+   "vol_x": 3.6,
    "news": [
-    "2026-12-28: news: Trading Window-XBRL"
+    "2027-01-01: news: Monthly Business Updates",
+    "2027-01-01: news: Monthly Business Updates"
    ]
   },
   {
    "symbol": "TVSMOTOR",
    "industry": "Automobile and Auto Components",
-   "close": 4328.1,
-   "r1": -0.48,
-   "r5": 1.06,
-   "r20": -2.32,
-   "off_high": -6.2,
-   "vol_x": 0.9,
+   "close": 4399.0,
+   "r1": 1.64,
+   "r5": 3.75,
+   "r20": 0.21,
+   "off_high": -4.7,
+   "vol_x": 0.8,
    "news": [
     "2026-12-29: news: Trading Window",
     "2026-12-29: news: Trading Window",
-    "2026-12-29: news: Trading Window-XBRL"
+    "2026-12-29: news: Trading Window-XBRL",
+    "2027-01-01: news: Monthly Business Updates"
    ]
   },
   {
    "symbol": "POLICYBZR",
    "industry": "Financial Services",
-   "close": 1266.5,
-   "r1": -0.43,
-   "r5": 4.93,
-   "r20": 5.48,
-   "off_high": -33.9,
+   "close": 1276.0,
+   "r1": 0.75,
+   "r5": 4.03,
+   "r20": 5.89,
+   "off_high": -33.4,
    "vol_x": 0.6,
    "news": [
     "2026-12-31: news: Trading Window",
@@ -931,151 +957,159 @@
    ]
   },
   {
-   "symbol": "ULTRACEMCO",
-   "industry": "Construction Materials",
-   "close": 11590.0,
-   "r1": -3.38,
-   "r5": -2.85,
-   "r20": -6.53,
-   "off_high": -11.2,
-   "vol_x": 1.7,
+   "symbol": "HEROMOTOCO",
+   "industry": "Automobile and Auto Components",
+   "close": 5260.0,
+   "r1": -1.31,
+   "r5": 0.57,
+   "r20": -1.87,
+   "off_high": -12.3,
+   "vol_x": 1.0,
    "news": [
-    "2026-12-31: news: Action(s) taken or orders passed",
-    "2026-12-31: news: Actions initiated/taken or orders passed-XBRL",
-    "2026-12-31: news: Actions initiated/taken or orders passed-XBRL",
-    "2026-12-31: news: Rumour Verification - Regulation 30(11)"
+    "2027-01-01: news: Press Release"
    ]
   },
   {
-   "symbol": "HEROMOTOCO",
-   "industry": "Automobile and Auto Components",
-   "close": 5330.0,
-   "r1": 2.34,
-   "r5": 1.52,
-   "r20": -0.41,
-   "off_high": -11.2,
-   "vol_x": 0.8
+   "symbol": "ULTRACEMCO",
+   "industry": "Construction Materials",
+   "close": 11529.0,
+   "r1": -0.53,
+   "r5": -2.27,
+   "r20": -5.68,
+   "off_high": -11.7,
+   "vol_x": 0.6,
+   "news": [
+    "2026-12-31: news: Actions initiated/taken or orders passed-XBRL",
+    "2026-12-31: news: Actions initiated/taken or orders passed-XBRL",
+    "2026-12-31: news: Rumour Verification - Regulation 30(11)",
+    "2027-01-01: news: Updates"
+   ]
   },
   {
    "symbol": "BANKBARODA",
    "industry": "Financial Services",
-   "close": 289.55,
-   "r1": -1.46,
-   "r5": -1.75,
-   "r20": 4.17,
-   "off_high": -10.8,
-   "vol_x": 0.4,
+   "close": 286.8,
+   "r1": -0.95,
+   "r5": -2.61,
+   "r20": 3.59,
+   "off_high": -11.6,
+   "vol_x": 0.2,
    "news": [
-    "2026-12-31: news: Credit Rating"
-   ]
-  },
-  {
-   "symbol": "TMCV",
-   "industry": "Capital Goods",
-   "close": 388.5,
-   "r1": 1.65,
-   "r5": -4.7,
-   "r20": -7.56,
-   "off_high": -23.1,
-   "vol_x": 0.8,
-   "news": [
-    "2026-12-29: news: Shareholders meeting",
-    "2026-12-29: news: Updates"
+    "2026-12-31: news: Credit Rating",
+    "2027-01-01: news: Change in Management",
+    "2027-01-01: news: Change in Directors/KMP/SMP/Auditor/RTA"
    ]
   },
   {
    "symbol": "NTPC",
    "industry": "Power",
-   "close": 316.0,
-   "r1": 1.18,
-   "r5": -1.06,
-   "r20": -2.77,
+   "close": 315.9,
+   "r1": -0.03,
+   "r5": -0.09,
+   "r20": -3.19,
    "off_high": -23.0,
-   "vol_x": 0.6,
+   "vol_x": 0.3,
    "news": [
-    "2026-12-31: news: General Updates",
-    "2026-12-31: news: General Updates",
-    "2026-12-31: news: Change in Management",
-    "2026-12-31: news: Change in Directors/KMP/SMP/Auditor/RTA"
+    "2026-12-31: news: Change in Directors/KMP/SMP/Auditor/RTA",
+    "2027-01-01: news: Appointment",
+    "2027-01-01: news: Change in Directors/KMP/SMP/Auditor/RTA",
+    "2027-01-01: news: General Updates"
    ]
   },
   {
-   "symbol": "HINDUNILVR",
-   "industry": "Fast Moving Consumer Goods",
-   "close": 2122.0,
-   "r1": 0.87,
-   "r5": -3.06,
-   "r20": -1.32,
-   "off_high": -13.8,
-   "vol_x": 0.4
+   "symbol": "TMCV",
+   "industry": "Capital Goods",
+   "close": 400.7,
+   "r1": 3.14,
+   "r5": -0.1,
+   "r20": -2.97,
+   "off_high": -20.7,
+   "vol_x": 1.0,
+   "news": [
+    "2026-12-29: news: Shareholders meeting",
+    "2026-12-29: news: Updates",
+    "2027-01-01: news: Press Release"
+   ]
   },
   {
    "symbol": "UNIONBANK",
    "industry": "Financial Services",
-   "close": 197.15,
-   "r1": -0.66,
-   "r5": 0.2,
-   "r20": -7.07,
-   "off_high": -9.9,
-   "vol_x": 0.6
+   "close": 195.2,
+   "r1": -0.99,
+   "r5": -0.63,
+   "r20": -5.91,
+   "off_high": -10.8,
+   "vol_x": 0.4
   },
   {
    "symbol": "PERSISTENT",
    "industry": "Information Technology",
-   "close": 6136.0,
-   "r1": -0.05,
-   "r5": -1.51,
-   "r20": -0.76,
-   "off_high": -5.8,
-   "vol_x": 0.5
+   "close": 6240.0,
+   "r1": 1.69,
+   "r5": 3.4,
+   "r20": 1.5,
+   "off_high": -4.2,
+   "vol_x": 0.6
   },
   {
    "symbol": "GVT&D",
    "industry": "Capital Goods",
-   "close": 3934.9,
-   "r1": 2.08,
-   "r5": -4.38,
-   "r20": -9.33,
+   "close": 3935.0,
+   "r1": 0.0,
+   "r5": -2.79,
+   "r20": -10.47,
    "off_high": -28.9,
-   "vol_x": 0.8,
+   "vol_x": 0.3,
    "news": [
     "2026-12-29: news: Trading Window-XBRL",
     "2026-12-29: news: Trading Window"
    ]
   },
   {
+   "symbol": "HINDUNILVR",
+   "industry": "Fast Moving Consumer Goods",
+   "close": 2134.8,
+   "r1": 0.6,
+   "r5": 0.46,
+   "r20": -1.5,
+   "off_high": -13.3,
+   "vol_x": 0.6
+  },
+  {
    "symbol": "COALINDIA",
    "industry": "Oil Gas & Consumable Fuels",
-   "close": 387.0,
-   "r1": 0.52,
-   "r5": 1.2,
-   "r20": -1.3,
-   "off_high": -19.7,
-   "vol_x": 0.7,
+   "close": 390.0,
+   "r1": 0.78,
+   "r5": 1.83,
+   "r20": -0.13,
+   "off_high": -19.0,
+   "vol_x": 0.9,
    "news": [
-    "2026-12-29: news: Change in Management",
-    "2026-12-29: news: Change in Directors/KMP/SMP/Auditor/RTA"
+    "2027-01-01: news: General Updates",
+    "2027-01-01: news: General Updates",
+    "2027-01-01: news: Press Release",
+    "2027-01-01: news: General Updates"
    ]
   },
   {
    "symbol": "POLYCAB",
    "industry": "Capital Goods",
-   "close": 7300.0,
-   "r1": 8.16,
-   "r5": 2.17,
-   "r20": -3.25,
-   "off_high": -27.6,
-   "vol_x": 9.2
+   "close": 7195.0,
+   "r1": -1.44,
+   "r5": 1.55,
+   "r20": -4.23,
+   "off_high": -28.6,
+   "vol_x": 0.5
   },
   {
    "symbol": "ASHOKLEY",
    "industry": "Capital Goods",
-   "close": 133.44,
-   "r1": 1.94,
-   "r5": -6.03,
-   "r20": -12.08,
-   "off_high": -37.0,
-   "vol_x": 1.7,
+   "close": 134.47,
+   "r1": 0.77,
+   "r5": -4.3,
+   "r20": -10.55,
+   "off_high": -36.5,
+   "vol_x": 0.5,
    "news": [
     "2026-12-30: news: Press Release",
     "2026-12-30: news: General Updates"
@@ -1084,41 +1118,25 @@
   {
    "symbol": "VEDL",
    "industry": "Metals & Mining",
-   "close": 229.0,
-   "r1": 5.34,
-   "r5": 2.78,
-   "r20": -4.14,
-   "off_high": -70.9,
-   "vol_x": 3.1,
+   "close": 225.06,
+   "r1": -1.72,
+   "r5": 1.38,
+   "r20": -5.93,
+   "off_high": -71.4,
+   "vol_x": 0.5,
    "news": [
-    "2026-12-28: news: Updates",
     "2026-12-29: news: Copy of Newspaper Publication"
-   ]
-  },
-  {
-   "symbol": "ADANIGREEN",
-   "industry": "Power",
-   "close": 1061.4,
-   "r1": 2.45,
-   "r5": 0.65,
-   "r20": -13.0,
-   "off_high": -33.8,
-   "vol_x": 0.6,
-   "news": [
-    "2026-12-29: news: Trading Window-XBRL",
-    "2026-12-29: news: Trading Window",
-    "2026-12-31: news: General Updates"
    ]
   },
   {
    "symbol": "DRREDDY",
    "industry": "Healthcare",
-   "close": 1314.8,
-   "r1": -0.76,
-   "r5": -2.25,
-   "r20": -3.73,
-   "off_high": -9.1,
-   "vol_x": 1.1,
+   "close": 1313.8,
+   "r1": -0.08,
+   "r5": -1.18,
+   "r20": -6.49,
+   "off_high": -9.2,
+   "vol_x": 0.4,
    "news": [
     "2026-12-31: news: Action(s) taken or orders passed",
     "2026-12-31: news: Action(s) taken or orders passed",
@@ -1129,52 +1147,52 @@
   {
    "symbol": "TRENT",
    "industry": "Consumer Services",
-   "close": 3378.0,
-   "r1": 2.07,
-   "r5": 5.45,
-   "r20": -2.09,
-   "off_high": -2.1,
-   "vol_x": 0.7
+   "close": 3423.0,
+   "r1": 1.33,
+   "r5": 6.6,
+   "r20": -0.64,
+   "off_high": -0.8,
+   "vol_x": 0.8
+  },
+  {
+   "symbol": "ADANIGREEN",
+   "industry": "Power",
+   "close": 1063.0,
+   "r1": 0.15,
+   "r5": -0.86,
+   "r20": -13.19,
+   "off_high": -33.7,
+   "vol_x": 0.3,
+   "news": [
+    "2026-12-31: news: General Updates",
+    "2027-01-01: news: General Updates",
+    "2027-01-01: news: General Updates",
+    "2027-01-01: news: Agreements,Contracts,Arrangements,MOU-XBRL"
+   ]
   },
   {
    "symbol": "CHOLAFIN",
    "industry": "Financial Services",
-   "close": 1732.0,
-   "r1": 1.17,
-   "r5": -0.12,
-   "r20": -2.59,
-   "off_high": -10.2,
-   "vol_x": 0.6,
+   "close": 1742.7,
+   "r1": 0.62,
+   "r5": -0.02,
+   "r20": -1.82,
+   "off_high": -9.6,
+   "vol_x": 0.3,
    "news": [
     "2026-12-31: news: Action(s) initiated or orders passed",
     "2026-12-31: news: Actions initiated/taken or orders passed-XBRL"
    ]
   },
   {
-   "symbol": "JIOFIN",
-   "industry": "Financial Services",
-   "close": 199.89,
-   "r1": 1.28,
-   "r5": -2.25,
-   "r20": -8.85,
-   "off_high": -34.1,
-   "vol_x": 0.8,
-   "news": [
-    "2026-12-29: news: News Verification",
-    "2026-12-30: news: News Verification",
-    "2026-12-31: news: Trading Window",
-    "2026-12-31: news: Trading Window-XBRL"
-   ]
-  },
-  {
    "symbol": "POWERGRID",
    "industry": "Power",
-   "close": 272.9,
-   "r1": -0.29,
-   "r5": 1.75,
-   "r20": 2.59,
-   "off_high": -15.0,
-   "vol_x": 1.0,
+   "close": 272.25,
+   "r1": -0.24,
+   "r5": 1.66,
+   "r20": 2.74,
+   "off_high": -15.2,
+   "vol_x": 0.4,
    "news": [
     "2026-12-30: news: Record Date Updates",
     "2026-12-30: news: Record Date Updates",
@@ -1184,58 +1202,93 @@
   {
    "symbol": "MAXHEALTH",
    "industry": "Healthcare",
-   "close": 1115.8,
-   "r1": 1.24,
-   "r5": 0.61,
-   "r20": 6.47,
-   "off_high": -3.3,
-   "vol_x": 0.6
+   "close": 1100.0,
+   "r1": -1.42,
+   "r5": 0.44,
+   "r20": -0.9,
+   "off_high": -4.6,
+   "vol_x": 0.2
   },
   {
    "symbol": "LENSKART",
    "industry": "Consumer Services",
-   "close": 721.0,
-   "r1": -3.22,
-   "r5": 0.64,
-   "r20": 0.1,
-   "off_high": -3.2,
-   "vol_x": 0.9
+   "close": 730.0,
+   "r1": 1.25,
+   "r5": 2.48,
+   "r20": 2.47,
+   "off_high": -2.0,
+   "vol_x": 0.3
+  },
+  {
+   "symbol": "JIOFIN",
+   "industry": "Financial Services",
+   "close": 201.34,
+   "r1": 0.73,
+   "r5": -0.87,
+   "r20": -7.68,
+   "off_high": -33.7,
+   "vol_x": 0.6,
+   "news": [
+    "2026-12-29: news: News Verification",
+    "2026-12-30: news: News Verification",
+    "2026-12-31: news: Trading Window",
+    "2026-12-31: news: Trading Window-XBRL"
+   ]
   },
   {
    "symbol": "LICI",
    "industry": "Financial Services",
-   "close": 390.25,
-   "r1": 0.45,
-   "r5": -3.52,
-   "r20": -4.06,
-   "off_high": -13.5,
-   "vol_x": 0.5,
+   "close": 390.9,
+   "r1": 0.17,
+   "r5": -2.64,
+   "r20": -3.24,
+   "off_high": -13.3,
+   "vol_x": 0.2,
    "news": [
     "2026-12-31: news: Change in Management",
-    "2026-12-31: news: Change in Management",
     "2026-12-31: news: General Updates",
-    "2026-12-31: news: Actions initiated/taken or orders passed-XBRL"
+    "2026-12-31: news: Actions initiated/taken or orders passed-XBRL",
+    "2027-01-01: news: Change in Management"
    ]
   },
   {
    "symbol": "APLAPOLLO",
    "industry": "Capital Goods",
-   "close": 1570.0,
-   "r1": -0.32,
-   "r5": -3.03,
-   "r20": -3.09,
-   "off_high": -31.2,
-   "vol_x": 0.3
+   "close": 1538.0,
+   "r1": -2.04,
+   "r5": -3.87,
+   "r20": -2.35,
+   "off_high": -32.6,
+   "vol_x": 0.4,
+   "news": [
+    "2027-01-01: news: Press Release"
+   ]
+  },
+  {
+   "symbol": "VAML",
+   "industry": "Metals & Mining",
+   "close": 344.95,
+   "r1": -0.38,
+   "r5": -1.4,
+   "r20": -12.1,
+   "off_high": -30.4,
+   "vol_x": 0.3,
+   "news": [
+    "2026-12-31: news: Updates",
+    "2026-12-31: news: ISD for Buyback-Tender Offer",
+    "2026-12-31: news: Credit Rating",
+    "2027-01-01: news: Copy of Newspaper Publication"
+   ]
   },
   {
    "symbol": "ANGELONE",
    "industry": "Financial Services",
-   "close": 388.8,
-   "r1": 3.89,
-   "r5": 2.59,
-   "r20": 1.89,
-   "off_high": -4.2,
-   "vol_x": 0.6,
+   "close": 394.6,
+   "r1": 1.49,
+   "r5": 5.04,
+   "r20": 0.28,
+   "off_high": -2.8,
+   "vol_x": 0.5,
    "news": [
     "2026-12-30: news: Alteration Of Capital and Fund Raising-XBRL",
     "2026-12-30: news: ESOP/ESOS/ESPS",
@@ -1243,58 +1296,14 @@
    ]
   },
   {
-   "symbol": "VAML",
-   "industry": "Metals & Mining",
-   "close": 346.25,
-   "r1": 2.29,
-   "r5": -2.09,
-   "r20": -13.67,
-   "off_high": -30.2,
-   "vol_x": 0.5,
-   "news": [
-    "2026-12-29: action: BUY BACK",
-    "2026-12-31: news: Updates",
-    "2026-12-31: news: ISD for Buyback-Tender Offer",
-    "2026-12-31: news: Credit Rating"
-   ]
-  },
-  {
-   "symbol": "WIPRO",
-   "industry": "Information Technology",
-   "close": 185.26,
-   "r1": -1.43,
-   "r5": -0.96,
-   "r20": -4.02,
-   "off_high": -31.6,
-   "vol_x": 0.5,
-   "news": [
-    "2026-12-31: news: Amalgamation/Merger",
-    "2026-12-31: news: Amalgamation OR Merger-XBRL"
-   ]
-  },
-  {
-   "symbol": "CUMMINSIND",
-   "industry": "Capital Goods",
-   "close": 4212.8,
-   "r1": 2.75,
-   "r5": -2.01,
-   "r20": -1.62,
-   "off_high": -30.1,
-   "vol_x": 1.0,
-   "news": [
-    "2026-12-29: news: Trading Window-XBRL",
-    "2026-12-29: news: Trading Window"
-   ]
-  },
-  {
    "symbol": "JSWSTEEL",
    "industry": "Metals & Mining",
-   "close": 1307.1,
-   "r1": 1.58,
-   "r5": -0.01,
-   "r20": -1.16,
-   "off_high": -3.8,
-   "vol_x": 0.8,
+   "close": 1296.7,
+   "r1": -0.8,
+   "r5": -0.97,
+   "r20": -1.64,
+   "off_high": -4.6,
+   "vol_x": 0.4,
    "news": [
     "2026-12-29: meeting: Board Meeting Intimation",
     "2026-12-29: news: Trading Window-XBRL",
@@ -1303,28 +1312,14 @@
    ]
   },
   {
-   "symbol": "TDPOWERSYS",
-   "industry": "Capital Goods",
-   "close": 575.15,
-   "r1": -0.78,
-   "r5": -9.45,
-   "r20": -11.93,
-   "off_high": -30.3,
-   "vol_x": 1.3,
-   "news": [
-    "2026-12-31: news: Change in Management",
-    "2026-12-31: news: Change in Directors/KMP/SMP/Auditor/RTA"
-   ]
-  },
-  {
    "symbol": "ADANIENSOL",
    "industry": "Power",
-   "close": 1231.3,
-   "r1": 2.27,
-   "r5": 0.07,
-   "r20": -9.42,
-   "off_high": -29.3,
-   "vol_x": 1.2,
+   "close": 1236.0,
+   "r1": 0.38,
+   "r5": -1.75,
+   "r20": -9.4,
+   "off_high": -29.0,
+   "vol_x": 0.2,
    "news": [
     "2026-12-29: meeting: Board Meeting Intimation",
     "2026-12-31: news: Credit Rating",
@@ -1335,11 +1330,11 @@
   {
    "symbol": "MOTHERSON",
    "industry": "Automobile and Auto Components",
-   "close": 164.46,
-   "r1": -0.47,
-   "r5": -0.69,
-   "r20": -1.81,
-   "off_high": -4.9,
+   "close": 163.3,
+   "r1": -0.71,
+   "r5": -0.43,
+   "r20": -2.33,
+   "off_high": -5.6,
    "vol_x": 0.3,
    "news": [
     "2026-12-29: news: General Updates",
@@ -1349,11 +1344,96 @@
   {
    "symbol": "INDUSINDBK",
    "industry": "Financial Services",
-   "close": 1008.3,
-   "r1": -1.15,
-   "r5": 1.51,
-   "r20": 7.84,
-   "off_high": -5.7,
+   "close": 1004.5,
+   "r1": -0.38,
+   "r5": -1.05,
+   "r20": 8.48,
+   "off_high": -6.1,
+   "vol_x": 0.3,
+   "news": [
+    "2026-12-31: news: Change in Management",
+    "2026-12-31: news: Change in Directors/KMP/SMP/Auditor/RTA"
+   ]
+  },
+  {
+   "symbol": "CUMMINSIND",
+   "industry": "Capital Goods",
+   "close": 4191.9,
+   "r1": -0.5,
+   "r5": -0.66,
+   "r20": -3.35,
+   "off_high": -30.5,
+   "vol_x": 0.2,
+   "news": [
+    "2026-12-29: news: Trading Window-XBRL",
+    "2026-12-29: news: Trading Window"
+   ]
+  },
+  {
+   "symbol": "APARINDS",
+   "industry": "Capital Goods",
+   "close": 14470.0,
+   "r1": 0.15,
+   "r5": -3.28,
+   "r20": -7.84,
+   "off_high": -23.6,
+   "vol_x": 0.4,
+   "news": [
+    "2026-12-30: news: Trading Window",
+    "2026-12-30: news: Trading Window-XBRL"
+   ]
+  },
+  {
+   "symbol": "SAIL",
+   "industry": "Metals & Mining",
+   "close": 143.9,
+   "r1": -1.37,
+   "r5": -6.1,
+   "r20": -10.06,
+   "off_high": -30.2,
+   "vol_x": 0.2,
+   "news": [
+    "2026-12-30: news: Trading Window-XBRL",
+    "2026-12-30: news: Trading Window"
+   ]
+  },
+  {
+   "symbol": "TMPV",
+   "industry": "Automobile and Auto Components",
+   "close": 247.75,
+   "r1": 0.55,
+   "r5": -0.8,
+   "r20": -4.75,
+   "off_high": -38.2,
+   "vol_x": 0.6,
+   "news": [
+    "2026-12-29: news: Shareholders meeting",
+    "2026-12-31: news: General Updates",
+    "2027-01-01: news: Press Release"
+   ]
+  },
+  {
+   "symbol": "WIPRO",
+   "industry": "Information Technology",
+   "close": 184.0,
+   "r1": -0.68,
+   "r5": 1.03,
+   "r20": -3.44,
+   "off_high": -32.1,
+   "vol_x": 0.2,
+   "news": [
+    "2026-12-31: news: Amalgamation/Merger",
+    "2026-12-31: news: Amalgamation OR Merger-XBRL"
+   ]
+  },
+  {
+   "symbol": "TDPOWERSYS",
+   "industry": "Capital Goods",
+   "close": 584.6,
+   "r1": 1.64,
+   "r5": -5.97,
+   "r20": -13.61,
+   "off_high": -29.2,
    "vol_x": 0.7,
    "news": [
     "2026-12-31: news: Change in Management",
@@ -1361,83 +1441,56 @@
    ]
   },
   {
-   "symbol": "SAIL",
-   "industry": "Metals & Mining",
-   "close": 145.9,
-   "r1": 3.84,
-   "r5": -4.95,
-   "r20": -9.74,
-   "off_high": -29.2,
-   "vol_x": 0.7,
-   "news": [
-    "2026-12-30: news: Trading Window-XBRL",
-    "2026-12-30: news: Trading Window"
-   ]
-  },
-  {
-   "symbol": "APARINDS",
-   "industry": "Capital Goods",
-   "close": 14449.0,
-   "r1": 3.6,
-   "r5": -4.95,
-   "r20": -3.74,
-   "off_high": -23.7,
-   "vol_x": 0.7,
-   "news": [
-    "2026-12-30: news: Trading Window",
-    "2026-12-30: news: Trading Window-XBRL"
-   ]
-  },
-  {
-   "symbol": "TMPV",
-   "industry": "Automobile and Auto Components",
-   "close": 246.4,
-   "r1": -1.22,
-   "r5": -2.61,
-   "r20": -6.26,
-   "off_high": -38.5,
-   "vol_x": 1.0,
-   "news": [
-    "2026-12-29: news: Shareholders meeting",
-    "2026-12-31: news: General Updates"
-   ]
-  },
-  {
    "symbol": "PFC",
    "industry": "Financial Services",
-   "close": 308.6,
-   "r1": 1.31,
-   "r5": 1.2,
-   "r20": -4.16,
-   "off_high": -35.9,
-   "vol_x": 0.7,
+   "close": 310.5,
+   "r1": 0.62,
+   "r5": 1.87,
+   "r20": -3.72,
+   "off_high": -35.5,
+   "vol_x": 0.5,
    "news": [
-    "2026-12-31: news: Confirmation of Redemption/Payment of Interest and Principal"
+    "2026-12-31: news: Confirmation of Redemption/Payment of Interest and Principal",
+    "2027-01-01: news: Trading Window",
+    "2027-01-01: news: Trading Window-XBRL",
+    "2027-01-01: news: Trading Window-XBRL"
    ]
   },
   {
-   "symbol": "CGPOWER",
-   "industry": "Capital Goods",
-   "close": 762.0,
-   "r1": 3.7,
-   "r5": -3.54,
-   "r20": -6.85,
-   "off_high": -22.0,
-   "vol_x": 0.9,
+   "symbol": "YESBANK",
+   "industry": "Financial Services",
+   "close": 21.1,
+   "r1": 0.38,
+   "r5": 7.16,
+   "r20": 21.26,
+   "off_high": -17.2,
+   "vol_x": 1.3,
    "news": [
-    "2026-12-29: news: Action(s) taken or orders passed",
-    "2026-12-29: news: Actions initiated/taken or orders passed-XBRL"
+    "2026-12-31: news: Alteration Of Capital and Fund Raising-XBRL",
+    "2026-12-31: news: Credit Rating",
+    "2027-01-01: news: Actions initiated/taken or orders passed-XBRL",
+    "2027-01-01: news: Shareholders meeting"
    ]
+  },
+  {
+   "symbol": "FEDERALBNK",
+   "industry": "Financial Services",
+   "close": 341.2,
+   "r1": -0.6,
+   "r5": 0.03,
+   "r20": -2.23,
+   "off_high": -9.6,
+   "vol_x": 0.2
   },
   {
    "symbol": "SOLARINDS",
    "industry": "Chemicals",
-   "close": 20250.0,
-   "r1": -0.74,
-   "r5": 3.42,
-   "r20": -0.25,
-   "off_high": -9.8,
-   "vol_x": 1.0,
+   "close": 20400.0,
+   "r1": 0.74,
+   "r5": 4.94,
+   "r20": -0.73,
+   "off_high": -9.2,
+   "vol_x": 0.8,
    "news": [
     "2026-12-29: news: Trading Window-XBRL",
     "2026-12-29: news: Trading Window",
@@ -1446,60 +1499,14 @@
    ]
   },
   {
-   "symbol": "YESBANK",
-   "industry": "Financial Services",
-   "close": 21.02,
-   "r1": -4.54,
-   "r5": 13.81,
-   "r20": 19.3,
-   "off_high": -17.5,
-   "vol_x": 2.9,
-   "news": [
-    "2026-12-31: news: Agreements,Contracts,Arrangements,MOU-XBRL",
-    "2026-12-31: news: Amalgamation OR Merger-XBRL",
-    "2026-12-31: news: Alteration Of Capital and Fund Raising-XBRL",
-    "2026-12-31: news: Credit Rating"
-   ]
-  },
-  {
-   "symbol": "FEDERALBNK",
-   "industry": "Financial Services",
-   "close": 343.25,
-   "r1": -0.51,
-   "r5": 0.51,
-   "r20": -3.85,
-   "off_high": -9.1,
-   "vol_x": 0.8
-  },
-  {
-   "symbol": "ONGC",
-   "industry": "Oil Gas & Consumable Fuels",
-   "close": 217.33,
-   "r1": -1.01,
-   "r5": -0.26,
-   "r20": -1.66,
-   "off_high": -27.9,
-   "vol_x": 0.6
-  },
-  {
-   "symbol": "WELCORP",
-   "industry": "Capital Goods",
-   "close": 2345.0,
-   "r1": -1.46,
-   "r5": 1.19,
-   "r20": -0.81,
-   "off_high": -17.5,
-   "vol_x": 0.6
-  },
-  {
    "symbol": "DATAPATTNS",
    "industry": "Capital Goods",
-   "close": 5075.0,
-   "r1": 0.63,
-   "r5": -2.73,
-   "r20": 16.13,
-   "off_high": -3.7,
-   "vol_x": 0.5,
+   "close": 5065.0,
+   "r1": -0.2,
+   "r5": -3.07,
+   "r20": 14.46,
+   "off_high": -3.9,
+   "vol_x": 0.3,
    "news": [
     "2026-12-31: news: Bagging/Receiving of orders/contracts",
     "2026-12-31: news: Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
@@ -1508,24 +1515,62 @@
    ]
   },
   {
+   "symbol": "ONGC",
+   "industry": "Oil Gas & Consumable Fuels",
+   "close": 216.65,
+   "r1": -0.31,
+   "r5": 0.05,
+   "r20": -3.04,
+   "off_high": -28.1,
+   "vol_x": 0.3,
+   "news": [
+    "2027-01-01: news: General Updates",
+    "2027-01-01: news: Change in Directors/KMP/SMP/Auditor/RTA"
+   ]
+  },
+  {
+   "symbol": "CGPOWER",
+   "industry": "Capital Goods",
+   "close": 749.9,
+   "r1": -1.59,
+   "r5": -3.6,
+   "r20": -9.48,
+   "off_high": -23.2,
+   "vol_x": 0.3,
+   "news": [
+    "2026-12-29: news: Action(s) taken or orders passed",
+    "2026-12-29: news: Actions initiated/taken or orders passed-XBRL"
+   ]
+  },
+  {
+   "symbol": "WELCORP",
+   "industry": "Capital Goods",
+   "close": 2320.4,
+   "r1": -1.05,
+   "r5": 1.47,
+   "r20": -2.75,
+   "off_high": -18.4,
+   "vol_x": 0.5
+  },
+  {
    "symbol": "KAYNES",
    "industry": "Capital Goods",
-   "close": 2311.0,
-   "r1": -0.73,
-   "r5": -14.22,
-   "r20": -14.6,
-   "off_high": -48.7,
-   "vol_x": 1.1
+   "close": 2363.0,
+   "r1": 2.25,
+   "r5": -12.77,
+   "r20": -19.63,
+   "off_high": -47.6,
+   "vol_x": 0.7
   },
   {
    "symbol": "CIPLA",
    "industry": "Healthcare",
-   "close": 1508.3,
-   "r1": -0.34,
-   "r5": -3.59,
-   "r20": 5.24,
-   "off_high": -5.1,
-   "vol_x": 0.7,
+   "close": 1482.1,
+   "r1": -1.74,
+   "r5": -3.55,
+   "r20": 1.24,
+   "off_high": -6.8,
+   "vol_x": 0.4,
    "news": [
     "2026-12-31: news: Copy of Newspaper Publication"
    ]
@@ -1533,12 +1578,12 @@
   {
    "symbol": "SUZLON",
    "industry": "Capital Goods",
-   "close": 30.8,
-   "r1": 1.05,
-   "r5": -1.6,
-   "r20": -13.56,
-   "off_high": -48.1,
-   "vol_x": 0.8,
+   "close": 31.07,
+   "r1": 0.88,
+   "r5": 0.23,
+   "r20": -12.87,
+   "off_high": -47.6,
+   "vol_x": 0.5,
    "news": [
     "2026-12-30: news: Rumour Verification - Regulation 30(11)"
    ]
@@ -1546,58 +1591,58 @@
   {
    "symbol": "MUTHOOTFIN",
    "industry": "Financial Services",
-   "close": 2444.9,
-   "r1": 1.03,
-   "r5": -0.2,
-   "r20": -1.66,
-   "off_high": -40.2,
-   "vol_x": 0.4,
+   "close": 2499.0,
+   "r1": 2.21,
+   "r5": 1.09,
+   "r20": -1.02,
+   "off_high": -38.9,
+   "vol_x": 0.5,
    "news": [
-    "2026-12-29: news: Record Date Updates",
-    "2026-12-29: news: Record Date Updates",
-    "2026-12-29: news: Action(s) initiated or orders passed",
-    "2026-12-29: news: Disclosure Under Regulation 51"
+    "2026-12-29: news: Disclosure Under Regulation 51",
+    "2027-01-01: news: Record Date Updates",
+    "2027-01-01: news: Record Date Updates",
+    "2027-01-01: news: Record Date Updates"
    ]
   },
   {
    "symbol": "GLENMARK",
    "industry": "Healthcare",
-   "close": 3361.3,
-   "r1": -1.5,
-   "r5": 0.96,
-   "r20": 15.41,
-   "off_high": -1.5,
-   "vol_x": 0.5
+   "close": 3374.7,
+   "r1": 0.4,
+   "r5": 2.49,
+   "r20": 15.1,
+   "off_high": -1.1,
+   "vol_x": 0.4
   },
   {
    "symbol": "AUROPHARMA",
    "industry": "Healthcare",
-   "close": 1922.6,
-   "r1": -1.3,
+   "close": 1913.2,
+   "r1": -0.49,
    "r5": -0.79,
-   "r20": 5.06,
-   "off_high": -2.0,
-   "vol_x": 0.8
+   "r20": 1.85,
+   "off_high": -2.5,
+   "vol_x": 0.6
   },
   {
    "symbol": "OLAELEC",
    "industry": "Automobile and Auto Components",
-   "close": 27.14,
-   "r1": -0.37,
-   "r5": -8.93,
-   "r20": -7.94,
-   "off_high": -42.7,
-   "vol_x": 0.4
+   "close": 27.08,
+   "r1": -0.22,
+   "r5": -5.18,
+   "r20": -6.1,
+   "off_high": -42.8,
+   "vol_x": 0.5
   },
   {
    "symbol": "BHARATFORG",
    "industry": "Automobile and Auto Components",
-   "close": 1829.4,
-   "r1": 3.36,
-   "r5": -3.39,
-   "r20": 2.06,
-   "off_high": -19.2,
-   "vol_x": 0.4,
+   "close": 1833.3,
+   "r1": 0.21,
+   "r5": -0.41,
+   "r20": 0.18,
+   "off_high": -19.1,
+   "vol_x": 0.3,
    "news": [
     "2026-12-29: news: Acquisition (including agreement to acquire)-XBRL",
     "2026-12-29: news: Acquisition (including agreement to acquire)-XBRL"
@@ -1606,45 +1651,63 @@
   {
    "symbol": "AUBANK",
    "industry": "Financial Services",
-   "close": 965.5,
-   "r1": -1.36,
-   "r5": 1.24,
-   "r20": -0.76,
-   "off_high": -14.5,
-   "vol_x": 1.9
+   "close": 968.8,
+   "r1": 0.34,
+   "r5": 1.76,
+   "r20": 1.02,
+   "off_high": -14.2,
+   "vol_x": 0.3
+  },
+  {
+   "symbol": "FORCEMOT",
+   "industry": "Automobile and Auto Components",
+   "close": 28100.0,
+   "r1": 3.31,
+   "r5": 5.94,
+   "r20": 22.6,
+   "off_high": 0.0,
+   "vol_x": 1.6,
+   "news": [
+    "2027-01-01: news: Monthly Business Updates"
+   ]
+  },
+  {
+   "symbol": "CGCL",
+   "industry": "Financial Services",
+   "close": 234.4,
+   "r1": 0.7,
+   "r5": 8.47,
+   "r20": 8.76,
+   "off_high": -16.3,
+   "vol_x": 0.5,
+   "news": [
+    "2026-12-29: news: Trading Window",
+    "2026-12-30: news: Trading Window-XBRL",
+    "2027-01-01: news: Updates"
+   ]
   },
   {
    "symbol": "VBL",
    "industry": "Fast Moving Consumer Goods",
-   "close": 415.0,
-   "r1": 1.21,
-   "r5": -2.01,
-   "r20": -2.48,
-   "off_high": -23.7,
-   "vol_x": 0.6,
+   "close": 404.0,
+   "r1": -2.65,
+   "r5": -3.4,
+   "r20": -5.43,
+   "off_high": -25.7,
+   "vol_x": 0.8,
    "news": [
     "2026-12-29: news: General Updates",
     "2026-12-29: news: Sale or disposal-XBRL"
    ]
   },
   {
-   "symbol": "FORCEMOT",
-   "industry": "Automobile and Auto Components",
-   "close": 27200.0,
-   "r1": 2.37,
-   "r5": 1.8,
-   "r20": 19.69,
-   "off_high": 0.0,
-   "vol_x": 0.6
-  },
-  {
    "symbol": "MAHABANK",
    "industry": "Financial Services",
-   "close": 86.5,
-   "r1": -1.14,
-   "r5": -3.78,
-   "r20": -13.15,
-   "off_high": -19.3,
+   "close": 85.4,
+   "r1": -1.27,
+   "r5": -3.49,
+   "r20": -12.56,
+   "off_high": -20.3,
    "vol_x": 0.2,
    "news": [
     "2026-12-29: news: Change in Auditors",
@@ -1653,28 +1716,14 @@
    ]
   },
   {
-   "symbol": "CGCL",
-   "industry": "Financial Services",
-   "close": 232.78,
-   "r1": 8.24,
-   "r5": 3.11,
-   "r20": 7.93,
-   "off_high": -16.8,
-   "vol_x": 0.9,
-   "news": [
-    "2026-12-29: news: Trading Window",
-    "2026-12-30: news: Trading Window-XBRL"
-   ]
-  },
-  {
    "symbol": "ASIANPAINT",
    "industry": "Consumer Durables",
-   "close": 2451.1,
-   "r1": 1.29,
-   "r5": -2.54,
-   "r20": -4.77,
+   "close": 2451.0,
+   "r1": -0.0,
+   "r5": -0.77,
+   "r20": -5.25,
    "off_high": -15.4,
-   "vol_x": 0.7,
+   "vol_x": 0.3,
    "news": [
     "2026-12-31: news: Board Meeting Intimation",
     "2026-12-31: meeting: Board Meeting Intimation",
@@ -1685,123 +1734,51 @@
   {
    "symbol": "NAVINFLUOR",
    "industry": "Chemicals",
-   "close": 11193.0,
-   "r1": -4.05,
-   "r5": -4.97,
-   "r20": 2.59,
-   "off_high": -7.4,
-   "vol_x": 2.3,
+   "close": 11189.0,
+   "r1": -0.04,
+   "r5": -6.8,
+   "r20": 3.75,
+   "off_high": -7.5,
+   "vol_x": 0.6,
    "news": [
     "2026-12-29: news: Action(s) taken or orders passed"
    ]
   },
   {
-   "symbol": "BAJAJFINSV",
-   "industry": "Financial Services",
-   "close": 1822.7,
-   "r1": 0.16,
-   "r5": -0.18,
-   "r20": 0.54,
-   "off_high": -13.4,
-   "vol_x": 0.6,
-   "news": [
-    "2026-12-29: news: Trading Window",
-    "2026-12-29: news: Trading Window-XBRL"
-   ]
-  },
-  {
    "symbol": "BANKINDIA",
    "industry": "Financial Services",
-   "close": 160.2,
-   "r1": 1.73,
-   "r5": -2.79,
-   "r20": -2.83,
-   "off_high": -11.8,
+   "close": 160.55,
+   "r1": 0.22,
+   "r5": -1.02,
+   "r20": -0.27,
+   "off_high": -11.6,
    "vol_x": 0.2,
    "news": [
-    "2026-12-31: news: Change in Management",
-    "2026-12-31: news: Change in Directors/KMP/SMP/Auditor/RTA"
-   ]
-  },
-  {
-   "symbol": "DLF",
-   "industry": "Realty",
-   "close": 788.15,
-   "r1": 1.92,
-   "r5": -0.18,
-   "r20": -0.85,
-   "off_high": -2.7,
-   "vol_x": 0.4,
-   "news": [
-    "2026-12-31: news: Trading Window",
-    "2026-12-31: news: Trading Window-XBRL"
-   ]
-  },
-  {
-   "symbol": "HFCL",
-   "industry": "Telecommunication",
-   "close": 164.09,
-   "r1": -1.74,
-   "r5": -5.62,
-   "r20": -8.16,
-   "off_high": -39.7,
-   "vol_x": 0.9,
-   "news": [
-    "2026-12-31: news: Trading Window-XBRL",
-    "2026-12-31: news: General Updates",
-    "2026-12-31: news: General Updates",
-    "2026-12-31: news: Updates"
+    "2026-12-31: news: Change in Directors/KMP/SMP/Auditor/RTA",
+    "2027-01-01: news: Change in Management",
+    "2027-01-01: news: Change in Directors/KMP/SMP/Auditor/RTA",
+    "2027-01-01: news: General Updates"
    ]
   },
   {
    "symbol": "GAIL",
    "industry": "Oil Gas & Consumable Fuels",
-   "close": 182.26,
-   "r1": 1.89,
-   "r5": -0.24,
-   "r20": -3.79,
-   "off_high": -9.6,
-   "vol_x": 0.3
-  },
-  {
-   "symbol": "ABB",
-   "industry": "Capital Goods",
-   "close": 7599.0,
-   "r1": 2.4,
-   "r5": 0.34,
-   "r20": 2.0,
-   "off_high": -1.4,
-   "vol_x": 0.5
-  },
-  {
-   "symbol": "HDFCAMC",
-   "industry": "Financial Services",
-   "close": 2686.3,
-   "r1": 1.79,
-   "r5": 0.58,
-   "r20": 3.08,
-   "off_high": -6.2,
-   "vol_x": 0.4
-  },
-  {
-   "symbol": "NESTLEIND",
-   "industry": "Fast Moving Consumer Goods",
-   "close": 1283.8,
-   "r1": -0.49,
-   "r5": -0.8,
-   "r20": -0.22,
-   "off_high": -16.6,
-   "vol_x": 0.7
+   "close": 179.0,
+   "r1": -1.79,
+   "r5": -0.89,
+   "r20": -5.77,
+   "off_high": -11.3,
+   "vol_x": 0.1
   },
   {
    "symbol": "MPHASIS",
    "industry": "Information Technology",
-   "close": 2279.5,
-   "r1": 1.28,
-   "r5": -3.31,
-   "r20": -5.98,
+   "close": 2276.0,
+   "r1": -0.15,
+   "r5": 0.4,
+   "r20": -4.37,
    "off_high": -21.2,
-   "vol_x": 0.6,
+   "vol_x": 0.2,
    "news": [
     "2026-12-29: news: Trading Window",
     "2026-12-29: news: Board Meeting Intimation",
@@ -1812,56 +1789,126 @@
   {
    "symbol": "HINDCOPPER",
    "industry": "Metals & Mining",
-   "close": 372.1,
-   "r1": 6.91,
-   "r5": -1.61,
-   "r20": -8.21,
-   "off_high": -51.0,
-   "vol_x": 19.3
+   "close": 373.95,
+   "r1": 0.5,
+   "r5": -0.94,
+   "r20": -8.5,
+   "off_high": -50.8,
+   "vol_x": 1.0
   },
   {
-   "symbol": "HINDZINC",
-   "industry": "Metals & Mining",
-   "close": 527.5,
-   "r1": 1.05,
-   "r5": -1.02,
-   "r20": -3.14,
-   "off_high": -27.5,
-   "vol_x": 1.4,
+   "symbol": "BAJAJFINSV",
+   "industry": "Financial Services",
+   "close": 1804.9,
+   "r1": -0.98,
+   "r5": -1.03,
+   "r20": -0.72,
+   "off_high": -14.3,
+   "vol_x": 0.2,
    "news": [
     "2026-12-29: news: Trading Window",
     "2026-12-29: news: Trading Window-XBRL"
    ]
   },
   {
+   "symbol": "HFCL",
+   "industry": "Telecommunication",
+   "close": 163.7,
+   "r1": -0.24,
+   "r5": -5.83,
+   "r20": -8.27,
+   "off_high": -39.8,
+   "vol_x": 0.3,
+   "news": [
+    "2026-12-31: news: General Updates",
+    "2026-12-31: news: General Updates",
+    "2026-12-31: news: Updates",
+    "2027-01-01: news: Updates"
+   ]
+  },
+  {
+   "symbol": "DLF",
+   "industry": "Realty",
+   "close": 780.0,
+   "r1": -1.03,
+   "r5": 0.1,
+   "r20": -2.63,
+   "off_high": -3.7,
+   "vol_x": 0.3,
+   "news": [
+    "2026-12-31: news: Trading Window",
+    "2026-12-31: news: Trading Window-XBRL"
+   ]
+  },
+  {
+   "symbol": "HINDZINC",
+   "industry": "Metals & Mining",
+   "close": 527.0,
+   "r1": -0.09,
+   "r5": -1.38,
+   "r20": -3.58,
+   "off_high": -27.5,
+   "vol_x": 0.4,
+   "news": [
+    "2026-12-29: news: Trading Window",
+    "2026-12-29: news: Trading Window-XBRL"
+   ]
+  },
+  {
+   "symbol": "HDFCAMC",
+   "industry": "Financial Services",
+   "close": 2677.0,
+   "r1": -0.35,
+   "r5": 2.18,
+   "r20": 2.3,
+   "off_high": -6.5,
+   "vol_x": 0.4
+  },
+  {
    "symbol": "ACUTAAS",
    "industry": "Healthcare",
-   "close": 4255.0,
-   "r1": 1.31,
-   "r5": -5.97,
-   "r20": 2.9,
-   "off_high": -6.3,
-   "vol_x": 0.7
+   "close": 4312.0,
+   "r1": 1.34,
+   "r5": -5.02,
+   "r20": 2.91,
+   "off_high": -5.0,
+   "vol_x": 0.4,
+   "news": [
+    "2027-01-01: news: Updates"
+   ]
+  },
+  {
+   "symbol": "ABB",
+   "industry": "Capital Goods",
+   "close": 7505.0,
+   "r1": -1.24,
+   "r5": -0.86,
+   "r20": 0.89,
+   "off_high": -2.7,
+   "vol_x": 0.3,
+   "news": [
+    "2027-01-01: news: Press Release"
+   ]
   },
   {
    "symbol": "GRASIM",
    "industry": "Construction Materials",
-   "close": 3120.2,
-   "r1": -1.76,
-   "r5": 0.55,
-   "r20": 0.26,
-   "off_high": -7.7,
-   "vol_x": 0.9
+   "close": 3132.0,
+   "r1": 0.38,
+   "r5": 0.28,
+   "r20": 3.1,
+   "off_high": -7.4,
+   "vol_x": 0.5
   },
   {
    "symbol": "IIFL",
    "industry": "Financial Services",
-   "close": 464.1,
-   "r1": 4.96,
-   "r5": -1.1,
-   "r20": -16.14,
-   "off_high": -33.4,
-   "vol_x": 0.8,
+   "close": 452.55,
+   "r1": -2.49,
+   "r5": -4.72,
+   "r20": -17.71,
+   "off_high": -35.0,
+   "vol_x": 0.5,
    "news": [
     "2026-12-31: news: Confirmation of Redemption/Payment of Interest and Principal",
     "2026-12-31: news: Confirmation of Redemption/Payment of Interest and Principal",
@@ -1870,61 +1917,23 @@
    ]
   },
   {
-   "symbol": "NATIONALUM",
-   "industry": "Metals & Mining",
-   "close": 283.6,
-   "r1": 4.48,
-   "r5": -3.04,
-   "r20": -6.88,
-   "off_high": -35.8,
-   "vol_x": 2.5
-  },
-  {
-   "symbol": "OFSS",
-   "industry": "Information Technology",
-   "close": 9164.0,
-   "r1": 1.24,
-   "r5": -5.59,
-   "r20": -6.12,
-   "off_high": -26.9,
-   "vol_x": 0.4,
-   "news": [
-    "2026-12-31: news: Trading Window",
-    "2026-12-31: news: Trading Window-XBRL"
-   ]
+   "symbol": "NESTLEIND",
+   "industry": "Fast Moving Consumer Goods",
+   "close": 1310.0,
+   "r1": 2.04,
+   "r5": 2.22,
+   "r20": 1.55,
+   "off_high": -14.9,
+   "vol_x": 1.0
   },
   {
    "symbol": "SONACOMS",
    "industry": "Automobile and Auto Components",
-   "close": 1034.0,
-   "r1": 0.0,
-   "r5": 5.64,
-   "r20": 10.1,
-   "off_high": 0.0,
-   "vol_x": 0.9,
-   "news": [
-    "2026-12-28: news: Capacity addition",
-    "2026-12-29: news: Copy of Newspaper Publication"
-   ]
-  },
-  {
-   "symbol": "TATAPOWER",
-   "industry": "Power",
-   "close": 321.0,
-   "r1": -1.53,
-   "r5": 0.66,
-   "r20": -1.71,
-   "off_high": -30.5,
-   "vol_x": 0.8
-  },
-  {
-   "symbol": "RADICO",
-   "industry": "Fast Moving Consumer Goods",
-   "close": 4350.0,
-   "r1": 0.0,
-   "r5": 0.91,
-   "r20": -5.23,
-   "off_high": -9.5,
+   "close": 1025.3,
+   "r1": -0.84,
+   "r5": 5.27,
+   "r20": 5.81,
+   "off_high": -0.8,
    "vol_x": 0.4,
    "news": [
     "2026-12-29: news: Copy of Newspaper Publication"
@@ -1933,49 +1942,84 @@
   {
    "symbol": "SYRMA",
    "industry": "Capital Goods",
-   "close": 1651.5,
-   "r1": -3.36,
-   "r5": -2.74,
-   "r20": 3.61,
-   "off_high": -7.4,
-   "vol_x": 1.6,
+   "close": 1615.2,
+   "r1": -2.2,
+   "r5": -4.03,
+   "r20": 0.91,
+   "off_high": -9.4,
+   "vol_x": 0.5,
    "news": [
     "2026-12-29: news: Trading Window-XBRL",
     "2026-12-29: news: Trading Window"
    ]
   },
   {
+   "symbol": "TATAPOWER",
+   "industry": "Power",
+   "close": 324.75,
+   "r1": 1.17,
+   "r5": 2.48,
+   "r20": -0.69,
+   "off_high": -29.7,
+   "vol_x": 0.6
+  },
+  {
+   "symbol": "NATIONALUM",
+   "industry": "Metals & Mining",
+   "close": 280.3,
+   "r1": -1.16,
+   "r5": -3.91,
+   "r20": -7.42,
+   "off_high": -36.5,
+   "vol_x": 0.3
+  },
+  {
    "symbol": "SBILIFE",
    "industry": "Financial Services",
-   "close": 1725.0,
-   "r1": -0.4,
-   "r5": -1.08,
-   "r20": -6.37,
-   "off_high": -18.2,
-   "vol_x": 0.5
+   "close": 1677.7,
+   "r1": -2.74,
+   "r5": -3.55,
+   "r20": -8.88,
+   "off_high": -20.5,
+   "vol_x": 1.0
   },
   {
    "symbol": "HINDPETRO",
    "industry": "Oil Gas & Consumable Fuels",
-   "close": 396.0,
-   "r1": 0.27,
-   "r5": 1.21,
-   "r20": 6.59,
-   "off_high": -20.6,
+   "close": 387.0,
+   "r1": -2.27,
+   "r5": -1.58,
+   "r20": 3.49,
+   "off_high": -22.5,
    "vol_x": 0.5,
    "news": [
-    "2026-12-29: news: Confirmation of Redemption/Payment of Interest and Principal"
+    "2026-12-29: news: Confirmation of Redemption/Payment of Interest and Principal",
+    "2027-01-01: news: Change in Management",
+    "2027-01-01: news: Change in Directors/KMP/SMP/Auditor/RTA"
+   ]
+  },
+  {
+   "symbol": "BOSCHLTD",
+   "industry": "Automobile and Auto Components",
+   "close": 2880.0,
+   "r1": 0.88,
+   "r5": -0.69,
+   "r20": -94.61,
+   "off_high": -95.1,
+   "vol_x": 0.8,
+   "news": [
+    "2026-12-29: news: Updates"
    ]
   },
   {
    "symbol": "CDSL",
    "industry": "Financial Services",
-   "close": 1340.0,
-   "r1": 2.72,
-   "r5": -2.89,
-   "r20": -5.96,
-   "off_high": -10.6,
-   "vol_x": 0.6,
+   "close": 1341.3,
+   "r1": 0.1,
+   "r5": -1.95,
+   "r20": -6.22,
+   "off_high": -9.5,
+   "vol_x": 0.4,
    "news": [
     "2026-12-30: news: Actions initiated/taken or orders passed-XBRL",
     "2026-12-31: news: Trading Window",
@@ -1983,79 +2027,57 @@
    ]
   },
   {
+   "symbol": "RADICO",
+   "industry": "Fast Moving Consumer Goods",
+   "close": 4310.0,
+   "r1": -0.92,
+   "r5": 1.77,
+   "r20": -6.0,
+   "off_high": -10.4,
+   "vol_x": 0.3,
+   "news": [
+    "2026-12-29: news: Copy of Newspaper Publication"
+   ]
+  },
+  {
+   "symbol": "OFSS",
+   "industry": "Information Technology",
+   "close": 9059.0,
+   "r1": -1.15,
+   "r5": -3.11,
+   "r20": -5.29,
+   "off_high": -27.8,
+   "vol_x": 0.2,
+   "news": [
+    "2026-12-31: news: Trading Window",
+    "2026-12-31: news: Trading Window-XBRL"
+   ]
+  },
+  {
    "symbol": "NYKAA",
    "industry": "Consumer Services",
-   "close": 385.6,
-   "r1": 0.47,
-   "r5": 2.08,
-   "r20": 6.99,
+   "close": 388.25,
+   "r1": 0.69,
+   "r5": 3.33,
+   "r20": 6.37,
    "off_high": 0.0,
-   "vol_x": 0.5,
+   "vol_x": 0.3,
    "news": [
-    "2026-12-29: news: Agreements,Contracts,Arrangements,MOU-XBRL"
-   ]
-  },
-  {
-   "symbol": "KEI",
-   "industry": "Capital Goods",
-   "close": 3718.0,
-   "r1": 7.63,
-   "r5": 4.2,
-   "r20": -1.2,
-   "off_high": -36.7,
-   "vol_x": 4.6
-  },
-  {
-   "symbol": "MARICO",
-   "industry": "Fast Moving Consumer Goods",
-   "close": 937.05,
-   "r1": 1.18,
-   "r5": -2.51,
-   "r20": 1.3,
-   "off_high": -3.6,
-   "vol_x": 0.8,
-   "news": [
-    "2026-12-29: news: Updates"
-   ]
-  },
-  {
-   "symbol": "PATANJALI",
-   "industry": "Fast Moving Consumer Goods",
-   "close": 254.0,
-   "r1": 11.18,
-   "r5": -14.36,
-   "r20": -36.18,
-   "off_high": -55.9,
-   "vol_x": 2.7,
-   "news": [
-    "2026-12-31: news: General Updates"
-   ]
-  },
-  {
-   "symbol": "IDFCFIRSTB",
-   "industry": "Financial Services",
-   "close": 80.8,
-   "r1": 0.04,
-   "r5": -0.25,
-   "r20": -7.75,
-   "off_high": -9.2,
-   "vol_x": 1.0,
-   "news": [
-    "2026-12-29: news: Trading Window",
-    "2026-12-29: news: Board Meeting Intimation",
-    "2026-12-29: meeting: Board Meeting Intimation",
-    "2026-12-29: news: Trading Window-XBRL"
+    "2026-12-29: news: Agreements,Contracts,Arrangements,MOU-XBRL",
+    "2027-01-01: news: Cessation",
+    "2027-01-01: news: Change in Directors/KMP/SMP/Auditor/RTA",
+    "2027-01-01: news: Resignation of Director/KMP/SMP"
    ]
   },
   {
    "symbol": "WAAREEENER",
    "industry": "Capital Goods",
-   "close": 1826.0,
-   "r1": -1.98,
-   "r5": -5.35,
-   "r20": -22.3,
-   "off_high": -47.9,
-   "vol_x": 0.9,
+   "close": 1881.0,
+   "r1": 3.01,
+   "r5": -2.23,
+   "r20": -20.19,
+   "off_high": -46.3,
+   "vol_x": 1.7,
    "news": [
     "2026-12-30: news: Sale or disposal-XBRL",
     "2026-12-30: news: Arrangements (Sub-para 2-Para B)",
@@ -2064,27 +2086,147 @@
    ]
   },
   {
-   "symbol": "BOSCHLTD",
-   "industry": "Automobile and Auto Components",
-   "close": 2855.0,
-   "r1": 1.78,
-   "r5": -12.69,
-   "r20": -94.69,
-   "off_high": -95.2,
-   "vol_x": 0.9,
+   "symbol": "MARICO",
+   "industry": "Fast Moving Consumer Goods",
+   "close": 949.5,
+   "r1": 1.33,
+   "r5": -0.05,
+   "r20": 1.09,
+   "off_high": -2.3,
+   "vol_x": 0.3,
    "news": [
     "2026-12-29: news: Updates"
    ]
   },
   {
+   "symbol": "PATANJALI",
+   "industry": "Fast Moving Consumer Goods",
+   "close": 271.0,
+   "r1": 6.69,
+   "r5": -8.86,
+   "r20": -31.93,
+   "off_high": -53.0,
+   "vol_x": 2.9,
+   "news": [
+    "2026-12-31: news: General Updates"
+   ]
+  },
+  {
+   "symbol": "IOC",
+   "industry": "Oil Gas & Consumable Fuels",
+   "close": 144.71,
+   "r1": -1.76,
+   "r5": -1.35,
+   "r20": 1.94,
+   "off_high": -22.8,
+   "vol_x": 1.1,
+   "news": [
+    "2026-12-30: action: INTERIM DIVIDEND - RS 3 PER SHARE",
+    "2027-01-01: news: Change in Directors/KMP/SMP/Auditor/RTA",
+    "2027-01-01: news: Updates",
+    "2027-01-01: news: Statement of utilization of issue proceeds"
+   ]
+  },
+  {
+   "symbol": "KEI",
+   "industry": "Capital Goods",
+   "close": 3696.0,
+   "r1": -0.59,
+   "r5": 4.93,
+   "r20": -1.2,
+   "off_high": -37.1,
+   "vol_x": 0.5
+  },
+  {
+   "symbol": "TORNTPHARM",
+   "industry": "Healthcare",
+   "close": 5130.0,
+   "r1": -1.06,
+   "r5": 0.29,
+   "r20": 1.24,
+   "off_high": -2.5,
+   "vol_x": 0.7,
+   "news": [
+    "2026-12-31: news: Copy of Newspaper Publication",
+    "2027-01-01: news: Disclosure under Regulation 6(1)",
+    "2027-01-01: news: Disclosure under Regulation 7(1)",
+    "2027-01-01: news: General Updates"
+   ]
+  },
+  {
+   "symbol": "LTM",
+   "industry": "Information Technology",
+   "close": 4078.1,
+   "r1": -0.63,
+   "r5": -0.73,
+   "r20": -2.87,
+   "off_high": -36.3,
+   "vol_x": 0.2
+  },
+  {
+   "symbol": "MANAPPURAM",
+   "industry": "Financial Services",
+   "close": 242.95,
+   "r1": 2.08,
+   "r5": -6.56,
+   "r20": -8.32,
+   "off_high": -34.7,
+   "vol_x": 1.3
+  },
+  {
+   "symbol": "MTARTECH",
+   "industry": "Capital Goods",
+   "close": 7081.0,
+   "r1": -1.49,
+   "r5": -3.88,
+   "r20": 0.78,
+   "off_high": -15.4,
+   "vol_x": 0.2,
+   "news": [
+    "2026-12-29: news: Trading Window-XBRL",
+    "2026-12-29: news: Trading Window"
+   ]
+  },
+  {
+   "symbol": "IDFCFIRSTB",
+   "industry": "Financial Services",
+   "close": 82.18,
+   "r1": 1.71,
+   "r5": 2.56,
+   "r20": -3.8,
+   "off_high": -7.6,
+   "vol_x": 0.4,
+   "news": [
+    "2026-12-29: news: Board Meeting Intimation",
+    "2026-12-29: meeting: Board Meeting Intimation",
+    "2026-12-29: news: Trading Window-XBRL",
+    "2027-01-01: news: Updates"
+   ]
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "industry": "Healthcare",
+   "close": 1303.0,
+   "r1": 0.54,
+   "r5": -0.55,
+   "r20": 8.06,
+   "off_high": -2.7,
+   "vol_x": 0.6,
+   "news": [
+    "2026-12-29: news: General Updates",
+    "2026-12-30: news: General Updates",
+    "2027-01-01: news: General Updates"
+   ]
+  },
+  {
    "symbol": "LODHA",
    "industry": "Realty",
-   "close": 1280.0,
-   "r1": 4.91,
-   "r5": 2.56,
-   "r20": 2.53,
-   "off_high": -2.8,
-   "vol_x": 1.2,
+   "close": 1245.0,
+   "r1": -2.73,
+   "r5": 4.89,
+   "r20": 0.0,
+   "off_high": -5.4,
+   "vol_x": 0.8,
    "news": [
     "2026-12-31: news: Allotment of Securities",
     "2026-12-31: news: Alteration Of Capital and Fund Raising-XBRL",
@@ -2092,91 +2234,18 @@
    ]
   },
   {
-   "symbol": "ZYDUSLIFE",
-   "industry": "Healthcare",
-   "close": 1296.0,
-   "r1": -0.8,
-   "r5": -2.67,
-   "r20": 8.09,
-   "off_high": -3.2,
-   "vol_x": 1.0,
-   "news": [
-    "2026-12-29: news: General Updates",
-    "2026-12-30: news: General Updates"
-   ]
-  },
-  {
-   "symbol": "IOC",
-   "industry": "Oil Gas & Consumable Fuels",
-   "close": 147.3,
-   "r1": 0.5,
-   "r5": 0.79,
-   "r20": 4.36,
-   "off_high": -21.4,
-   "vol_x": 0.8,
-   "news": [
-    "2026-12-29: action: INTERIM DIVIDEND - RS 3 PER SHARE",
-    "2026-12-30: action: INTERIM DIVIDEND - RS 3 PER SHARE",
-    "2026-12-30: action: INTERIM DIVIDEND - RS 3 PER SHARE",
-    "2026-12-30: action: INTERIM DIVIDEND - RS 3 PER SHARE"
-   ]
-  },
-  {
-   "symbol": "TORNTPHARM",
-   "industry": "Healthcare",
-   "close": 5185.0,
-   "r1": -0.05,
-   "r5": 0.83,
-   "r20": 2.17,
-   "off_high": -1.5,
-   "vol_x": 0.9,
-   "news": [
-    "2026-12-31: news: Copy of Newspaper Publication"
-   ]
-  },
-  {
-   "symbol": "LTM",
-   "industry": "Information Technology",
-   "close": 4104.0,
-   "r1": 0.1,
-   "r5": -1.45,
-   "r20": -3.07,
-   "off_high": -35.9,
-   "vol_x": 0.4
-  },
-  {
-   "symbol": "MTARTECH",
-   "industry": "Capital Goods",
-   "close": 7188.0,
-   "r1": 1.98,
-   "r5": -2.6,
-   "r20": 2.14,
-   "off_high": -14.2,
-   "vol_x": 0.3,
-   "news": [
-    "2026-12-29: news: Trading Window-XBRL",
-    "2026-12-29: news: Trading Window"
-   ]
-  },
-  {
-   "symbol": "WOCKPHARMA",
-   "industry": "Healthcare",
-   "close": 2244.0,
-   "r1": -2.99,
-   "r5": -1.54,
-   "r20": -5.91,
-   "off_high": -10.3,
-   "vol_x": 1.2
-  },
-  {
-   "symbol": "MANAPPURAM",
+   "symbol": "RBLBANK",
    "industry": "Financial Services",
-   "close": 238.0,
-   "r1": 1.23,
-   "r5": -7.63,
-   "r20": -8.55,
-   "off_high": -36.0,
-   "vol_x": 1.1
+   "close": 410.4,
+   "r1": 0.49,
+   "r5": -1.23,
+   "r20": 5.23,
+   "off_high": -4.1,
+   "vol_x": 0.2,
+   "news": [
+    "2026-12-29: news: Updates",
+    "2026-12-30: news: Updates"
+   ]
   }
  ]
 }

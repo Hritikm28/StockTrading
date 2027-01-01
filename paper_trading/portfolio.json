@@ -8,109 +8,185 @@
    "entry_date": "2026-11-05",
    "entry_price": 341.0,
    "cost_basis": 66600.47206423931,
-   "last_price": 198.15
+   "last_price": 210.21
   },
   "WELCORP.NS": {
    "shares": 26.831681717778594,
    "entry_date": "2026-11-05",
    "entry_price": 2462.0,
    "cost_basis": 63317.68079676692,
-   "last_price": 2345.0
+   "last_price": 2320.4
   },
   "TDPOWERSYS.NS": {
    "shares": 88.92674972706514,
    "entry_date": "2026-11-05",
    "entry_price": 732.2,
    "cost_basis": 59702.47437999261,
-   "last_price": 575.15
+   "last_price": 584.6
   },
   "ATHERENERG.NS": {
    "shares": 36.66731100991548,
    "entry_date": "2026-11-05",
    "entry_price": 1818.0,
    "cost_basis": 66874.18916628443,
-   "last_price": 2097.7
+   "last_price": 2104.0
   },
   "APARINDS.NS": {
    "shares": 4.058130542007719,
    "entry_date": "2026-11-05",
    "entry_price": 16150.0,
    "cost_basis": 62578.1976461883,
-   "last_price": 14449.0
+   "last_price": 14470.0
   },
   "SYRMA.NS": {
    "shares": 42.56764936133362,
    "entry_date": "2026-11-05",
    "entry_price": 1550.0,
    "cost_basis": 64851.39653145055,
-   "last_price": 1651.5
+   "last_price": 1615.2
   },
   "LAURUSLABS.NS": {
    "shares": 28.563174579012816,
    "entry_date": "2026-11-05",
    "entry_price": 2328.3,
    "cost_basis": 66974.06704556759,
-   "last_price": 2687.0
+   "last_price": 2701.9
   },
   "AZAD.NS": {
    "shares": 24.77764753340883,
    "entry_date": "2026-11-05",
    "entry_price": 2649.0,
    "cost_basis": 63952.35531183046,
-   "last_price": 2552.0
+   "last_price": 2554.5
   },
   "MCX.NS": {
    "shares": 19.760386529077472,
    "entry_date": "2026-11-05",
    "entry_price": 3360.0,
    "cost_basis": 68476.51457,
-   "last_price": 3908.5
+   "last_price": 4023.0
   },
   "BHEL.NS": {
    "shares": 155.4483660139798,
    "entry_date": "2026-11-05",
    "entry_price": 428.0,
    "cost_basis": 66088.12439992133,
-   "last_price": 443.25
+   "last_price": 430.0
   },
   "SONACOMS.NS": {
    "shares": 73.70938054715148,
    "entry_date": "2026-11-05",
    "entry_price": 900.0,
    "cost_basis": 66806.20085271259,
-   "last_price": 1034.0
+   "last_price": 1025.3
   },
   "DIVISLAB.NS": {
    "shares": 5.266816431322209,
    "entry_date": "2026-12-03",
    "entry_price": 12464.0,
    "cost_basis": 65789.1161175056,
-   "last_price": 13080.0
+   "last_price": 13097.0
   },
   "MOTHERSON.NS": {
    "shares": 390.9337779895189,
    "entry_date": "2026-12-03",
    "entry_price": 167.92,
    "cost_basis": 65789.1161175056,
-   "last_price": 164.46
+   "last_price": 163.3
   },
   "FEDERALBNK.NS": {
    "shares": 183.23963712491278,
    "entry_date": "2026-12-03",
    "entry_price": 358.25,
    "cost_basis": 65789.1161175056,
-   "last_price": 343.25
+   "last_price": 341.2
   },
   "ZYDUSLIFE.NS": {
    "shares": 54.65911740216487,
    "entry_date": "2026-12-03",
    "entry_price": 1201.0,
    "cost_basis": 65789.1161175056,
-   "last_price": 1296.0
+   "last_price": 1303.0
   }
  },
- "pending": [],
- "last_rebalance": "2026-12",
+ "pending": [
+  {
+   "symbol": "TDPOWERSYS.NS",
+   "side": "SELL",
+   "decided_on": "2027-01-01",
+   "reason": "rank_dropped"
+  },
+  {
+   "symbol": "APARINDS.NS",
+   "side": "SELL",
+   "decided_on": "2027-01-01",
+   "reason": "rank_dropped"
+  },
+  {
+   "symbol": "AZAD.NS",
+   "side": "SELL",
+   "decided_on": "2027-01-01",
+   "reason": "rank_dropped"
+  },
+  {
+   "symbol": "MOTHERSON.NS",
+   "side": "SELL",
+   "decided_on": "2027-01-01",
+   "reason": "rank_dropped"
+  },
+  {
+   "symbol": "ZYDUSLIFE.NS",
+   "side": "SELL",
+   "decided_on": "2027-01-01",
+   "reason": "rank_dropped"
+  },
+  {
+   "symbol": "ACUTAAS.NS",
+   "side": "BUY",
+   "decided_on": "2027-01-01",
+   "value": 61598.88,
+   "reason": "top_rank",
+   "rank": 7,
+   "score": 0.942
+  },
+  {
+   "symbol": "HFCL.NS",
+   "side": "BUY",
+   "decided_on": "2027-01-01",
+   "value": 61598.88,
+   "reason": "top_rank",
+   "rank": 8,
+   "score": 0.93
+  },
+  {
+   "symbol": "MAHABANK.NS",
+   "side": "BUY",
+   "decided_on": "2027-01-01",
+   "value": 61598.88,
+   "reason": "top_rank",
+   "rank": 10,
+   "score": 0.922
+  },
+  {
+   "symbol": "NAVINFLUOR.NS",
+   "side": "BUY",
+   "decided_on": "2027-01-01",
+   "value": 61598.88,
+   "reason": "top_rank",
+   "rank": 11,
+   "score": 0.918
+  },
+  {
+   "symbol": "MTARTECH.NS",
+   "side": "BUY",
+   "decided_on": "2027-01-01",
+   "value": 61598.88,
+   "reason": "top_rank",
+   "rank": 12,
+   "score": 0.91
+  }
+ ],
+ "last_rebalance": "2027-01",
  "nav": [
   {
    "date": "2026-11-04",
@@ -431,6 +507,14 @@
    "n_holdings": 15,
    "nifty": 25309.9,
    "momfund": 52439.5
+  },
+  {
+   "date": "2027-01-01",
+   "nav": 988927.0,
+   "cash": 314.15,
+   "n_holdings": 15,
+   "nifty": 25275.5,
+   "momfund": 52491.1
   }
  ],
  "trades": [
@@ -795,7 +879,7 @@
  ],
  "exposure": 1.0,
  "day_open": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "exposure": 1.0,
   "last_rebalance": "2026-12"
  },

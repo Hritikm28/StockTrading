@@ -1,0 +1,20 @@
+{
+  "date": "2027-01-01",
+  "made_at": "2027-01-01T07:42:15+05:30",
+  "pack_as_of": "2026-12-31",
+  "rules_version": 2,
+  "market_view": "Nifty rose 0.92% to 25,309.90 on 31 Dec, led by metals, realty and autos, while pharma fell 1.05%. GIFT Nifty near 25,232, crude up more than 5% and a weaker US close point to a lower open, and New Year volumes should be thin. I expect a soft start and a range-bound day.",
+  "picks": [
+    {"symbol": "GLENMARK", "reason": "Up 15.4% over 20 days and 1.5% below its high after a 1.5% dip on half its normal volume. The whole pharma sector fell yesterday and I found no Glenmark-specific news behind the dip. The risks are that the sector's selling continues and that its last quarterly results were weak.", "confidence": 2, "expected_move_pct": 1.0},
+    {"symbol": "GROWW", "reason": "Up 10.1% over 20 days and 1.9% below its high after a 1.9% dip on light volume (0.7x), the day after a record high. Reports found no company news behind the fall, so it looks like profit-taking. The risk is that it only joined futures and options trading on 30 December, so swings may be larger.", "confidence": 2, "expected_move_pct": 1.1},
+    {"symbol": "EICHERMOT", "reason": "Closed at its high in a strong auto sector, up 4.8% over 20 days, and December motorcycle sales are normally published on the first of the month, which could lift it today. Deviates from rule 2 because it rose 1.5% yesterday and its 20-day gain is just under 5%; the possible sales news is the reason. Weak sales would hurt it.", "confidence": 2, "expected_move_pct": 0.8}
+  ],
+  "sources": [
+    "https://upstox.com/news/market-news/stocks/cautious-cues-for-indian-stocks-on-new-year-2027-gift-nifty-futures-signal-weak-open-on-jan-1-after-oil-price-spike/article-205916/",
+    "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-2026-on-a-positive-note-can-earnings-growth-drive-markets-in-2027-576658-2026-12-31",
+    "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/",
+    "https://businessupturn.com/finance/stock-market/pharma-sector-stocks-falls-today-december-31-biocon-falls-4-wockhardt-drops-3-80-lupin-and-sun-pharma-decline-over-3",
+    "https://univest.in/blogs/glenmark-pharma-vs-biocon-share-comparison-2027",
+    "https://business-standard.com/markets/news/new-f-o-stocks-groww-hits-new-high-wochkardt-gains-3-cupid-tanks-10-126123000235_1.html"
+  ]
+}
